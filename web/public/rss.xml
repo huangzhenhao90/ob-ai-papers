@@ -6,20 +6,53 @@
     <atom:link href="https://ob-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>组织行为学 / 营销学 / 管理学领域 AI 论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 28 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 00:00:00 +0000</lastBuildDate>
     <generator>ob-ai-papers export pipeline</generator>
     <item>
-      <title>Complex analyses for complex problems: Beyond the pathologization of Generative AI and the stigmatization of its use</title>
+      <title>我是(AI)吗？技术身份侵占理论</title>
+      <link>https://ob-ai-papers.vercel.app/papers/85789</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85789</guid>
+      <description>📝 我是(AI)吗？技术身份侵占理论
+EN: Who Am (A)I? A theory of technological identity encroachment
+
+💡 聚焦AI日益拟人化后，技术如何由工具转为身份参照并侵入个体自我认知；通过理论建构提出“技术身份侵占”框架，解释其作用机制及对自我边界的潜在影响。
+
+📚 ROB · 2026 · 引用 0
+👤 Eric M. Anicich, Yidan Yin, Alys Ferragamo, Maya J. Cratsley
+
+AI 分: 5.0 / 领域分: 5.0</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <category>身份认同</category><category>人机协作</category><category>工作未来</category><category>人工智能</category><category>人机交互</category>
+    </item>    <item>
+      <title>生成式AI是助手还是陪伴者？健康信息寻求与AI生成建议采纳意愿的双路径模型</title>
+      <link>https://ob-ai-papers.vercel.app/papers/85767</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85767</guid>
+      <description>📝 生成式AI是助手还是陪伴者？健康信息寻求与AI生成建议采纳意愿的双路径模型
+EN: Generative AI as Assistant or Companion? A Dual-Path Model of Health Information-Seeking and AI-Generated Advice Adoption Intentions
+
+💡 以双路径模型区分生成式AI作为“助手”与“陪伴者”的角色，考察其对健康信息寻求及AI建议采纳意愿的影响；模型主张工具性支持与关系性陪伴通过不同路径发挥作用。
+
+📚 CHB · 2026 · 引用 0
+👤 Joon Soo Lim, Nalae Hong
+
+AI 分: 5.0 / 领域分: 4.0</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <category>消费者行为</category><category>健康信息寻求</category><category>信任</category><category>人机协作</category><category>GenAI</category><category>人机交互</category>
+    </item>    <item>
+      <title>复杂问题需复杂分析：超越对生成式AI的病理化及其使用的污名化</title>
       <link>https://ob-ai-papers.vercel.app/papers/85751</link>
       <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85751</guid>
-      <description>📝 Complex analyses for complex problems: Beyond the pathologization of Generative AI and the stigmatization of its use
+      <description>📝 复杂问题需复杂分析：超越对生成式AI的病理化及其使用的污名化
+EN: Complex analyses for complex problems: Beyond the pathologization of Generative AI and the stigmatization of its use
 
 💡 反驳大语言模型必然损害管理知识的观点：知识退化并非源于个体误用，而更多受既有制度缺陷和筛选机制制约；仅关注强化回路还会忽视生产性使用、稀缺溢价及把关收紧等二阶效应，主张治理系统性问题而非污名化LLM。
 
 📚 HR · 2026 · 引用 1
-👤 Stratos Ramoglou, Matthew A. Cronin
+👤 Stratos E. Ramoglou, Matthew A. Cronin
 
-AI 分: 5.0 / 领域分: 5.0</description>
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://doi.org/10.1177/00187267261508362</description>
       <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
       <category>知识管理</category><category>组织学习</category><category>AI治理</category><category>GenAI</category><category>LLM</category><category>AI治理</category>
     </item>    <item>
@@ -33,14 +66,17 @@ AI 分: 5.0 / 领域分: 5.0</description>
 📚 HR · 2026 · 引用 0
 👤 Eimear Nolan, Dirk Lindebaum, Mehreen Ashraf
 
-AI 分: 5.0 / 领域分: 5.0</description>
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://doi.org/10.1177/00187267261507561</description>
       <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
       <category>知识管理</category><category>组织学习</category><category>人机协作</category><category>GenAI</category><category>LLM</category><category>人机协作</category>
     </item>    <item>
-      <title>After AI Checks, Who Consolidates? Responsibility Allocation in Human–GenAI Inquiry</title>
+      <title>AI核查之后，谁负责整合？人–GenAI探究中的责任分配</title>
       <link>https://ob-ai-papers.vercel.app/papers/85717</link>
       <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85717</guid>
-      <description>📝 After AI Checks, Who Consolidates? Responsibility Allocation in Human–GenAI Inquiry
+      <description>📝 AI核查之后，谁负责整合？人–GenAI探究中的责任分配
+EN: After AI Checks, Who Consolidates? Responsibility Allocation in Human–GenAI Inquiry
 
 💡 根据标题推测，关注人—生成式AI协作查证后由谁整合证据并承担责任，比较AI检查与人类判断的责任边界，避免AI参与后出现责任悬空。因摘要缺失，具体方法、结论及适用情境仍待核验。
 
@@ -127,10 +163,11 @@ AI 分: 5.0 / 领域分: 5.0
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
       <category>工作未来</category><category>工作设计</category><category>就业</category><category>AI治理</category><category>人工智能</category><category>人机协作</category><category>AI治理</category>
     </item>    <item>
-      <title>Silent on Code? A Computing Lens on Generative AI Guidance at Canadian Polytechnics and Research Universities</title>
+      <title>代码问题何以沉默？以计算视角审视加拿大理工学院与研究型大学的生成式AI指导</title>
       <link>https://ob-ai-papers.vercel.app/papers/85634</link>
       <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85634</guid>
-      <description>📝 Silent on Code? A Computing Lens on Generative AI Guidance at Canadian Polytechnics and Research Universities
+      <description>📝 代码问题何以沉默？以计算视角审视加拿大理工学院与研究型大学的生成式AI指导
+EN: Silent on Code? A Computing Lens on Generative AI Guidance at Canadian Polytechnics and Research Universities
 
 💡 对加拿大13所职业院校和15所研究型大学的生成式AI指导文件进行编码分析，发现课程决定多下放教师：职业院校更常默认禁用并强调职业准备，高校更关注考核重构。虽12所提及代码，却无一实质规范AI编码助手的署名、考核或许可，显示编程教育治理存在空白。
 
@@ -143,10 +180,11 @@ AI 分: 5.0 / 领域分: 3.0
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
       <category>教育</category><category>学术诚信</category><category>培训</category><category>AI治理</category><category>GenAI</category><category>AI代码助手</category><category>AI治理</category>
     </item>    <item>
-      <title>Do Machine Learning Ensembles Beat Published Quotas? Target Parameterization, Censored Baselines, and Conformal Intervals Under Admissions Reform</title>
+      <title>机器学习集成能否超越已公布配额？招生改革下的目标参数化、删失基线与保形区间</title>
       <link>https://ob-ai-papers.vercel.app/papers/85630</link>
       <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85630</guid>
-      <description>📝 Do Machine Learning Ensembles Beat Published Quotas? Target Parameterization, Censored Baselines, and Conformal Intervals Under Admissions Reform
+      <description>📝 机器学习集成能否超越已公布配额？招生改革下的目标参数化、删失基线与保形区间
+EN: Do Machine Learning Ensembles Beat Published Quotas? Target Parameterization, Censored Baselines, and Conformal Intervals Under Admissions Reform
 
 💡 以越南2022—2026年26,895条本科项目年度数据及滞后职业空缺信号，对比机器学习、集成模型、删失计量模型与已公布招生配额。因62.8%的项目恰招满，未锚定增长率模型失准；改用招生填充率使2024年MAE下降21.5%，双阶段堆叠模型总体最优，并提升TreeSHAP归因能力。
 
@@ -458,40 +496,6 @@ AI 分: 5.0 / 领域分: 5.0
 📄 PDF: https://arxiv.org/pdf/2611.31083v1</description>
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
       <category>招聘</category><category>工作未来</category><category>技能结构</category><category>劳动力市场</category><category>GenAI</category><category>AI 编程助手</category><category>人机协作</category>
-    </item>    <item>
-      <title>管理验证债务：负责任的人机研究合作框架</title>
-      <link>https://ob-ai-papers.vercel.app/papers/85444</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85444</guid>
-      <description>📝 管理验证债务：负责任的人机研究合作框架
-EN: Managing Verification Debt: A Framework for Responsible Human-AI Research Partnerships
-
-💡 生成式AI加快科研产出，却因专家验证滞后形成“验证债务”。以连接问题、主张、假设、来源、测试和决策的共享拓扑记录来源、依赖及核验状态，可显化未偿验证、传播修正并强化人类监督与问责。
-
-📚 arXiv:cs.CY · 2026 · 引用 0
-👤 Abdulkadir Celik, Sir Bashir M. Al-Hashimi
-
-AI 分: 5.0 / 领域分: 4.0
-
-📄 PDF: https://arxiv.org/pdf/2611.29434v1</description>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <category>人机协作</category><category>知识管理</category><category>伦理</category><category>组织学习</category><category>GenAI</category><category>人机协作</category><category>AI治理</category>
-    </item>    <item>
-      <title>人类与AI任务分配中客观结果与工作愉悦感的权衡</title>
-      <link>https://ob-ai-papers.vercel.app/papers/85442</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85442</guid>
-      <description>📝 人类与AI任务分配中客观结果与工作愉悦感的权衡
-EN: Tradeoffs between objective outcomes and human enjoyment of work in human-AI task allocation
-
-💡 通过N=800的大规模行为实验，比较人类与不同LLM在人和AI间分配工作任务时的权衡。人类决策不仅依据客观绩效，也纳入执行者的预期愉悦感；愉悦感越低权重越高，并随任务利害程度调整。许多LLM在低利害任务中同样偏离纯绩效最优，但权衡方式差异显著。
-
-📚 arXiv:cs.AI · 2026 · 引用 0
-👤 Katherine M. Collins, Elizabeth Mieczkowski, Raja Marjieh, Marlene Berke, Joshua B. Tenenbaum
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2611.31095v1</description>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <category>工作设计</category><category>员工幸福感</category><category>人机协作</category><category>决策</category><category>LLM</category><category>算法决策</category><category>人机协作</category>
     </item>
   </channel>
 </rss>
