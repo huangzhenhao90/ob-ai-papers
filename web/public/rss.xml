@@ -6,9 +6,77 @@
     <atom:link href="https://ob-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>组织行为学 / 营销学 / 管理学领域 AI 论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 29 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0000</lastBuildDate>
     <generator>ob-ai-papers export pipeline</generator>
     <item>
+      <title>超越角色提示：潜在条件化语言模型作为具备心理测量效度的合成受访者</title>
+      <link>https://ob-ai-papers.vercel.app/papers/85806</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85806</guid>
+      <description>📝 超越角色提示：潜在条件化语言模型作为具备心理测量效度的合成受访者
+EN: Beyond Persona Prompting: Latent-Conditioned Language Models as Psychometrically Valid Synthetic Respondents
+
+💡 检验人格提示式LLM能否充当“硅样本”，发现其仅弱复现人类因素结构。冻结指令模型，以软前缀和低秩适配器注入由人类数据估计的五维大五人格潜变量，并从词元概率读取李克特作答。合成群体因素吻合度约0.85，跨量表迁移约0.80，且能复现未注入特质的外部效标关联。
+
+📚 arXiv:cs.CL · 2026 · 引用 0
+👤 Nicola Milano, Davide Marocco
+
+AI 分: 5.0 / 领域分: 4.0
+
+📄 PDF: https://arxiv.org/pdf/2611.35882v1</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <category>心理测量</category><category>人格心理学</category><category>调查方法</category><category>合成受访者</category><category>LLM</category><category>参数高效微调</category><category>合成数据</category>
+    </item>    <item>
+      <title>RobustOPT：面向鲁棒优化与分布鲁棒优化的人机协同建模系统</title>
+      <link>https://ob-ai-papers.vercel.app/papers/85805</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85805</guid>
+      <description>📝 RobustOPT：面向鲁棒优化与分布鲁棒优化的人机协同建模系统
+EN: RobustOPT: A Human--AI Collaborative Modeling System for Robust and Distributionally Robust Optimization
+
+💡 针对鲁棒与分布鲁棒优化中数学改写门槛高、交互与校验不足的问题，构建LLM原生协同建模系统：由LLM推导显式改写并生成求解器代码，以可定制记忆复用专家知识，并通过点式检查评估可行性与最坏成本。实验显示，记忆模块提高测试通过率，点式检查可发现参照结果一致性掩盖的改写错误。
+
+📚 arXiv:cs.AI · 2026 · 引用 0
+👤 Shuang Jin, Jinbiao Chen, Guoyun Zhang, Yue Zhao, Junyu Zhang
+
+AI 分: 5.0 / 领域分: 3.0
+
+📄 PDF: https://arxiv.org/pdf/2611.36162v1</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <category>决策</category><category>人机协作</category><category>知识管理</category><category>LLM</category><category>人机协作</category><category>代码生成</category>
+    </item>    <item>
+      <title>CLASH：利用两阶段LLM框架检测多文档政策语料中的矛盾</title>
+      <link>https://ob-ai-papers.vercel.app/papers/85804</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85804</guid>
+      <description>📝 CLASH：利用两阶段LLM框架检测多文档政策语料中的矛盾
+EN: CLASH: Detecting Contradictions in Multi-Document Policy Corpora with a Two-Stage LLM framework
+
+💡 针对组织多文档规则相互矛盾且人工审查不可扩展的问题，提出两阶段LLM框架CLASH：先以情境增强嵌入和矛盾感知重排检索候选条款对，再结合源文档语境验证。其F1达0.840—0.921，显著优于NLI与整文档提示，并发现5处经人工核实的真实矛盾。
+
+📚 arXiv:cs.CL · 2026 · 引用 0
+👤 Abdullah As Sami, Youjian Tang, Trung Lam, John Licato
+
+AI 分: 5.0 / 领域分: 3.0
+
+📄 PDF: https://arxiv.org/pdf/2611.36774v1</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <category>知识管理</category><category>组织治理</category><category>政策合规</category><category>文本挖掘</category><category>LLM</category><category>语义检索</category><category>自然语言推理</category>
+    </item>    <item>
+      <title>消费者—AI智能体互动中的不确定性与信任动态</title>
+      <link>https://ob-ai-papers.vercel.app/papers/85802</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85802</guid>
+      <description>📝 消费者—AI智能体互动中的不确定性与信任动态
+EN: Uncertainty and trust dynamics in consumer–
+                    &amp;lt;scp&amp;gt;AI&amp;lt;/scp&amp;gt;
+                    agent interactions
+
+💡 针对消费者委托AI代理时的不确定性与信任，基于AI对齐文献构建分析框架，将不确定性区分为偏好、决策过程和结果对齐三类，并映射探索性、简单高风险及复杂高风险情境。理解、控制和定制代理有助于降低不确定性并校准信任。
+
+📚 JCP · 2026 · 引用 0
+👤 Erik Hermann, Stefano Puntoni, David A. Schweidel
+
+AI 分: 5.0 / 领域分: 5.0</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <category>消费者行为</category><category>信任</category><category>人机交互</category><category>营销</category><category>AI代理</category><category>算法决策</category><category>可解释AI</category>
+    </item>    <item>
       <title>我是(AI)吗？技术身份侵占理论</title>
       <link>https://ob-ai-papers.vercel.app/papers/85789</link>
       <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85789</guid>
@@ -56,10 +124,11 @@ AI 分: 5.0 / 领域分: 5.0
       <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
       <category>知识管理</category><category>组织学习</category><category>AI治理</category><category>GenAI</category><category>LLM</category><category>AI治理</category>
     </item>    <item>
-      <title>More than a ‘tool’: A systems-theory perspective on how large language models endogenously transform management knowledge (for the worse)</title>
+      <title>不止是“工具”：系统理论视角下大语言模型如何内生重塑管理知识（且情况更糟）</title>
       <link>https://ob-ai-papers.vercel.app/papers/85750</link>
       <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85750</guid>
-      <description>📝 More than a ‘tool’: A systems-theory perspective on how large language models endogenously transform management knowledge (for the worse)
+      <description>📝 不止是“工具”：系统理论视角下大语言模型如何内生重塑管理知识（且情况更糟）
+EN: More than a ‘tool’: A systems-theory perspective on how large language models endogenously transform management knowledge (for the worse)
 
 💡 以发展系统理论审视LLM作为认识技术如何内生改变管理知识生产：通过认知替代与反馈回路模型，揭示其如何压缩真理和可能知识的范围，并使围绕工作的社会关系知识失真；该模型既用于诊断负向循环，也提示单独归咎LLM不足以逆转问题。
 
@@ -147,10 +216,11 @@ AI 分: 3.0 / 领域分: 3.0</description>
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
       <category>人机交互</category><category>儿童</category><category>用户体验</category><category>信任</category><category>虚拟智能体</category><category>人机交互</category><category>拟人化人工智能</category>
     </item>    <item>
-      <title>How AI Is Reconfiguring Work in India: A Task-Based Framework for Understanding Augmentation, Displacement, New Roles and the Changing Structure of Jobs</title>
+      <title>AI如何重塑印度职场：理解任务增强、岗位替代、新角色与职位结构变化的任务框架</title>
       <link>https://ob-ai-papers.vercel.app/papers/85635</link>
       <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85635</guid>
-      <description>📝 How AI Is Reconfiguring Work in India: A Task-Based Framework for Understanding Augmentation, Displacement, New Roles and the Changing Structure of Jobs
+      <description>📝 AI如何重塑印度职场：理解任务增强、岗位替代、新角色与职位结构变化的任务框架
+EN: How AI Is Reconfiguring Work in India: A Task-Based Framework for Understanding Augmentation, Displacement, New Roles and the Changing Structure of Jobs
 
 💡 针对印度AI究竟替代还是增强就业的争论，基于任务—岗位—职业—劳动力市场四层框架及多行业证据，区分“技能束高度自动化、人工主要验证”与“人工主导、AI提效”两类影响。样本岗位均经任务增强、任务再分配或形成新角色，需以扩散、劳动力研究与工人转岗政策协同应对。
 
@@ -428,74 +498,6 @@ AI 分: 5.0 / 领域分: 3.0
 📄 PDF: https://arxiv.org/pdf/2611.30419v1</description>
       <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
       <category>文档欺诈</category><category>图像取证</category><category>深度伪造</category><category>教育认证</category><category>多模态</category><category>大语言模型</category><category>机器学习</category><category>图像篡改检测</category>
-    </item>    <item>
-      <title>前沿开放权重AI风险管理框架</title>
-      <link>https://ob-ai-papers.vercel.app/papers/85449</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85449</guid>
-      <description>📝 前沿开放权重AI风险管理框架
-EN: Frontier Open-Weight AI Risk Management Framework
-
-💡 针对开放权重模型发布后难以撤回、微调可绕过 safeguards 且责任主体分散等风险，构建覆盖风险评估、缓解与治理的全生命周期框架。框架基于证据协调开放与安全，为开发者、研究者和政策制定者提供开放权重AI治理标准，但并未消除全部开放—安全张力。
-
-📚 arXiv:cs.CY · 2026 · 引用 0
-👤 Brian Tse, Oskar Galeev, Weibing Wang, Yuan Cheng, Liang Fang
-
-AI 分: 5.0 / 领域分: 3.0
-
-📄 PDF: https://arxiv.org/pdf/2611.28082v1</description>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <category>AI治理</category><category>伦理</category><category>风险治理</category><category>开放权重模型</category><category>AI治理</category><category>模型安全</category>
-    </item>    <item>
-      <title>使用取代你的工具：生成式AI与孟加拉国平台自由职业者的采用困境</title>
-      <link>https://ob-ai-papers.vercel.app/papers/85447</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85447</guid>
-      <description>📝 使用取代你的工具：生成式AI与孟加拉国平台自由职业者的采用困境
-EN: Using the Tool That Replaces You: Generative AI and the Adoption Bind among Bangladeshi Platform Freelancers
-
-💡 基于孟加拉国30名平台自由职业者访谈，发现生成式AI虽提升个人生产率，却经竞争者采用与客户压价转化为群体收入损失；为维持订单而普遍采用工具的“采用两难”首先冲击入门级工作。
-
-📚 arXiv:cs.CY · 2026 · 引用 0
-👤 Naim Bin Hasan
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2611.28377v1</description>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <category>零工经济</category><category>工作未来</category><category>创新</category><category>算法管理</category><category>GenAI</category><category>人机协作</category>
-    </item>    <item>
-      <title>AI不应决策的情形：自动化求职面试中的证据充分性与决策稳定性</title>
-      <link>https://ob-ai-papers.vercel.app/papers/85446</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85446</guid>
-      <description>📝 AI不应决策的情形：自动化求职面试中的证据充分性与决策稳定性
-EN: When AI Should Not Decide: Evidence Sufficiency and Decision Stability in Automated Job Interviews
-
-💡 针对自动化求职面试中评分稳定却证据不足的问题，构建ESDSA，结合分层证据分类、引文追溯、语义等价改写稳定性与拒答机制，在540份合成回答上比较四种方案。整合方案达到85.19%可行动覆盖率和3.80%分歧，显示证据约束、决策一致性与弃权之间存在权衡。
-
-📚 arXiv:cs.CY · 2026 · 引用 0
-👤 Khalid Adnan Alsayed
-
-AI 分: 5.0 / 领域分: 4.0
-
-📄 PDF: https://arxiv.org/pdf/2611.28426v1</description>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <category>招聘</category><category>决策</category><category>算法管理</category><category>AI招聘</category><category>算法决策</category><category>可解释AI</category>
-    </item>    <item>
-      <title>AI辅助编程与劳动需求</title>
-      <link>https://ob-ai-papers.vercel.app/papers/85445</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85445</guid>
-      <description>📝 AI辅助编程与劳动需求
-EN: AI-Assisted Programming and Labor Demand
-
-💡 利用企业既定软件采购周期形成的自然实验，评估GitHub Copilot采用对5,414家跨国企业技术招聘的因果影响。在因评估而采用Copilot的企业中，季度技术招聘下降29%，效果集中于高编码占比的初级岗位，未改变离职率、总技术人数或空缺时长；需求转向经验更丰富、兼具设计职责的劳动者。
-
-📚 arXiv:econ.GN · 2026 · 引用 0
-👤 Lindsey Raymond, Eleanor Wiske Dillon
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2611.31083v1</description>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <category>招聘</category><category>工作未来</category><category>技能结构</category><category>劳动力市场</category><category>GenAI</category><category>AI 编程助手</category><category>人机协作</category>
     </item>
   </channel>
 </rss>
