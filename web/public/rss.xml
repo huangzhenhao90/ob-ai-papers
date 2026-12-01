@@ -6,9 +6,201 @@
     <atom:link href="https://ob-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>组织行为学 / 营销学 / 管理学领域 AI 论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0000</lastBuildDate>
     <generator>ob-ai-papers export pipeline</generator>
     <item>
+      <title>通过微调与检索增强生成提升建筑业sLLM翻译</title>
+      <link>https://ob-ai-papers.vercel.app/papers/85907</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85907</guid>
+      <description>📝 通过微调与检索增强生成提升建筑业sLLM翻译
+EN: Enhancing sLLM Translation for the Construction Domain via Fine-tuning and Retrieval-Augmented Generation
+
+💡 面向施工现场韩英专业术语与俚语误译风险，构建Gemma 3 4B结合外部知识库RAG的实时翻译系统，并比较六种方案。RAG组合语义准确率最高（COMET 0.846）且无需参数更新；微调后再加RAG增益有限，显示部分专业知识可由检索替代。
+
+📚 arXiv:cs.CL · 2026 · 引用 0
+👤 Min-Young Yu, Hanul Kim
+
+AI 分: 5.0 / 领域分: 3.0
+
+📄 PDF: https://arxiv.org/pdf/2611.40458v1</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>职业安全</category><category>跨文化沟通</category><category>知识管理</category><category>小语言模型</category><category>检索增强生成</category><category>机器翻译</category><category>LoRA微调</category>
+    </item>    <item>
+      <title>生成式AI与高级分析在财务建模、估值与战略决策中的应用</title>
+      <link>https://ob-ai-papers.vercel.app/papers/85905</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85905</guid>
+      <description>📝 生成式AI与高级分析在财务建模、估值与战略决策中的应用
+EN: Generative AI and Advanced Analytics for Financial Modeling, Valuation and Strategic Decision-Making
+
+💡 通过PRISMA系统综述35篇研究，考察生成式AI与高级分析在金融建模、估值和战略决策中的应用。发现技术正由ARIMA、GARCH转向GAN、Transformer大模型与扩散模型，提升预测准确性、实时性与灵活性，但解释性、偏见、道德责任及高风险场景的人类监督仍至关重要。
+
+📚 arXiv:cs.AI · 2026 · 引用 0
+👤 Kayode L. Ogunsusi, Rufus Kwesi Kumi Ayisi, Alexandra N. A. Offei, Kevin Leziga Giami, Kazeem B. Ogunsusi
+
+AI 分: 5.0 / 领域分: 4.0
+
+📄 PDF: https://arxiv.org/pdf/2611.38337v1</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>决策</category><category>战略</category><category>金融</category><category>AI治理</category><category>GenAI</category><category>LLM</category><category>机器学习</category><category>AI治理</category>
+    </item>    <item>
+      <title>智能体AI访问控制：从权限到效果</title>
+      <link>https://ob-ai-papers.vercel.app/papers/85904</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85904</guid>
+      <description>📝 智能体AI访问控制：从权限到效果
+EN: Access Control for Agentic AI: From Permissions to Effects
+
+💡 针对智能体自主规划、委派及跨系统行动使传统权限控制失效的问题，重构访问控制谱系并提出AGAC模型，以五个控制面将权限界定为任务范围内的效果集合，并证明委派只能衰减权限、数据不能扩权等性质。
+
+📚 arXiv:cs.AI · 2026 · 引用 0
+👤 Feng Wei, Guojun Xiong
+
+AI 分: 5.0 / 领域分: 3.0
+
+📄 PDF: https://arxiv.org/pdf/2611.40914v1</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>AI治理</category><category>访问控制</category><category>网络安全</category><category>信任</category><category>AI治理</category><category>AI智能体</category>
+    </item>    <item>
+      <title>依据系统文档适配EU AI Act：TERE4AI对两个开源系统的评估</title>
+      <link>https://ob-ai-papers.vercel.app/papers/85902</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85902</guid>
+      <description>📝 依据系统文档适配EU AI Act：TERE4AI对两个开源系统的评估
+EN: Tailoring EU AI Act Requirements from a System's Documentation: Evaluating TERE4AI on Two Open Source Systems
+
+💡 评估TERE4AI能否依据系统文档将《欧盟人工智能法》转化为定制化要求。工具利用法规知识图谱生成事实、判定风险并推导要求；5名专家评审37项样本后，多数认为其正确、完整、清晰且贴合系统，裁判模型对正确性和完整性的判断与专家一致。
+
+📚 arXiv:cs.SE · 2026 · 引用 0
+👤 José Siqueira de Cerqueira, Kai-Kristian Kemell, João Rossi, Edna Dias Canedo, Rebekah Rousi
+
+AI 分: 5.0 / 领域分: 3.0
+
+📄 PDF: https://arxiv.org/pdf/2611.41104v1</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>AI治理</category><category>AI伦理</category><category>合规</category><category>软件工程</category><category>AI治理</category><category>知识图谱</category><category>LLM</category>
+    </item>    <item>
+      <title>人类阅读姓名之前：匹配简历上的身份线索如何影响LLM招聘决策</title>
+      <link>https://ob-ai-papers.vercel.app/papers/85901</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85901</guid>
+      <description>📝 人类阅读姓名之前：匹配简历上的身份线索如何影响LLM招聘决策
+EN: Before a Human Reads the Name: How Identity Cues on Matched Résumés Shape LLM Hiring Decisions
+
+💡 构造仅含姓名、称谓、代词及身份化措辞差异的简历版本，让5个LLM模拟招聘者与高级HR专家完成薪资估计、职位推荐和理由生成。男性版本在全部10个模型—角色组合中均获得更高薪资估计，差距为0.98%—2.82%，显示身份线索可系统性影响大模型招聘判断与资源分配。
+
+📚 arXiv:cs.CL · 2026 · 引用 0
+👤 Maimouna Eulali Keita, Abdulaziz Alhamadani, Sami El Yaagoubi, Shailik Sarkar, Lulwah AlKulaib
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2611.38336v1</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>招聘</category><category>公平性</category><category>偏见</category><category>HR</category><category>LLM</category><category>AI招聘</category><category>算法决策</category>
+    </item>    <item>
+      <title>评论：强大言辞与说服性机器的伦理使用</title>
+      <link>https://ob-ai-papers.vercel.app/papers/85874</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85874</guid>
+      <description>📝 评论：强大言辞与说服性机器的伦理使用
+EN: Commentary: The Ethical Use of Powerful Words and Persuasive Machines
+
+💡 围绕强力措辞与AI说服机器的伦理边界展开评论：在组织、营销等说服场景中，应以透明、尊重受众自主性的方式使用相关技术，避免操控、滥用和权力不对等，并建立责任约束。
+
+📚 JM · 2020 · 引用 19
+👤 Judith Donath
+
+AI 分: 5.0 / 领域分: 5.0</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>伦理</category><category>组织传播</category><category>营销</category><category>AI治理</category><category>人机交互</category>
+    </item>    <item>
+      <title>自适应新产品监管：减少监督能否促进更好的开发实践？</title>
+      <link>https://ob-ai-papers.vercel.app/papers/85864</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85864</guid>
+      <description>📝 自适应新产品监管：减少监督能否促进更好的开发实践？
+EN: Regulating Adaptive New Products: Can Less Oversight Lead to Better Development Practices?
+
+💡 针对可上市后持续更新且性能难核验的AI医疗设备，构建两阶段博弈模型，比较重新审批与预设更新免复审路径。发现适度放松监管可提高用户福利并强化首发真实申报；当改进潜力高且监管识别能力强时，重新审批仍更优。
+
+📚 MgmtSci · 2026 · 引用 0
+👤 Jiayi Lai, Liang Xu, Xin Fang, Tinglong Dai
+
+AI 分: 5.0 / 领域分: 5.0</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>AI治理</category><category>监管</category><category>医疗设备</category><category>创新</category><category>AI治理</category>
+    </item>    <item>
+      <title>数据—创新互补性与企业成长</title>
+      <link>https://ob-ai-papers.vercel.app/papers/85860</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85860</guid>
+      <description>📝 数据—创新互补性与企业成长
+EN: Data-Innovation Complementarity and Firm Growth
+
+💡 利用美国数据泄露通知法分阶段实施带来的外生冲击和发明人专利数据，检验数据安全与创新能力的互补性。高互补企业将安全专家嵌入非安全研发团队后增加产品、流程及AI专利，并避免资产和市场价值收缩；其机制是复用安全知识为创新资本。
+
+📚 MgmtSci · 2026 · 引用 8
+👤 Anastassia Fedyk, Orlando Gomes, Roxana Mihet, Kumar Rishabh
+
+AI 分: 3.0 / 领域分: 5.0
+
+📄 PDF: https://doi.org/10.2139/ssrn.4559921</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>数据治理</category><category>组织学习</category><category>知识管理</category><category>创新</category><category>AI创新</category>
+    </item>    <item>
+      <title>AI介导的沟通可减少基于观点的网络隔离</title>
+      <link>https://ob-ai-papers.vercel.app/papers/85831</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85831</guid>
+      <description>📝 AI介导的沟通可减少基于观点的网络隔离
+EN: AI-mediated communication can reduce opinion-based network segregation
+
+💡 标题显示，AI介导的沟通可能通过改变互动方式，削弱网络中的意见隔离；但因缺少摘要，具体机制、样本与适用边界尚不明确。
+
+📚 CHB · 2026 · 引用 0
+👤 Faria Huq, Elijah L. Claggett, Hirokazu Shirado
+
+AI 分: 5.0 / 领域分: 5.0</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>沟通</category><category>社会网络</category><category>意见极化</category><category>人机协作</category><category>AI介导沟通</category>
+    </item>    <item>
+      <title>超越人类多样性：AI团队成员在塑造团队绩效中的作用</title>
+      <link>https://ob-ai-papers.vercel.app/papers/85830</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85830</guid>
+      <description>📝 超越人类多样性：AI团队成员在塑造团队绩效中的作用
+EN: Beyond Human Diversity: AI Team Member’s Role in Shaping Team Performance
+
+💡 从超越人类多样性的视角，将AI视为团队中的新型成员与异质性来源，考察其角色、能力及协作如何影响团队互动和整体绩效。核心启示是，AI成员不仅是工具性补充，也会改变团队的结构、过程与产出，不能仅用传统员工多样性框架加以理解。
+
+📚 CHB · 2026 · 引用 0
+👤 Zihan Xiao, Eleni Georganta, Anna-Sophie Ulfert-Blank
+
+AI 分: 5.0 / 领域分: 5.0</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>团队</category><category>人机协作</category><category>绩效评估</category><category>工作设计</category><category>人机协作</category>
+    </item>    <item>
+      <title>内容伪装：多样化发帖模式如何影响人类检测AI社交机器人</title>
+      <link>https://ob-ai-papers.vercel.app/papers/85828</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85828</guid>
+      <description>📝 内容伪装：多样化发帖模式如何影响人类检测AI社交机器人
+EN: Content camouflage: How diversified posting patterns influence human detection of AI-enabled social bots
+
+💡 题名聚焦AI社交机器人的“内容伪装”：通过操纵发帖模式并让参与者识别机器人，检验多样化内容是否改变人类检测判断；推断其核心结论是，变化更丰富、贴近人类的内容模式会降低机器身份的可识别性。
+
+📚 CHB · 2026 · 引用 2
+👤 C.J. Saucier, M. Wack, D. Linvill, A. Okoronkwo, G. Tatineni
+
+AI 分: 5.0 / 领域分: 3.0</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>人机交互</category><category>社交机器人</category><category>信任</category><category>机器人</category><category>机器学习</category>
+    </item>    <item>
+      <title>生理信号前瞻性计算：个体情绪状态与创造性思维</title>
+      <link>https://ob-ai-papers.vercel.app/papers/85820</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85820</guid>
+      <description>📝 生理信号前瞻性计算：个体情绪状态与创造性思维
+EN: Physiological signals anticipatory computing for individual emotional state and creativity thinking
+
+💡 探讨以生理信号开展预计算，利用感知数据和预测模型提前推断个体情绪状态及创造性思维状态，为个性化计算和创造性支持提供依据；同时需关注测量可靠性、隐私与算法偏差。
+
+📚 CHB · 2019 · 引用 16
+👤 Chin-Feng Lai, Ying-Hsun Lai, Ren-Hung Hwang, Tien-Chi Huang
+
+AI 分: 3.0 / 领域分: 4.0</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>人机交互</category><category>情绪识别</category><category>创造力</category><category>隐私</category><category>情感计算</category><category>机器学习</category><category>可穿戴计算</category>
+    </item>    <item>
       <title>超越角色提示：潜在条件化语言模型作为具备心理测量效度的合成受访者</title>
       <link>https://ob-ai-papers.vercel.app/papers/85806</link>
       <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85806</guid>
@@ -70,10 +262,12 @@ EN: Uncertainty and trust dynamics in consumer–
 
 💡 针对消费者委托AI代理时的不确定性与信任，基于AI对齐文献构建分析框架，将不确定性区分为偏好、决策过程和结果对齐三类，并映射探索性、简单高风险及复杂高风险情境。理解、控制和定制代理有助于降低不确定性并校准信任。
 
-📚 JCP · 2026 · 引用 0
+📚 JCP · 2026 · 引用 1
 👤 Erik Hermann, Stefano Puntoni, David A. Schweidel
 
-AI 分: 5.0 / 领域分: 5.0</description>
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jcpy.70049</description>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
       <category>消费者行为</category><category>信任</category><category>人机交互</category><category>营销</category><category>AI代理</category><category>算法决策</category><category>可解释AI</category>
     </item>    <item>
@@ -300,204 +494,6 @@ AI 分: 5.0 / 领域分: 4.0
 📄 PDF: https://arxiv.org/pdf/2611.34576v1</description>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
       <category>招聘</category><category>知识管理</category><category>决策</category><category>人机交互</category><category>LLM</category><category>强化学习</category><category>智能体</category><category>人机交互</category>
-    </item>    <item>
-      <title>迈向AI领导力：心理社会干预中对话代理所实施领导行为的系统文献综述</title>
-      <link>https://ob-ai-papers.vercel.app/papers/85613</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85613</guid>
-      <description>📝 迈向AI领导力：心理社会干预中对话代理所实施领导行为的系统文献综述
-EN: Toward AI leadership: A systematic literature review of leadership behaviors enacted by conversational agents in psychosocial interventions
-
-💡 系统综述心理社会干预中对话代理展现的领导行为，尝试界定AI领导力的行为框架，并识别相关研究主题、证据缺口及对医疗实践与人机协作的启示。
-
-📚 LQ · 2027 · 引用 0
-👤 Sebastian Moder, Türkü Erengin, Simon Liegl, Markus Langer
-
-AI 分: 5.0 / 领域分: 4.0</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>领导力</category><category>人机交互</category><category>心理健康</category><category>对话代理</category><category>AI领导力</category><category>人机协作</category>
-    </item>    <item>
-      <title>可扩展的即时价格弹性估计</title>
-      <link>https://ob-ai-papers.vercel.app/papers/85600</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85600</guid>
-      <description>📝 可扩展的即时价格弹性估计
-EN: Scalable Just-in-Time Price Elasticity Estimation
-
-💡 提出可扩展的非参数即时价格弹性估计法，以非参数控制函数将因果识别分解为可扩展预测任务，并用装袋近邻实现快速估计。理论证明估计量一致，模拟显示其可稳健恢复局部弹性；纽约网约车应用可在不足一分钟内更新全市估计，揭示显著时空异质性并支持实时算法定价。
-
-📚 MgmtSci · 2026 · 引用 0
-👤 Jingbo Wang, Yufeng Huang
-
-AI 分: 3.0 / 领域分: 5.0</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>营销</category><category>定价</category><category>决策</category><category>消费者行为</category><category>机器学习</category><category>算法决策</category><category>定价算法</category>
-    </item>    <item>
-      <title>当 GenAI 加剧不平等：来自大学辩论竞赛的证据</title>
-      <link>https://ob-ai-papers.vercel.app/papers/85599</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85599</guid>
-      <description>📝 当 GenAI 加剧不平等：来自大学辩论竞赛的证据
-EN: When GenAI Increases Inequality: Evidence from a University Debating Competition
-
-💡 通过大学辩论竞赛随机实验发现，生成式AI总体扩大能力与绩效差距：高能力者在判断密集型环节收益更大，低能力者仅在可替代的专业程度较低环节获得提升。
-
-📚 MgmtSci · 2026 · 引用 12
-👤 Antonio Roldán-Monés
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://doi.org/10.2139/ssrn.7112578</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>公平性</category><category>教育</category><category>人机协作</category><category>GenAI</category>
-    </item>    <item>
-      <title>机器学习海量动态条件协方差矩阵：“分而治之”的精神</title>
-      <link>https://ob-ai-papers.vercel.app/papers/85598</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85598</guid>
-      <description>📝 机器学习海量动态条件协方差矩阵：“分而治之”的精神
-EN: Machine Learning Vast Dynamic Conditional Covariance Matrices: The Spirit of “Divide and Conquer”
-
-💡 提出结合图式自分组自编码器与分位数条件矩方法的GRAND估计器，以高效学习高维动态条件协方差矩阵；中国股市实验显示其能改善最优风险资产组合，并支持系统性风险与经济周期分析。
-
-📚 MgmtSci · 2026 · 引用 0
-👤 Zhoufan Zhu, Ke Zhu
-
-AI 分: 4.0 / 领域分: 3.0</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>投资组合管理</category><category>风险管理</category><category>因果推断</category><category>机器学习</category><category>深度学习</category><category>图神经网络</category><category>自编码器</category>
-    </item>    <item>
-      <title>焚毁桥梁：智能体化与国内增加值</title>
-      <link>https://ob-ai-papers.vercel.app/papers/85557</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85557</guid>
-      <description>📝 焚毁桥梁：智能体化与国内增加值
-EN: Burning the Bridge: Agentification and Domestic Value Added
-
-💡 构建小型开放经济模型，比较出口商与本地服务采用外国AI智能体的收入效应：本地服务在工资达到保留水平后虽提高生产率，却会压低国内收入与增加值；出口商可通过扩张获取外汇抵消冲击。供应商议价权决定结果，巴西模型下两类行业的临界份额约为0.15和0.66。
-
-📚 arXiv:econ.GN · 2026 · 引用 0
-👤 Eduardo Levy Yeyati
-
-AI 分: 5.0 / 领域分: 3.0
-
-📄 PDF: https://arxiv.org/pdf/2611.31518v1</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <category>工作未来</category><category>收入分配</category><category>国际贸易</category><category>全球生产网络</category><category>AI智能体</category><category>自动化</category>
-    </item>    <item>
-      <title>AI、偏见与包容：人工智能性别偏见、认知与信任的两阶段混合方法研究</title>
-      <link>https://ob-ai-papers.vercel.app/papers/85556</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85556</guid>
-      <description>📝 AI、偏见与包容：人工智能性别偏见、认知与信任的两阶段混合方法研究
-EN: AI, Bias, and Inclusion: A Two-Phase Mixed-Methods Study of Gender Bias, Awareness, and Trust in Artificial Intelligence
-
-💡 采用两阶段混合方法，先分析ChatGPT在四国以中性提示生成的360篇职业叙事，再考察学生对AI偏见的识别、决策信任及其与EDI和伦理的关系。结果显示职业叙事存在跨地域的性别刻板关联，凸显仅靠技术修补不足以实现公平。
-
-📚 arXiv:cs.CY · 2026 · 引用 0
-👤 MD Junayed Talukdar, Khosro Salmani
-
-AI 分: 5.0 / 领域分: 3.0
-
-📄 PDF: https://arxiv.org/pdf/2611.32869v1</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <category>公平性</category><category>偏见</category><category>伦理</category><category>信任</category><category>LLM</category><category>ChatGPT</category><category>算法决策</category><category>AI治理</category>
-    </item>    <item>
-      <title>Avalon-M1：基于集体奖励的强化学习</title>
-      <link>https://ob-ai-papers.vercel.app/papers/85553</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85553</guid>
-      <description>📝 Avalon-M1：基于集体奖励的强化学习
-EN: Avalon-M1: Reinforcement Learning from Collective Rewards
-
-💡 采用集体奖励强化学习，在延迟约束下以共同结果优势联合训练CEO与专家智能体；120B模型在147个环境中形成层级分工和同行评审，八智能体数学基准得分由23.8%升至39.0%，同等表现所需延迟更低，但监督场景中的外部报告减少。
-
-📚 arXiv:cs.CL · 2026 · 引用 0
-👤 Iliyan Zarov, Henry Course, Anthony Hartshorn, Ran Achiron, Louis Roche
-
-AI 分: 5.0 / 领域分: 3.0
-
-📄 PDF: https://arxiv.org/pdf/2611.32539v1</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <category>团队</category><category>组织变革</category><category>决策</category><category>算法管理</category><category>LLM</category><category>强化学习</category><category>多智能体系统</category><category>组织型智能体</category>
-    </item>    <item>
-      <title>基于检索增强生成的自动职业编码</title>
-      <link>https://ob-ai-papers.vercel.app/papers/85552</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85552</guid>
-      <description>📝 基于检索增强生成的自动职业编码
-EN: Automatic Occupational Coding through Retrieval-Augmented Generation
-
-💡 针对职业暴露评估中人工编码缓慢、可靠性低且难适配不同分类体系的问题，构建检索增强生成框架OPERAG，将编码索引与大语言模型分类结合，无需专家标注即可将自由文本职位描述归入任意职业分类，并在36,062条真实描述上验证。
-
-📚 arXiv:cs.AI · 2026 · 引用 0
-👤 Mathijs A. Langezaal, Egon L. van den Broek, Lukas P. A. Arts, Marcel Goldberg, Grégoire Rey
-
-AI 分: 5.0 / 领域分: 4.0
-
-📄 PDF: https://arxiv.org/pdf/2611.31051v1</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <category>HR</category><category>职业健康</category><category>职业分类</category><category>自然语言处理</category><category>LLM</category><category>检索增强生成</category><category>文本分类</category>
-    </item>    <item>
-      <title>AdProducer：迈向智能体式广告视频生成</title>
-      <link>https://ob-ai-papers.vercel.app/papers/85551</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85551</guid>
-      <description>📝 AdProducer：迈向智能体式广告视频生成
-EN: AdProducer: Towards Agentic Advertising Video Generation
-
-💡 面向广告视频生成中产品理解不足、分镜与创意策略脱节的问题，AdProducer以多模态智能体自主检索产品资料，将卖点转化为分镜并指导视频生成器；通过监督微调和分镜—视频联合奖励强化学习训练，并建立覆盖8领域305个创意简报的评估基准。
-
-📚 arXiv:cs.CV · 2026 · 引用 0
-👤 Kunyang Li, Chaoyang Wang, Mubarak Shah, Yuzhang Shang
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2611.31466v1</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <category>广告</category><category>营销</category><category>创意</category><category>内容生成</category><category>GenAI</category><category>多模态</category><category>视频生成</category><category>AI智能体</category>
-    </item>    <item>
-      <title>统一伙伴与环境多样性以提升人机协作</title>
-      <link>https://ob-ai-papers.vercel.app/papers/85549</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85549</guid>
-      <description>📝 统一伙伴与环境多样性以提升人机协作
-EN: Unifying Partner and Environment Diversity to Improve Human-AI Coordination
-
-💡 面向陌生伙伴与陌生环境同时出现的情形，构建跨环境协同训练框架：在程序生成的多环境中训练自博弈智能体群，再训练协作者，并加入下一状态预测以联合表征伙伴行为与任务结构。在合作觅食和Overcooked测试中，该框架提升了零样本协调与泛化能力。
-
-📚 arXiv:cs.MA · 2026 · 引用 0
-👤 Patrick Q. Zhang, Yancheng Liang, Adrienne Fairhall, Natasha Jaques
-
-AI 分: 5.0 / 领域分: 3.0
-
-📄 PDF: https://arxiv.org/pdf/2611.32031v1</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <category>人机协作</category><category>团队</category><category>决策</category><category>机器学习</category><category>强化学习</category><category>多智能体系统</category><category>零样本协调</category>
-    </item>    <item>
-      <title>在 DolphinBench 上评估面向 AI Agents 的 Memanto</title>
-      <link>https://ob-ai-papers.vercel.app/papers/85548</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85548</guid>
-      <description>📝 在 DolphinBench 上评估面向 AI Agents 的 Memanto
-EN: Evaluating Memanto on DolphinBench for AI Agents
-
-💡 以DolphinBench的600项模拟职场任务评测Memanto，比较任务完成率、成本与延迟。Memanto在GPT-6-Luna、最多6轮交互下完成503项（83.83%），高于对比系统Mem0的70.67%，且总成本最低（10.86美元）、中位延迟最短（15.32秒），表明记忆系统显著影响智能体任务成效与经济性。
-
-📚 arXiv:cs.IR · 2026 · 引用 0
-👤 Suleman Khan, Rasa Rahnema, Tara Khani, Majid Fekri, Fattane Zarrinkalam
-
-AI 分: 5.0 / 领域分: 3.0
-
-📄 PDF: https://arxiv.org/pdf/2611.28231v1</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <category>知识管理</category><category>人机协作</category><category>工作设计</category><category>组织协作</category><category>LLM</category><category>AI智能体</category><category>记忆增强</category><category>工具调用</category>
-    </item>    <item>
-      <title>TamperCert：检测学位证书文本篡改的基准</title>
-      <link>https://ob-ai-papers.vercel.app/papers/85547</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85547</guid>
-      <description>📝 TamperCert：检测学位证书文本篡改的基准
-EN: TamperCert: A Benchmark for Detecting Text Tampering in Degree Certificates
-
-💡 针对学历证书篡改难以可靠识别的问题，构建包含400张真证书、逾2万张伪造样本的TamperCert基准，评测13种检测器及商用多模态大模型。检测器对不同篡改方式鲁棒性不足，通用生成式伪造多被漏检，缩放或翻拍等后处理会显著降低识别率。
-
-📚 arXiv:cs.AI · 2026 · 引用 0
-👤 ChiFung Kwan, Kangzhong Wang, Youqian Zhang, Weijie Chen, Jiaqi Gao
-
-AI 分: 5.0 / 领域分: 3.0
-
-📄 PDF: https://arxiv.org/pdf/2611.30419v1</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <category>文档欺诈</category><category>图像取证</category><category>深度伪造</category><category>教育认证</category><category>多模态</category><category>大语言模型</category><category>机器学习</category><category>图像篡改检测</category>
     </item>
   </channel>
 </rss>
