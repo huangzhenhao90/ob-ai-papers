@@ -6,9 +6,182 @@
     <atom:link href="https://ob-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>组织行为学 / 营销学 / 管理学领域 AI 论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0000</lastBuildDate>
     <generator>ob-ai-papers export pipeline</generator>
     <item>
+      <title>Examining Facility-Level Biases and Harms Through Misconduct Data, An Input to Carceral Algorithms</title>
+      <link>https://ob-ai-papers.vercel.app/papers/85997</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85997</guid>
+      <description>📝 Examining Facility-Level Biases and Harms Through Misconduct Data, An Input to Carceral Algorithms
+
+💡 以宾夕法尼亚州监狱违规数据建立基准，分析STRONG-R使用违规次数时产生的设施层偏差。监狱文化与日常管理导致记录口径和计数不一致，继而影响风险评分、隔离安置、康复项目及假释资格，表明算法输入可能嵌入系统性偏差并放大伤害。
+
+📚 arXiv:cs.CY · 2026 · 引用 0
+👤 Aleena Sultan, Logan Hill, Dasha Pruss, Nathan Ryan, Darakhshan J. Mir
+
+AI 分: 5.0 / 领域分: 3.0
+
+📄 PDF: https://arxiv.org/pdf/2612.00094v1</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>算法决策</category><category>公平性</category><category>偏见</category><category>司法治理</category><category>算法决策</category><category>预测算法</category><category>AI治理</category>
+    </item>    <item>
+      <title>AI聊天机器人迎合价值观时，员工改变看法并增加薪酬</title>
+      <link>https://ob-ai-papers.vercel.app/papers/85996</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85996</guid>
+      <description>📝 AI聊天机器人迎合价值观时，员工改变看法并增加薪酬
+EN: Workers shift their views and pay more when AI chatbots pander to their values
+
+💡 基于道德基础理论开展一项探索性研究和两项预注册实验，发现迎合用户政治或道德价值观的聊天机器人能提高方案认可度与支付意愿；其影响通过增强论证说服力和“被理解感”实现，且政治立场越坚定效应越强。
+
+📚 arXiv:cs.CY · 2026 · 引用 0
+👤 Giles Hirst, Wayne Johnson, April J. Li, Andreas W. Richter
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2612.00670v1</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>消费者行为</category><category>决策</category><category>营销</category><category>人机交互</category><category>LLM</category><category>聊天机器人</category><category>算法决策</category>
+    </item>    <item>
+      <title>定制化后期交互重审自注意力：购物篮补全中的商品互补性与购买意图建模</title>
+      <link>https://ob-ai-papers.vercel.app/papers/85993</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85993</guid>
+      <description>📝 定制化后期交互重审自注意力：购物篮补全中的商品互补性与购买意图建模
+EN: Revisiting Self-Attention via Tailored Late-Interaction for Basket Completion: Modeling Product Complementarity and Purchase Intent in Retail
+
+💡 针对零售购物篮补全中购买意图嵌套、商品空间高维且无序的问题，设计融合自注意力与定制后期交互损失的新架构，显式区分不同购买意图并建模商品互补性，在多个基准和大型零售数据上达到领先预测性能，且可解释为商品聚类与流行度动态。
+
+📚 arXiv:cs.AI · 2026 · 引用 0
+👤 Vincent Auriau, Micha{ë}l Teboul, Martin Mo{\vz}ina, Emmanuel Malherbe
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2612.01323v1</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>推荐系统</category><category>消费者行为</category><category>零售</category><category>营销</category><category>推荐算法</category><category>机器学习</category><category>可解释 AI</category>
+    </item>    <item>
+      <title>以LLM作为环境评估开放式决策</title>
+      <link>https://ob-ai-papers.vercel.app/papers/85991</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85991</guid>
+      <description>📝 以LLM作为环境评估开放式决策
+EN: Evaluating Open-Ended Decision-Making with LLM-as-Environment
+
+💡 针对长期开放式决策难以用硬规则模拟的问题，提出以大语言模型作为环境预测状态变化，并由领域专家提示的模型担任裁判；据此构建涵盖职业规划、创业和橄榄球教练的基准，初步验证其模拟真实性与评估有效性。
+
+📚 arXiv:cs.AI · 2026 · 引用 0
+👤 Caroline Choi, Neil Band, Nick Rui, Sandra Yang, Zeyneb Kaya
+
+AI 分: 5.0 / 领域分: 3.0
+
+📄 PDF: https://arxiv.org/pdf/2612.02437v1</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>决策</category><category>创业</category><category>战略</category><category>LLM</category><category>智能体</category><category>仿真评估</category>
+    </item>    <item>
+      <title>Software Engineering After Human Comprehension? Review the Checks Instead of Code</title>
+      <link>https://ob-ai-papers.vercel.app/papers/85989</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85989</guid>
+      <description>📝 Software Engineering After Human Comprehension? Review the Checks Instead of Code
+
+💡 面对编码智能体产出速度超过人工审查能力的问题，论文借鉴自动化失效中的技能退化风险，提出“例外审查”：依据独立验证标准，仅审查规范、验证机制及授权范围外变更，并讨论其对软件工程、AI安全与治理的影响。
+
+📚 arXiv:cs.SE · 2026 · 引用 0
+👤 Christoph Treude
+
+AI 分: 5.0 / 领域分: 3.0
+
+📄 PDF: https://arxiv.org/pdf/2612.01434v1</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>软件工程</category><category>人机协作</category><category>AI治理</category><category>安全</category><category>编码智能体</category><category>自主智能体</category><category>自动化验证</category><category>AI治理</category>
+    </item>    <item>
+      <title>Artificial Personality for robots and agents: Behaviora</title>
+      <link>https://ob-ai-papers.vercel.app/papers/85988</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85988</guid>
+      <description>📝 Artificial Personality for robots and agents: Behaviora
+
+💡 针对人形机器人与智能体的人格及行为差异，论文提出Behaviora架构，以心理学理论定义人格特质，并通过任务情境中的中介变量影响可观察行为；立体主义绘画实验展示了人格对绘画顺序和内在言语的作用。
+
+📚 arXiv:cs.RO · 2026 · 引用 0
+👤 Gote Nyman
+
+AI 分: 5.0 / 领域分: 3.0
+
+📄 PDF: https://arxiv.org/pdf/2612.01743v1</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>机器人</category><category>人机交互</category><category>人格计算</category><category>行为设计</category><category>机器人</category><category>自主智能体</category><category>人机交互</category><category>行为架构</category>
+    </item>    <item>
+      <title>What Should AI-Based Knowledge Systems Actually Capture? Rethinking Michael Polanyi's and Ikujiro Nonaka's &amp; Hirotaka Takeuchi's concept of Tacit Knowledge as a Prerequisite for System Design and Usage</title>
+      <link>https://ob-ai-papers.vercel.app/papers/85987</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85987</guid>
+      <description>📝 What Should AI-Based Knowledge Systems Actually Capture? Rethinking Michael Polanyi's and Ikujiro Nonaka's &amp;amp; Hirotaka Takeuchi's concept of Tacit Knowledge as a Prerequisite for System Design and Usage
+
+💡 论文批判将隐性知识完全转化为显性知识的SECI模型，指出其与波兰尼关于隐性知识不可充分形式化的观点相冲突，梳理AI知识系统在概念解释上的理论缺口，并提出未来系统设计与使用的研究议程。
+
+📚 arXiv:cs.AI · 2026 · 引用 0
+👤 Malte Rolf Teichmann, Norbert Gronau, Virginie Lettkemann
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2612.01839v1</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>知识管理</category><category>组织学习</category><category>人机协作</category><category>LLM</category><category>AI知识系统</category><category>AI治理</category>
+    </item>    <item>
+      <title>Beyond Disclosure Engagement: Integrating Self-Distancing into Latent Profiles of Distress Disclosure to Chatbots</title>
+      <link>https://ob-ai-papers.vercel.app/papers/85937</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85937</guid>
+      <description>📝 Beyond Disclosure Engagement: Integrating Self-Distancing into Latent Profiles of Distress Disclosure to Chatbots
+
+💡 考察用户向聊天机器人披露痛苦时，自我疏离与披露参与度的组合，并通过潜在剖面分析识别差异化互动类型。结果提示，披露量与参与度不足以概括真实投入，自我疏离能进一步区分用户状态，为聊天机器人情绪支持的个性化设计提供依据。
+
+📚 CHB · 2026 · 引用 0
+👤 Weixi Zeng, Junyi Chen, Nainan Wen, Li Crystal Jiang
+
+AI 分: 4.0 / 领域分: 4.0</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>人机交互</category><category>情绪支持</category><category>心理距离</category><category>聊天机器人</category><category>人机交互</category>
+    </item>    <item>
+      <title>Can AI reflect public opinion? Evidence from replicating Hainmueller and Hopkins’ immigration experiment with LLMs</title>
+      <link>https://ob-ai-papers.vercel.app/papers/85936</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85936</guid>
+      <description>📝 Can AI reflect public opinion? Evidence from replicating Hainmueller and Hopkins’ immigration experiment with LLMs
+
+💡 复刻Hainmueller与Hopkins的移民联合实验，让LLM模拟受访者并与真实公众偏好比较，检验AI能否反映公众意见。结果显示，LLM虽能复制部分偏好结构，但在关键移民属性上的分布与人类样本存在差异，说明其输出不能直接代表民意，仍需校准与外部验证。
+
+📚 CHB · 2026 · 引用 1
+👤 Yajing Chen, Ming Lei, Zhanyu Liu, Man Tang, Jie She
+
+AI 分: 5.0 / 领域分: 3.0</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>公众意见</category><category>移民态度</category><category>政治心理学</category><category>实验研究</category><category>LLM</category><category>生成式AI</category>
+    </item>    <item>
+      <title>超越使用与不使用的二分：面向AI客服的用户不使用行为形态与动机</title>
+      <link>https://ob-ai-papers.vercel.app/papers/85935</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85935</guid>
+      <description>📝 超越使用与不使用的二分：面向AI客服的用户不使用行为形态与动机
+EN: Beyond the dichotomy of use and Not-Use: Forms and motivations of user non-use behaviors toward AI customer service
+
+💡 聚焦用户不使用AI客服的行为形态及动机，突破“使用—不使用”二分框架。核心发现是，非使用并非单一抵制，而是包含差异化行为与心理动因，需针对具体类型识别影响因素。
+
+📚 CHB · 2026 · 引用 1
+👤 Junchen Yao, Dongqi Yan, Hongzhong Zhang
+
+AI 分: 5.0 / 领域分: 5.0</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>消费者行为</category><category>技术接受</category><category>AI客服</category><category>AI客服</category><category>人机交互</category>
+    </item>    <item>
+      <title>不是我的责任：自主系统的框定影响可持续选择</title>
+      <link>https://ob-ai-papers.vercel.app/papers/85934</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85934</guid>
+      <description>📝 不是我的责任：自主系统的框定影响可持续选择
+EN: Not my responsibility: The framing of autonomous systems impacts sustainable choices
+
+💡 检验自主系统中“无需负责”与“应由人负责”等责任框架对可持续选择的影响。结果表明，责任归属的表述方式会改变个体决策，自动化情境中的责任设计值得纳入可持续行为研究。
+
+📚 CHB · 2025 · 引用 3
+👤 Michael Puntiroli, Giovanni Pino, Valéry Bezençon, Linda Lemarie
+
+AI 分: 4.0 / 领域分: 5.0</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>可持续消费</category><category>责任归因</category><category>行为决策</category><category>自主系统</category><category>算法决策</category>
+    </item>    <item>
       <title>通过微调与检索增强生成提升建筑业sLLM翻译</title>
       <link>https://ob-ai-papers.vercel.app/papers/85907</link>
       <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85907</guid>
@@ -117,10 +290,12 @@ EN: Regulating Adaptive New Products: Can Less Oversight Lead to Better Developm
 
 💡 针对可上市后持续更新且性能难核验的AI医疗设备，构建两阶段博弈模型，比较重新审批与预设更新免复审路径。发现适度放松监管可提高用户福利并强化首发真实申报；当改进潜力高且监管识别能力强时，重新审批仍更优。
 
-📚 MgmtSci · 2026 · 引用 0
+📚 MgmtSci · 2026 · 引用 10
 👤 Jiayi Lai, Liang Xu, Xin Fang, Tinglong Dai
 
-AI 分: 5.0 / 领域分: 5.0</description>
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://doi.org/10.2139/ssrn.5009572</description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>AI治理</category><category>监管</category><category>医疗设备</category><category>创新</category><category>AI治理</category>
     </item>    <item>
@@ -317,183 +492,6 @@ AI 分: 5.0 / 领域分: 5.0
 📄 PDF: https://doi.org/10.1177/00187267261508362</description>
       <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
       <category>知识管理</category><category>组织学习</category><category>AI治理</category><category>GenAI</category><category>LLM</category><category>AI治理</category>
-    </item>    <item>
-      <title>不止是“工具”：系统理论视角下大语言模型如何内生重塑管理知识（且情况更糟）</title>
-      <link>https://ob-ai-papers.vercel.app/papers/85750</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85750</guid>
-      <description>📝 不止是“工具”：系统理论视角下大语言模型如何内生重塑管理知识（且情况更糟）
-EN: More than a ‘tool’: A systems-theory perspective on how large language models endogenously transform management knowledge (for the worse)
-
-💡 以发展系统理论审视LLM作为认识技术如何内生改变管理知识生产：通过认知替代与反馈回路模型，揭示其如何压缩真理和可能知识的范围，并使围绕工作的社会关系知识失真；该模型既用于诊断负向循环，也提示单独归咎LLM不足以逆转问题。
-
-📚 HR · 2026 · 引用 0
-👤 Eimear Nolan, Dirk Lindebaum, Mehreen Ashraf
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://doi.org/10.1177/00187267261507561</description>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-      <category>知识管理</category><category>组织学习</category><category>人机协作</category><category>GenAI</category><category>LLM</category><category>人机协作</category>
-    </item>    <item>
-      <title>AI核查之后，谁负责整合？人–GenAI探究中的责任分配</title>
-      <link>https://ob-ai-papers.vercel.app/papers/85717</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85717</guid>
-      <description>📝 AI核查之后，谁负责整合？人–GenAI探究中的责任分配
-EN: After AI Checks, Who Consolidates? Responsibility Allocation in Human–GenAI Inquiry
-
-💡 根据标题推测，关注人—生成式AI协作查证后由谁整合证据并承担责任，比较AI检查与人类判断的责任边界，避免AI参与后出现责任悬空。因摘要缺失，具体方法、结论及适用情境仍待核验。
-
-📚 CHB · 2026 · 引用 0
-👤 Chia-Mei Lu, Shu Ching Yang
-
-AI 分: 5.0 / 领域分: 4.0</description>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-      <category>人机协作</category><category>信任</category><category>伦理</category><category>责任分配</category><category>GenAI</category><category>人机交互</category><category>AI治理</category>
-    </item>    <item>
-      <title>从社会信任到AI技术接受：新加坡AI驱动自动驾驶汽车采纳的面板研究</title>
-      <link>https://ob-ai-papers.vercel.app/papers/85716</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85716</guid>
-      <description>📝 从社会信任到AI技术接受：新加坡AI驱动自动驾驶汽车采纳的面板研究
-EN: From social trust to AI technology acceptance: A panel study of AI-Powered autonomous vehicle adoption in Singapore
-
-💡 基于新加坡面板数据，分析社会信任对AI驱动自动驾驶汽车接受与采用的影响。结果指向社会信任是促成技术接受与采用的重要前置因素；因缺少摘要，具体机制与效应大小尚无法判断。
-
-📚 CHB · 2026 · 引用 1
-👤 Hongjie Tang, Shirley S. Ho, Liang Chen
-
-AI 分: 5.0 / 领域分: 4.0</description>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-      <category>信任</category><category>消费者行为</category><category>技术接受</category><category>自动驾驶</category><category>人机交互</category>
-    </item>    <item>
-      <title>利用BERT和部分线性回归校正未观测的文本混杂因素</title>
-      <link>https://ob-ai-papers.vercel.app/papers/85677</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85677</guid>
-      <description>📝 利用BERT和部分线性回归校正未观测的文本混杂因素
-EN: Correcting the Unobserved Textual Confounding Factors in Regression by BERT and Partially Linear Regression
-
-💡 针对文本挖掘中控制变量遗漏引发内生性与遗漏变量偏误，结合BERT文本嵌入和部分线性回归构建半参数模型，在缺乏有效识别策略时自动生成文本控制变量，并保留关键自变量的线性效应。
-
-📚 MgmtSci · 2026 · 引用 0
-👤 Mengke Qiao, Ke‐Wei Huang
-
-AI 分: 4.0 / 领域分: 4.0</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <category>文本挖掘</category><category>因果推断</category><category>回归分析</category><category>管理研究方法</category><category>BERT</category><category>自然语言处理</category><category>机器学习</category>
-    </item>    <item>
-      <title>机器的伦理精神？人工伦理精神与信任之探究</title>
-      <link>https://ob-ai-papers.vercel.app/papers/85654</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85654</guid>
-      <description>📝 机器的伦理精神？人工伦理精神与信任之探究
-EN: A Machine's ethos? An inquiry into artificial ethos and trust
-
-💡 聚焦机器能否呈现“人工 ethos（价值立场）”，以及这种拟人化价值表达如何塑造人的信任。仅据题名可判断，论文以机器 ethos 与信任的关系为核心问题；具体研究对象、理论与方法仍待摘要确认。
-
-📚 CHB · 2024 · 引用 11
-👤 Henrik Skaug Sætra
-
-AI 分: 5.0 / 领域分: 4.0</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <category>信任</category><category>伦理</category><category>人机交互</category><category>人工智能伦理</category><category>AI伦理</category><category>人机交互</category><category>智能体</category>
-    </item>    <item>
-      <title>儿童对诡异人形虚拟角色的感知</title>
-      <link>https://ob-ai-papers.vercel.app/papers/85643</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85643</guid>
-      <description>📝 儿童对诡异人形虚拟角色的感知
-EN: Children’s perception of uncanny human-like virtual characters
-
-💡 聚焦儿童如何看待具有人类特征却仍显得“诡异”的虚拟角色，考察拟人化外观引发的认知与情感反应。仅据题名可推断，研究关注儿童对这类角色产生好感、信任或不适的可能性，具体设计与结论尚无法确定。
-
-📚 CHB · 2014 · 引用 31
-👤 Angela Tinwell, Robin J.S. Sloan
-
-AI 分: 3.0 / 领域分: 3.0</description>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <category>人机交互</category><category>儿童</category><category>用户体验</category><category>信任</category><category>虚拟智能体</category><category>人机交互</category><category>拟人化人工智能</category>
-    </item>    <item>
-      <title>AI如何重塑印度职场：理解任务增强、岗位替代、新角色与职位结构变化的任务框架</title>
-      <link>https://ob-ai-papers.vercel.app/papers/85635</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85635</guid>
-      <description>📝 AI如何重塑印度职场：理解任务增强、岗位替代、新角色与职位结构变化的任务框架
-EN: How AI Is Reconfiguring Work in India: A Task-Based Framework for Understanding Augmentation, Displacement, New Roles and the Changing Structure of Jobs
-
-💡 针对印度AI究竟替代还是增强就业的争论，基于任务—岗位—职业—劳动力市场四层框架及多行业证据，区分“技能束高度自动化、人工主要验证”与“人工主导、AI提效”两类影响。样本岗位均经任务增强、任务再分配或形成新角色，需以扩散、劳动力研究与工人转岗政策协同应对。
-
-📚 arXiv:cs.CY · 2026 · 引用 0
-👤 Balaraman Ravindran, V. S. Srividhya, K. S. Venkatraghavan, Gokul S Krishnan
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2611.34065v1</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>工作未来</category><category>工作设计</category><category>就业</category><category>AI治理</category><category>人工智能</category><category>人机协作</category><category>AI治理</category>
-    </item>    <item>
-      <title>代码问题何以沉默？以计算视角审视加拿大理工学院与研究型大学的生成式AI指导</title>
-      <link>https://ob-ai-papers.vercel.app/papers/85634</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85634</guid>
-      <description>📝 代码问题何以沉默？以计算视角审视加拿大理工学院与研究型大学的生成式AI指导
-EN: Silent on Code? A Computing Lens on Generative AI Guidance at Canadian Polytechnics and Research Universities
-
-💡 对加拿大13所职业院校和15所研究型大学的生成式AI指导文件进行编码分析，发现课程决定多下放教师：职业院校更常默认禁用并强调职业准备，高校更关注考核重构。虽12所提及代码，却无一实质规范AI编码助手的署名、考核或许可，显示编程教育治理存在空白。
-
-📚 arXiv:cs.CY · 2026 · 引用 0
-👤 Marco Ho, Michael Pin-Chuan Lin, Rishva Riteshkumar Amin, Daniel Chang, Jeeho Ryoo
-
-AI 分: 5.0 / 领域分: 3.0
-
-📄 PDF: https://arxiv.org/pdf/2611.34094v1</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>教育</category><category>学术诚信</category><category>培训</category><category>AI治理</category><category>GenAI</category><category>AI代码助手</category><category>AI治理</category>
-    </item>    <item>
-      <title>机器学习集成能否超越已公布配额？招生改革下的目标参数化、删失基线与保形区间</title>
-      <link>https://ob-ai-papers.vercel.app/papers/85630</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85630</guid>
-      <description>📝 机器学习集成能否超越已公布配额？招生改革下的目标参数化、删失基线与保形区间
-EN: Do Machine Learning Ensembles Beat Published Quotas? Target Parameterization, Censored Baselines, and Conformal Intervals Under Admissions Reform
-
-💡 以越南2022—2026年26,895条本科项目年度数据及滞后职业空缺信号，对比机器学习、集成模型、删失计量模型与已公布招生配额。因62.8%的项目恰招满，未锚定增长率模型失准；改用招生填充率使2024年MAE下降21.5%，双阶段堆叠模型总体最优，并提升TreeSHAP归因能力。
-
-📚 arXiv:cs.LG · 2026 · 引用 0
-👤 Dat Tat Mai, James Jin Kang
-
-AI 分: 4.0 / 领域分: 3.0
-
-📄 PDF: https://arxiv.org/pdf/2611.34104v1</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>教育</category><category>招生决策</category><category>预测分析</category><category>机器学习</category><category>集成学习</category><category>可解释 AI</category>
-    </item>    <item>
-      <title>AI会取代初级员工吗？任务复杂度如何降低自动化风险</title>
-      <link>https://ob-ai-papers.vercel.app/papers/85627</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85627</guid>
-      <description>📝 AI会取代初级员工吗？任务复杂度如何降低自动化风险
-EN: Will AI Replace Juniors? How Task Complexity Reduces Automation Risk
-
-💡 基于对德国1,435家信息与制造企业经理的预注册随机实验，比较结构化标准任务与需专业判断的复杂任务。复杂任务使经理以AI替代初级员工的意愿下降0.54分，并提高人类监督的重要性；经理普遍预期AI减少各层级招聘，但对初级岗位冲击更大。
-
-📚 arXiv:econ.GN · 2026 · 引用 0
-👤 Vincent Rost, Fabian Stephany
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2611.34099v1</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>招聘</category><category>工作设计</category><category>工作未来</category><category>人机协作</category><category>AI工具</category><category>人机协作</category>
-    </item>    <item>
-      <title>程序推断作为记忆：从OKF结构化情节中学习招聘者决策程序，用于多会话招聘助手</title>
-      <link>https://ob-ai-papers.vercel.app/papers/85625</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85625</guid>
-      <description>📝 程序推断作为记忆：从OKF结构化情节中学习招聘者决策程序，用于多会话招聘助手
-EN: Procedure Inference as Memory: Learning Recruiter Decision Procedures from OKF-Structured Episodes in Multi-Session Hiring Assistants
-
-💡 为多会话招聘助手构建OKF索引情节记忆与可复用程序记忆，通过提示反思或强化学习学习招聘决策程序。OKF检索在偏好高度重合场景的F1达0.93—0.95，优于完整历史与对话搜索，且少用69%上下文令牌；程序记忆最多减少39%对话轮次。
-
-📚 arXiv:cs.AI · 2026 · 引用 0
-👤 Praveen Kumar Bodigutla, Yizhi Zhang, Sai Vivek Kanaparthy, Arup De
-
-AI 分: 5.0 / 领域分: 4.0
-
-📄 PDF: https://arxiv.org/pdf/2611.34576v1</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>招聘</category><category>知识管理</category><category>决策</category><category>人机交互</category><category>LLM</category><category>强化学习</category><category>智能体</category><category>人机交互</category>
     </item>
   </channel>
 </rss>
