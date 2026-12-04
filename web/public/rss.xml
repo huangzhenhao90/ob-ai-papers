@@ -6,9 +6,119 @@
     <atom:link href="https://ob-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>组织行为学 / 营销学 / 管理学领域 AI 论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0000</lastBuildDate>
     <generator>ob-ai-papers export pipeline</generator>
     <item>
+      <title>能力型智能体与黏性工具：韩国公共部门AI领航计划中的LLM工具扩散实验</title>
+      <link>https://ob-ai-papers.vercel.app/papers/86089</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86089</guid>
+      <description>📝 能力型智能体与黏性工具：韩国公共部门AI领航计划中的LLM工具扩散实验
+EN: Capable Agents, Sticky Tools: Tool-Diffusion Experiments with LLM Agents Inspired by a South Korean Public-Sector AI Champion Program
+
+💡 以韩国公共部门AI冠军计划为灵感，用LLM智能体模拟三家机构及校友的工具扩散。探索实验和两项预设高负荷测试显示，扩散主要卡在自制工具与直接交接，而非拒绝；被动上架难促成复用，继承性、部分提示的渠道才出现跨机构复用。
+
+📚 arXiv:cs.CY · 2026 · 引用 0
+👤 Wooyoung Kim, Jui Park, Hosang Shin
+
+AI 分: 5.0 / 领域分: 4.0
+
+📄 PDF: https://arxiv.org/pdf/2612.02884v1</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>组织学习</category><category>知识管理</category><category>培训</category><category>创新扩散</category><category>LLM</category><category>智能体</category><category>人机协作</category>
+    </item>    <item>
+      <title>Can Employers Train AI on Workers' Skills and Physical Traits? Insights from Japanese Law on Managerial Prerogative, Restoration, and Machine Unlearning</title>
+      <link>https://ob-ai-papers.vercel.app/papers/86085</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86085</guid>
+      <description>📝 Can Employers Train AI on Workers' Skills and Physical Traits? Insights from Japanese Law on Managerial Prerogative, Restoration, and Machine Unlearning
+
+💡 基于日本劳动法与民法，分析雇主何时可要求员工提供职业技能和身体特征以训练AI，以及违法指令如何救济。提出“合同授权＋权利滥用”两阶段框架，通过贡献与配合度矩阵判断滥权；确认员工享有免于被AI学习的利益，并探讨机器遗忘作为模型恢复手段的可行性。
+
+📚 arXiv:cs.CY · 2026 · 引用 0
+👤 Yuki Okamura, Tomoya Yamashita, Miho Ikeda, Masanobu Kii
+
+AI 分: 5.0 / 领域分: 4.0
+
+📄 PDF: https://arxiv.org/pdf/2612.03035v1</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>劳动法</category><category>员工权益</category><category>AI伦理</category><category>隐私</category><category>机器学习</category><category>机器遗忘</category><category>AI治理</category>
+    </item>    <item>
+      <title>When EU courts ask for explanations, is XAI fit for purpose?</title>
+      <link>https://ob-ai-papers.vercel.app/papers/86084</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86084</guid>
+      <description>📝 When EU courts ask for explanations, is XAI fit for purpose?
+
+💡 依据欧盟法院判决，归纳自动化决策解释的四项要求：针对个人、揭示实际逻辑、可被理解且可申诉。案例分析显示，局部事后解释对简单模型可基本满足标准，对复杂模型则不忠实、难懂且遗漏争议依据；复杂系统仍需补充信息和针对性程序。
+
+📚 arXiv:cs.LG · 2026 · 引用 0
+👤 Mara Seyfert, Vongai Mitchell Makuwaza, Gunnar König, Timo Freiesleben, Emmanouil Bougiakiotis
+
+AI 分: 5.0 / 领域分: 4.0
+
+📄 PDF: https://arxiv.org/pdf/2612.04020v1</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>招聘</category><category>算法决策</category><category>AI治理</category><category>隐私</category><category>可解释 AI</category><category>机器学习</category><category>算法决策</category><category>AI招聘</category>
+    </item>    <item>
+      <title>Multi-Task Post-Training of Small Language Models for Industrial Job-Person Matching: From SFT Cold-Start to Reinforcement Learning</title>
+      <link>https://ob-ai-papers.vercel.app/papers/86083</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86083</guid>
+      <description>📝 Multi-Task Post-Training of Small Language Models for Industrial Job-Person Matching: From SFT Cold-Start to Reinforcement Learning
+
+💡 面向招聘平台低成本、低延迟的人才匹配，构建基于Qwen3-4B的多任务能力阶梯，以蒸馏串联岗位维度提取、维度匹配和总体匹配，采用SFT冷启动后接GSPO强化学习。SFT与RL显著提升结构化任务，RL在可验证奖励上收益最大；噪声语义判断需SFT先行，总体匹配率约0.64。
+
+📚 arXiv:cs.CL · 2026 · 引用 0
+👤 Fuyuan Zhang, Xiaodong Zhong, Huabi Liang, Ping Lu, Guirong Xu
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2612.04106v1</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>招聘</category><category>HR</category><category>人才匹配</category><category>推荐系统</category><category>LLM</category><category>SFT</category><category>强化学习</category><category>AI招聘</category>
+    </item>    <item>
+      <title>人力资源职能的数字化转型：系统文献综述与研究议程</title>
+      <link>https://ob-ai-papers.vercel.app/papers/86077</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86077</guid>
+      <description>📝 人力资源职能的数字化转型：系统文献综述与研究议程
+EN: Digital Transformation of the Human Resource Function: A Systematic Literature Review and Research Agenda
+
+💡 系统综述175项研究，剖析AI等数字技术如何重塑HR职能。框架区分信息数字化、流程数字化与运营模式全面转型，并指出转型依赖数字与非数字微基础的组合，而非削弱动态能力；现有研究偏重数字化，对存量组织全面转型关注不足。
+
+📚 JMS · 2026 · 引用 0
+👤 Stefan Jooss, Thomas Garavan, Emma Parry
+
+AI 分: 4.0 / 领域分: 5.0</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>HR</category><category>组织变革</category><category>组织学习</category><category>数字化转型</category><category>人工智能</category>
+    </item>    <item>
+      <title>一致还是违背：对性别化人工智能建议的反应</title>
+      <link>https://ob-ai-papers.vercel.app/papers/86014</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86014</guid>
+      <description>📝 一致还是违背：对性别化人工智能建议的反应
+EN: Congruity or Violation: Reactions to Recommendations by Gendered Artificial Intelligence
+
+💡 依据题名推断，研究比较用户对符合或违背性别角色预期的AI推荐的反应，以一致性或刻板印象违背性为核心视角；因未提供摘要，具体实验设计、样本及结果方向无法可靠判断。
+
+📚 CHB · 2026 · 引用 0
+👤 Ziyang Li, Jialei Zhang, Yan Wang
+
+AI 分: 5.0 / 领域分: 5.0</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>消费者行为</category><category>偏见</category><category>人机交互</category><category>推荐系统</category><category>算法决策</category><category>公平性</category>
+    </item>    <item>
+      <title>学习者如何回应传递社交导向非任务信息的教学智能体：对学生学习、感知与体验的影响</title>
+      <link>https://ob-ai-papers.vercel.app/papers/86002</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86002</guid>
+      <description>📝 学习者如何回应传递社交导向非任务信息的教学智能体：对学生学习、感知与体验的影响
+EN: How do learners respond to pedagogical agents that deliver social-oriented non-task messages? Impact on student learning, perceptions, and experiences
+
+💡 以学习者为对象，考察教学智能体传递社交性非任务消息后对学习结果、认知感知与学习体验的影响；因无摘要，无法判断效应方向及显著性。
+
+📚 CHB · 2012 · 引用 53
+👤 George Veletsianos
+
+AI 分: 5.0 / 领域分: 3.0</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>教育</category><category>人机交互</category><category>学习体验</category><category>社会互动</category><category>教学智能体</category><category>人机交互</category>
+    </item>    <item>
       <title>Examining Facility-Level Biases and Harms Through Misconduct Data, An Input to Carceral Algorithms</title>
       <link>https://ob-ai-papers.vercel.app/papers/85997</link>
       <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85997</guid>
@@ -375,123 +485,6 @@ EN: Physiological signals anticipatory computing for individual emotional state 
 AI 分: 3.0 / 领域分: 4.0</description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>人机交互</category><category>情绪识别</category><category>创造力</category><category>隐私</category><category>情感计算</category><category>机器学习</category><category>可穿戴计算</category>
-    </item>    <item>
-      <title>超越角色提示：潜在条件化语言模型作为具备心理测量效度的合成受访者</title>
-      <link>https://ob-ai-papers.vercel.app/papers/85806</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85806</guid>
-      <description>📝 超越角色提示：潜在条件化语言模型作为具备心理测量效度的合成受访者
-EN: Beyond Persona Prompting: Latent-Conditioned Language Models as Psychometrically Valid Synthetic Respondents
-
-💡 检验人格提示式LLM能否充当“硅样本”，发现其仅弱复现人类因素结构。冻结指令模型，以软前缀和低秩适配器注入由人类数据估计的五维大五人格潜变量，并从词元概率读取李克特作答。合成群体因素吻合度约0.85，跨量表迁移约0.80，且能复现未注入特质的外部效标关联。
-
-📚 arXiv:cs.CL · 2026 · 引用 0
-👤 Nicola Milano, Davide Marocco
-
-AI 分: 5.0 / 领域分: 4.0
-
-📄 PDF: https://arxiv.org/pdf/2611.35882v1</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>心理测量</category><category>人格心理学</category><category>调查方法</category><category>合成受访者</category><category>LLM</category><category>参数高效微调</category><category>合成数据</category>
-    </item>    <item>
-      <title>RobustOPT：面向鲁棒优化与分布鲁棒优化的人机协同建模系统</title>
-      <link>https://ob-ai-papers.vercel.app/papers/85805</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85805</guid>
-      <description>📝 RobustOPT：面向鲁棒优化与分布鲁棒优化的人机协同建模系统
-EN: RobustOPT: A Human--AI Collaborative Modeling System for Robust and Distributionally Robust Optimization
-
-💡 针对鲁棒与分布鲁棒优化中数学改写门槛高、交互与校验不足的问题，构建LLM原生协同建模系统：由LLM推导显式改写并生成求解器代码，以可定制记忆复用专家知识，并通过点式检查评估可行性与最坏成本。实验显示，记忆模块提高测试通过率，点式检查可发现参照结果一致性掩盖的改写错误。
-
-📚 arXiv:cs.AI · 2026 · 引用 0
-👤 Shuang Jin, Jinbiao Chen, Guoyun Zhang, Yue Zhao, Junyu Zhang
-
-AI 分: 5.0 / 领域分: 3.0
-
-📄 PDF: https://arxiv.org/pdf/2611.36162v1</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>决策</category><category>人机协作</category><category>知识管理</category><category>LLM</category><category>人机协作</category><category>代码生成</category>
-    </item>    <item>
-      <title>CLASH：利用两阶段LLM框架检测多文档政策语料中的矛盾</title>
-      <link>https://ob-ai-papers.vercel.app/papers/85804</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85804</guid>
-      <description>📝 CLASH：利用两阶段LLM框架检测多文档政策语料中的矛盾
-EN: CLASH: Detecting Contradictions in Multi-Document Policy Corpora with a Two-Stage LLM framework
-
-💡 针对组织多文档规则相互矛盾且人工审查不可扩展的问题，提出两阶段LLM框架CLASH：先以情境增强嵌入和矛盾感知重排检索候选条款对，再结合源文档语境验证。其F1达0.840—0.921，显著优于NLI与整文档提示，并发现5处经人工核实的真实矛盾。
-
-📚 arXiv:cs.CL · 2026 · 引用 0
-👤 Abdullah As Sami, Youjian Tang, Trung Lam, John Licato
-
-AI 分: 5.0 / 领域分: 3.0
-
-📄 PDF: https://arxiv.org/pdf/2611.36774v1</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>知识管理</category><category>组织治理</category><category>政策合规</category><category>文本挖掘</category><category>LLM</category><category>语义检索</category><category>自然语言推理</category>
-    </item>    <item>
-      <title>消费者—AI智能体互动中的不确定性与信任动态</title>
-      <link>https://ob-ai-papers.vercel.app/papers/85802</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85802</guid>
-      <description>📝 消费者—AI智能体互动中的不确定性与信任动态
-EN: Uncertainty and trust dynamics in consumer–
-                    &amp;lt;scp&amp;gt;AI&amp;lt;/scp&amp;gt;
-                    agent interactions
-
-💡 针对消费者委托AI代理时的不确定性与信任，基于AI对齐文献构建分析框架，将不确定性区分为偏好、决策过程和结果对齐三类，并映射探索性、简单高风险及复杂高风险情境。理解、控制和定制代理有助于降低不确定性并校准信任。
-
-📚 JCP · 2026 · 引用 1
-👤 Erik Hermann, Stefano Puntoni, David A. Schweidel
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jcpy.70049</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>消费者行为</category><category>信任</category><category>人机交互</category><category>营销</category><category>AI代理</category><category>算法决策</category><category>可解释AI</category>
-    </item>    <item>
-      <title>我是(AI)吗？技术身份侵占理论</title>
-      <link>https://ob-ai-papers.vercel.app/papers/85789</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85789</guid>
-      <description>📝 我是(AI)吗？技术身份侵占理论
-EN: Who Am (A)I? A theory of technological identity encroachment
-
-💡 聚焦AI日益拟人化后，技术如何由工具转为身份参照并侵入个体自我认知；通过理论建构提出“技术身份侵占”框架，解释其作用机制及对自我边界的潜在影响。
-
-📚 ROB · 2026 · 引用 0
-👤 Eric M. Anicich, Yidan Yin, Alys Ferragamo, Maya J. Cratsley
-
-AI 分: 5.0 / 领域分: 5.0</description>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
-      <category>身份认同</category><category>人机协作</category><category>工作未来</category><category>人工智能</category><category>人机交互</category>
-    </item>    <item>
-      <title>生成式AI是助手还是陪伴者？健康信息寻求与AI生成建议采纳意愿的双路径模型</title>
-      <link>https://ob-ai-papers.vercel.app/papers/85767</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85767</guid>
-      <description>📝 生成式AI是助手还是陪伴者？健康信息寻求与AI生成建议采纳意愿的双路径模型
-EN: Generative AI as Assistant or Companion? A Dual-Path Model of Health Information-Seeking and AI-Generated Advice Adoption Intentions
-
-💡 以双路径模型区分生成式AI作为“助手”与“陪伴者”的角色，考察其对健康信息寻求及AI建议采纳意愿的影响；模型主张工具性支持与关系性陪伴通过不同路径发挥作用。
-
-📚 CHB · 2026 · 引用 0
-👤 Joon Soo Lim, Nalae Hong
-
-AI 分: 5.0 / 领域分: 4.0</description>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
-      <category>消费者行为</category><category>健康信息寻求</category><category>信任</category><category>人机协作</category><category>GenAI</category><category>人机交互</category>
-    </item>    <item>
-      <title>复杂问题需复杂分析：超越对生成式AI的病理化及其使用的污名化</title>
-      <link>https://ob-ai-papers.vercel.app/papers/85751</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85751</guid>
-      <description>📝 复杂问题需复杂分析：超越对生成式AI的病理化及其使用的污名化
-EN: Complex analyses for complex problems: Beyond the pathologization of Generative AI and the stigmatization of its use
-
-💡 反驳大语言模型必然损害管理知识的观点：知识退化并非源于个体误用，而更多受既有制度缺陷和筛选机制制约；仅关注强化回路还会忽视生产性使用、稀缺溢价及把关收紧等二阶效应，主张治理系统性问题而非污名化LLM。
-
-📚 HR · 2026 · 引用 1
-👤 Stratos E. Ramoglou, Matthew A. Cronin
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://doi.org/10.1177/00187267261508362</description>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-      <category>知识管理</category><category>组织学习</category><category>AI治理</category><category>GenAI</category><category>LLM</category><category>AI治理</category>
     </item>
   </channel>
 </rss>
