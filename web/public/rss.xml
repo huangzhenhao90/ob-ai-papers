@@ -6,9 +6,118 @@
     <atom:link href="https://ob-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>组织行为学 / 营销学 / 管理学领域 AI 论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 00:00:00 +0000</lastBuildDate>
     <generator>ob-ai-papers export pipeline</generator>
     <item>
+      <title>MayDay：工作场所陪伴型人工智能</title>
+      <link>https://ob-ai-papers.vercel.app/papers/86167</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86167</guid>
+      <description>📝 MayDay：工作场所陪伴型人工智能
+EN: MayDay, Workplace Companion AI
+
+💡 MayDay通过优先级通知、干扰过滤、任务恢复、个性化休息及社交提醒管理职场中断与认知负荷；采用用户中心设计，旨在同步提升专注度、生产力和身心福祉。
+
+📚 arXiv:cs.HC · 2026 · 引用 0
+👤 Azarang Etemadi, Pavankumar Chandankar, Gururaj Shetty
+
+AI 分: 5.0 / 领域分: 4.0
+
+📄 PDF: https://arxiv.org/pdf/2612.05502v1</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <category>工作设计</category><category>员工幸福感</category><category>人机协作</category><category>人机交互</category><category>算法管理</category>
+    </item>    <item>
+      <title>大语言模型优化简历，重塑招聘候选人排序</title>
+      <link>https://ob-ai-papers.vercel.app/papers/86163</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86163</guid>
+      <description>📝 大语言模型优化简历，重塑招聘候选人排序
+EN: Resume optimization with large language models disrupts candidate rankings in recruitment
+
+💡 基于真实简历和职位描述，模拟三种开源大语言模型在四种提示策略下连续改写八类职业简历，并以相似度模拟算法筛选。改写使简历趋同，一步即替换前五名中过半候选人；37%—74%的新增表述无原始依据，核验后也难恢复原排名。
+
+📚 arXiv:cs.CY · 2026 · 引用 0
+👤 Marzio Di Vece, Fosca Giannotti, Dino Pedreschi, Luca Pappalardo
+
+AI 分: 5.0 / 领域分: 4.0
+
+📄 PDF: https://arxiv.org/pdf/2612.05930v1</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <category>招聘</category><category>公平性</category><category>伦理</category><category>GenAI</category><category>LLM</category><category>AI招聘</category><category>算法决策</category>
+    </item>    <item>
+      <title>人员选拔中应聘者文章的计算机评分初步研究</title>
+      <link>https://ob-ai-papers.vercel.app/papers/86111</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86111</guid>
+      <description>📝 人员选拔中应聘者文章的计算机评分初步研究
+EN: Initial investigation into computer scoring of candidate essays for personnel selection.
+
+💡 针对人员选拔中候选人文章评分成本高、一致性不足的问题，初步比较计算机自动评分与人工评价，考察其评分效度及作为选拔辅助工具的可行性。
+
+📚 JAP · 2016 · 引用 106
+👤 Michael C. Campion, Michael A. Campion, Emily D. Campion, Matthew H. Reider
+
+AI 分: 5.0 / 领域分: 5.0</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <category>招聘</category><category>HR</category><category>绩效评估</category><category>算法管理</category><category>AI招聘</category><category>自然语言处理</category><category>算法决策</category>
+    </item>    <item>
+      <title>法律决策中的AI建议影响裁量判断与共情参与</title>
+      <link>https://ob-ai-papers.vercel.app/papers/86104</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86104</guid>
+      <description>📝 法律决策中的AI建议影响裁量判断与共情参与
+EN: AI advice in legal decision-making shapes discretionary judgments and empathic engagement
+
+💡 聚焦AI建议如何影响法律决策：当决策者面对可裁量事项时，AI建议不仅提供信息参照，还会塑造其主观判断及对当事人处境的共情投入，进而影响司法裁量。
+
+📚 CHB · 2026 · 引用 0
+👤 Eva-Madeleine Schmidt, Erik Tuchtfeld, Mengchen Dong
+
+AI 分: 5.0 / 领域分: 3.0</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <category>法律</category><category>决策</category><category>人机协作</category><category>伦理</category><category>算法决策</category><category>人机交互</category>
+    </item>    <item>
+      <title>人类何时服从AI：AI服从量表开发及AI服从的双路径动机框架</title>
+      <link>https://ob-ai-papers.vercel.app/papers/86103</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86103</guid>
+      <description>📝 人类何时服从AI：AI服从量表开发及AI服从的双路径动机框架
+EN: When Humans Obey AI: Development of the Obedience to Artificial Intelligence Scale and a Dual-Pathway Motivational Framework of Obedience to AI
+
+💡 聚焦人们服从人工智能的心理动因，开发“AI服从”量表，并提出双路径动机框架，用于刻画和解释个体服从AI的差异。
+
+📚 CHB · 2026 · 引用 0
+👤 Gabriel R. Lau, Eddie M.W. Tong, Yeun Joon Kim, Andree Hartanto
+
+AI 分: 5.0 / 领域分: 4.0</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <category>人机协作</category><category>信任</category><category>决策</category><category>人机交互</category>
+    </item>    <item>
+      <title>对话式AI过度个性化：面向AI介导披露中组合互动线索的隐私计算优化</title>
+      <link>https://ob-ai-papers.vercel.app/papers/86102</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86102</guid>
+      <description>📝 对话式AI过度个性化：面向AI介导披露中组合互动线索的隐私计算优化
+EN: When conversational AI personalises too much: Refining privacy calculus for bundled interactional cues in AI-mediated disclosure
+
+💡 考察对话式AI个性化过程中多种交互线索如何共同影响用户信息披露，并修订隐私计算模型，以纳入捆绑式交互线索及个性化风险。
+
+📚 CHB · 2026 · 引用 1
+👤 Khanh Duy Phan, Bao Quoc Truong-Dinh
+
+AI 分: 5.0 / 领域分: 4.0</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <category>隐私</category><category>人机交互</category><category>个性化</category><category>消费者行为</category><category>对话式AI</category><category>人机交互</category>
+    </item>    <item>
+      <title>PISA 2015协作问题解决评估：计算机智能体能否替代人类？</title>
+      <link>https://ob-ai-papers.vercel.app/papers/86096</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86096</guid>
+      <description>📝 PISA 2015协作问题解决评估：计算机智能体能否替代人类？
+EN: The assessment of collaborative problem solving in PISA 2015: Can computer agents replace humans?
+
+💡 比较计算机代理与人类在PISA 2015协作问题解决评估中的作用，检验计算机代理能否模拟或替代人类完成协作能力评估。
+
+📚 CHB · 2020 · 引用 61
+👤 Katharina Herborn, Matthias Stadler, Maida Mustafić, Samuel Greiff
+
+AI 分: 5.0 / 领域分: 3.0</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <category>教育</category><category>绩效评估</category><category>人机协作</category><category>智能体</category><category>计算机代理</category><category>人机交互</category>
+    </item>    <item>
       <title>能力型智能体与黏性工具：韩国公共部门AI领航计划中的LLM工具扩散实验</title>
       <link>https://ob-ai-papers.vercel.app/papers/86089</link>
       <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86089</guid>
@@ -26,10 +135,11 @@ AI 分: 5.0 / 领域分: 4.0
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>组织学习</category><category>知识管理</category><category>培训</category><category>创新扩散</category><category>LLM</category><category>智能体</category><category>人机协作</category>
     </item>    <item>
-      <title>Can Employers Train AI on Workers' Skills and Physical Traits? Insights from Japanese Law on Managerial Prerogative, Restoration, and Machine Unlearning</title>
+      <title>雇主能否利用员工技能与身体特征训练AI：日本法关于管理权、恢复与机器遗忘的启示</title>
       <link>https://ob-ai-papers.vercel.app/papers/86085</link>
       <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86085</guid>
-      <description>📝 Can Employers Train AI on Workers' Skills and Physical Traits? Insights from Japanese Law on Managerial Prerogative, Restoration, and Machine Unlearning
+      <description>📝 雇主能否利用员工技能与身体特征训练AI：日本法关于管理权、恢复与机器遗忘的启示
+EN: Can Employers Train AI on Workers' Skills and Physical Traits? Insights from Japanese Law on Managerial Prerogative, Restoration, and Machine Unlearning
 
 💡 基于日本劳动法与民法，分析雇主何时可要求员工提供职业技能和身体特征以训练AI，以及违法指令如何救济。提出“合同授权＋权利滥用”两阶段框架，通过贡献与配合度矩阵判断滥权；确认员工享有免于被AI学习的利益，并探讨机器遗忘作为模型恢复手段的可行性。
 
@@ -42,10 +152,11 @@ AI 分: 5.0 / 领域分: 4.0
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>劳动法</category><category>员工权益</category><category>AI伦理</category><category>隐私</category><category>机器学习</category><category>机器遗忘</category><category>AI治理</category>
     </item>    <item>
-      <title>When EU courts ask for explanations, is XAI fit for purpose?</title>
+      <title>欧盟法院要求解释时，XAI是否适用？</title>
       <link>https://ob-ai-papers.vercel.app/papers/86084</link>
       <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86084</guid>
-      <description>📝 When EU courts ask for explanations, is XAI fit for purpose?
+      <description>📝 欧盟法院要求解释时，XAI是否适用？
+EN: When EU courts ask for explanations, is XAI fit for purpose?
 
 💡 依据欧盟法院判决，归纳自动化决策解释的四项要求：针对个人、揭示实际逻辑、可被理解且可申诉。案例分析显示，局部事后解释对简单模型可基本满足标准，对复杂模型则不忠实、难懂且遗漏争议依据；复杂系统仍需补充信息和针对性程序。
 
@@ -58,10 +169,11 @@ AI 分: 5.0 / 领域分: 4.0
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>招聘</category><category>算法决策</category><category>AI治理</category><category>隐私</category><category>可解释 AI</category><category>机器学习</category><category>算法决策</category><category>AI招聘</category>
     </item>    <item>
-      <title>Multi-Task Post-Training of Small Language Models for Industrial Job-Person Matching: From SFT Cold-Start to Reinforcement Learning</title>
+      <title>面向工业岗位—人员匹配的小型语言模型多任务后训练：从SFT冷启动到强化学习</title>
       <link>https://ob-ai-papers.vercel.app/papers/86083</link>
       <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86083</guid>
-      <description>📝 Multi-Task Post-Training of Small Language Models for Industrial Job-Person Matching: From SFT Cold-Start to Reinforcement Learning
+      <description>📝 面向工业岗位—人员匹配的小型语言模型多任务后训练：从SFT冷启动到强化学习
+EN: Multi-Task Post-Training of Small Language Models for Industrial Job-Person Matching: From SFT Cold-Start to Reinforcement Learning
 
 💡 面向招聘平台低成本、低延迟的人才匹配，构建基于Qwen3-4B的多任务能力阶梯，以蒸馏串联岗位维度提取、维度匹配和总体匹配，采用SFT冷启动后接GSPO强化学习。SFT与RL显著提升结构化任务，RL在可验证奖励上收益最大；噪声语义判断需SFT先行，总体匹配率约0.64。
 
@@ -376,115 +488,6 @@ AI 分: 5.0 / 领域分: 5.0
 📄 PDF: https://arxiv.org/pdf/2611.38336v1</description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>招聘</category><category>公平性</category><category>偏见</category><category>HR</category><category>LLM</category><category>AI招聘</category><category>算法决策</category>
-    </item>    <item>
-      <title>评论：强大言辞与说服性机器的伦理使用</title>
-      <link>https://ob-ai-papers.vercel.app/papers/85874</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85874</guid>
-      <description>📝 评论：强大言辞与说服性机器的伦理使用
-EN: Commentary: The Ethical Use of Powerful Words and Persuasive Machines
-
-💡 围绕强力措辞与AI说服机器的伦理边界展开评论：在组织、营销等说服场景中，应以透明、尊重受众自主性的方式使用相关技术，避免操控、滥用和权力不对等，并建立责任约束。
-
-📚 JM · 2020 · 引用 19
-👤 Judith Donath
-
-AI 分: 5.0 / 领域分: 5.0</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>伦理</category><category>组织传播</category><category>营销</category><category>AI治理</category><category>人机交互</category>
-    </item>    <item>
-      <title>自适应新产品监管：减少监督能否促进更好的开发实践？</title>
-      <link>https://ob-ai-papers.vercel.app/papers/85864</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85864</guid>
-      <description>📝 自适应新产品监管：减少监督能否促进更好的开发实践？
-EN: Regulating Adaptive New Products: Can Less Oversight Lead to Better Development Practices?
-
-💡 针对可上市后持续更新且性能难核验的AI医疗设备，构建两阶段博弈模型，比较重新审批与预设更新免复审路径。发现适度放松监管可提高用户福利并强化首发真实申报；当改进潜力高且监管识别能力强时，重新审批仍更优。
-
-📚 MgmtSci · 2026 · 引用 10
-👤 Jiayi Lai, Liang Xu, Xin Fang, Tinglong Dai
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://doi.org/10.2139/ssrn.5009572</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>AI治理</category><category>监管</category><category>医疗设备</category><category>创新</category><category>AI治理</category>
-    </item>    <item>
-      <title>数据—创新互补性与企业成长</title>
-      <link>https://ob-ai-papers.vercel.app/papers/85860</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85860</guid>
-      <description>📝 数据—创新互补性与企业成长
-EN: Data-Innovation Complementarity and Firm Growth
-
-💡 利用美国数据泄露通知法分阶段实施带来的外生冲击和发明人专利数据，检验数据安全与创新能力的互补性。高互补企业将安全专家嵌入非安全研发团队后增加产品、流程及AI专利，并避免资产和市场价值收缩；其机制是复用安全知识为创新资本。
-
-📚 MgmtSci · 2026 · 引用 8
-👤 Anastassia Fedyk, Orlando Gomes, Roxana Mihet, Kumar Rishabh
-
-AI 分: 3.0 / 领域分: 5.0
-
-📄 PDF: https://doi.org/10.2139/ssrn.4559921</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>数据治理</category><category>组织学习</category><category>知识管理</category><category>创新</category><category>AI创新</category>
-    </item>    <item>
-      <title>AI介导的沟通可减少基于观点的网络隔离</title>
-      <link>https://ob-ai-papers.vercel.app/papers/85831</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85831</guid>
-      <description>📝 AI介导的沟通可减少基于观点的网络隔离
-EN: AI-mediated communication can reduce opinion-based network segregation
-
-💡 标题显示，AI介导的沟通可能通过改变互动方式，削弱网络中的意见隔离；但因缺少摘要，具体机制、样本与适用边界尚不明确。
-
-📚 CHB · 2026 · 引用 0
-👤 Faria Huq, Elijah L. Claggett, Hirokazu Shirado
-
-AI 分: 5.0 / 领域分: 5.0</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>沟通</category><category>社会网络</category><category>意见极化</category><category>人机协作</category><category>AI介导沟通</category>
-    </item>    <item>
-      <title>超越人类多样性：AI团队成员在塑造团队绩效中的作用</title>
-      <link>https://ob-ai-papers.vercel.app/papers/85830</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85830</guid>
-      <description>📝 超越人类多样性：AI团队成员在塑造团队绩效中的作用
-EN: Beyond Human Diversity: AI Team Member’s Role in Shaping Team Performance
-
-💡 从超越人类多样性的视角，将AI视为团队中的新型成员与异质性来源，考察其角色、能力及协作如何影响团队互动和整体绩效。核心启示是，AI成员不仅是工具性补充，也会改变团队的结构、过程与产出，不能仅用传统员工多样性框架加以理解。
-
-📚 CHB · 2026 · 引用 0
-👤 Zihan Xiao, Eleni Georganta, Anna-Sophie Ulfert-Blank
-
-AI 分: 5.0 / 领域分: 5.0</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>团队</category><category>人机协作</category><category>绩效评估</category><category>工作设计</category><category>人机协作</category>
-    </item>    <item>
-      <title>内容伪装：多样化发帖模式如何影响人类检测AI社交机器人</title>
-      <link>https://ob-ai-papers.vercel.app/papers/85828</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85828</guid>
-      <description>📝 内容伪装：多样化发帖模式如何影响人类检测AI社交机器人
-EN: Content camouflage: How diversified posting patterns influence human detection of AI-enabled social bots
-
-💡 题名聚焦AI社交机器人的“内容伪装”：通过操纵发帖模式并让参与者识别机器人，检验多样化内容是否改变人类检测判断；推断其核心结论是，变化更丰富、贴近人类的内容模式会降低机器身份的可识别性。
-
-📚 CHB · 2026 · 引用 2
-👤 C.J. Saucier, M. Wack, D. Linvill, A. Okoronkwo, G. Tatineni
-
-AI 分: 5.0 / 领域分: 3.0</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机交互</category><category>社交机器人</category><category>信任</category><category>机器人</category><category>机器学习</category>
-    </item>    <item>
-      <title>生理信号前瞻性计算：个体情绪状态与创造性思维</title>
-      <link>https://ob-ai-papers.vercel.app/papers/85820</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/85820</guid>
-      <description>📝 生理信号前瞻性计算：个体情绪状态与创造性思维
-EN: Physiological signals anticipatory computing for individual emotional state and creativity thinking
-
-💡 探讨以生理信号开展预计算，利用感知数据和预测模型提前推断个体情绪状态及创造性思维状态，为个性化计算和创造性支持提供依据；同时需关注测量可靠性、隐私与算法偏差。
-
-📚 CHB · 2019 · 引用 16
-👤 Chin-Feng Lai, Ying-Hsun Lai, Ren-Hung Hwang, Tien-Chi Huang
-
-AI 分: 3.0 / 领域分: 4.0</description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机交互</category><category>情绪识别</category><category>创造力</category><category>隐私</category><category>情感计算</category><category>机器学习</category><category>可穿戴计算</category>
     </item>
   </channel>
 </rss>
