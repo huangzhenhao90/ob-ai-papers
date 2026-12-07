@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-06T09:54:20.221855Z",
+  "generated_at": "2026-12-07T11:05:46.516745Z",
   "totals": {
-    "papers_indexed": 66744,
-    "papers_scored": 34449,
-    "papers_ai_relevant": 3069
+    "papers_indexed": 66760,
+    "papers_scored": 34649,
+    "papers_ai_relevant": 3071
   },
   "journals": [
     {
@@ -20,7 +20,7 @@
       "lang": "en",
       "publisher_toc": "https://www.sciencedirect.com/journal/computers-in-human-behavior",
       "papers_indexed": 6727,
-      "papers_ai_relevant": 554
+      "papers_ai_relevant": 555
     },
     {
       "abbr": "AMJ",
@@ -123,7 +123,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://www.sciencedirect.com/journal/organizational-behavior-and-human-decision-processes",
-      "papers_indexed": 1693,
+      "papers_indexed": 1694,
       "papers_ai_relevant": 8
     },
     {
@@ -255,7 +255,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://academic.oup.com/jcr",
-      "papers_indexed": 2544,
+      "papers_indexed": 2545,
       "papers_ai_relevant": 22
     },
     {
@@ -313,7 +313,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://onlinelibrary.wiley.com/journal/15327663",
-      "papers_indexed": 1190,
+      "papers_indexed": 1191,
       "papers_ai_relevant": 26
     },
     {
@@ -356,7 +356,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://journals.sagepub.com/loi/hum",
-      "papers_indexed": 2484,
+      "papers_indexed": 2485,
       "papers_ai_relevant": 14
     },
     {
@@ -371,7 +371,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://onlinelibrary.wiley.com/journal/14676486",
-      "papers_indexed": 2379,
+      "papers_indexed": 2382,
       "papers_ai_relevant": 38
     },
     {
@@ -400,7 +400,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://onlinelibrary.wiley.com/journal/1099050X",
-      "papers_indexed": 1366,
+      "papers_indexed": 1367,
       "papers_ai_relevant": 34
     },
     {
@@ -499,8 +499,8 @@
       ],
       "lang": "en",
       "publisher_toc": "https://arxiv.org/",
-      "papers_indexed": 4070,
-      "papers_ai_relevant": 1382
+      "papers_indexed": 4078,
+      "papers_ai_relevant": 1383
     }
   ],
   "facets": {
@@ -523,7 +523,7 @@
       "2014": 8,
       "2015": 4,
       "2016": 12,
-      "2017": 24,
+      "2017": 25,
       "2018": 48,
       "2019": 85,
       "2020": 75,
@@ -532,14 +532,14 @@
       "2023": 351,
       "2024": 410,
       "2025": 684,
-      "2026": 1047,
+      "2026": 1048,
       "2027": 5
     },
     "journals": {
-      "CHB": 554,
+      "CHB": 555,
       "arXiv:cs.HC": 289,
       "arXiv:cs.AI": 283,
-      "arXiv:cs.CY": 278,
+      "arXiv:cs.CY": 279,
       "MgmtSci": 261,
       "ISR": 172,
       "arXiv:cs.CL": 161,
@@ -597,10 +597,10 @@
       "arXiv:math.OC": 1
     },
     "topic_tags": {
-      "人机协作": 924,
-      "消费者行为": 623,
-      "决策": 559,
-      "信任": 475,
+      "人机协作": 925,
+      "消费者行为": 624,
+      "决策": 560,
+      "信任": 477,
       "伦理": 440,
       "算法管理": 409,
       "营销": 371,
@@ -618,7 +618,7 @@
       "算法决策": 181,
       "工作设计": 180,
       "组织学习": 179,
-      "HR": 157,
+      "HR": 158,
       "绩效评估": 128,
       "战略": 127,
       "培训": 121,
@@ -651,8 +651,8 @@
     "ai_type_tags": {
       "机器学习": 1016,
       "LLM": 890,
-      "算法决策": 710,
-      "人机交互": 648,
+      "算法决策": 711,
+      "人机交互": 649,
       "GenAI": 594,
       "人机协作": 445,
       "AI治理": 408,
@@ -662,7 +662,7 @@
       "ChatGPT": 154,
       "机器人": 153,
       "可解释AI": 147,
-      "可解释 AI": 111,
+      "可解释 AI": 112,
       "自然语言处理": 102,
       "深度学习": 76,
       "AI招聘": 71,
