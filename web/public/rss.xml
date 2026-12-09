@@ -6,9 +6,69 @@
     <atom:link href="https://ob-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>组织行为学 / 营销学 / 管理学领域 AI 论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate>
     <generator>ob-ai-papers export pipeline</generator>
     <item>
+      <title>内容探索之路：用户生成的链接如何促进在线探索</title>
+      <link>https://ob-ai-papers.vercel.app/papers/86581</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86581</guid>
+      <description>📝 内容探索之路：用户生成的链接如何促进在线探索
+EN: The Quest for Content: How User-Generated Links can Facilitate Online Exploration
+
+💡 结合YouTube网络分析、随机重接线及七项网络实验，发现用户生成链接与算法推荐并存的双重网络能发挥内容经纪作用，缩短用户找到理想内容的时间，提高产品评分和探索满意度；该效应在动态网络及另一内容网站中得到复现。
+
+📚 JMR · 2012 · 引用 89
+👤 Jacob Goldenberg, Gal Oestreicher-Singer, Shachar Reichman
+
+AI 分: 3.0 / 领域分: 5.0</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>推荐系统</category><category>消费者行为</category><category>人机交互</category><category>推荐算法</category>
+    </item>    <item>
+      <title>机器预测与因果解释：一项田野实验的证据</title>
+      <link>https://ob-ai-papers.vercel.app/papers/86351</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86351</guid>
+      <description>📝 机器预测与因果解释：一项田野实验的证据
+EN: Machine Predictions and Causal Explanations: Evidence from a Field Experiment
+
+💡 对投资分析师开展为期六个月的随机现场实验，发现机器学习预测会形成“决策—解释”权衡：可改善决策却削弱因果解释，且对经验较少者尤为明显，表明AI辅助可能损害决策背后的理解积累。
+
+📚 OrgSci · 2026 · 引用 0
+👤 Xi Kang, Hyunjin Kim
+
+AI 分: 5.0 / 领域分: 5.0</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>决策</category><category>人机协作</category><category>算法管理</category><category>可解释性</category><category>机器学习</category><category>算法决策</category><category>人机协作</category><category>可解释AI</category>
+    </item>    <item>
+      <title>人们虽认为不透明的AI决策较难理解，却自信能够理解</title>
+      <link>https://ob-ai-papers.vercel.app/papers/86324</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86324</guid>
+      <description>📝 人们虽认为不透明的AI决策较难理解，却自信能够理解
+EN: People believe they personally understand opaque AI decisions even though they judge them as less understandable
+
+💡 考察个体面对不透明AI决策时的理解体验，发现人们虽认为此类决策较难理解，却仍相信自己掌握其含义，揭示主观理解信心与可理解性评价之间的偏差及潜在过度自信。
+
+📚 CHB · 2026 · 引用 0
+👤 Zoe A. Purcell, Steven A. Sloman, Jean-François Bonnefon
+
+AI 分: 5.0 / 领域分: 4.0</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>算法决策</category><category>可解释性</category><category>信任</category><category>认知偏差</category><category>黑箱AI</category><category>算法决策</category><category>可解释AI</category>
+    </item>    <item>
+      <title>博士顶点项目理论作为大学排名指标：机器学习方法的启示</title>
+      <link>https://ob-ai-papers.vercel.app/papers/86323</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86323</guid>
+      <description>📝 博士顶点项目理论作为大学排名指标：机器学习方法的启示
+EN: Doctoral capstone theories as indicators of university rankings: Insights from a machine learning approach
+
+💡 探讨博士项目capstone理论能否反映大学质量与排名，并运用机器学习检验其指标价值，表明理论成果可作为大学排名体系的补充性评价信号。
+
+📚 CHB · 2025 · 引用 2
+👤 Ionut Dorin Stanciu, Nicolae Nistor
+
+AI 分: 3.0 / 领域分: 3.0</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>教育评价</category><category>大学排名</category><category>博士教育</category><category>机器学习</category><category>教育数据挖掘</category><category>预测分析</category>
+    </item>    <item>
       <title>重思无摩擦设计：生成式AI辅助任务绩效中有意摩擦的NeuroIS研究</title>
       <link>https://ob-ai-papers.vercel.app/papers/86308</link>
       <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86308</guid>
@@ -196,10 +256,11 @@ AI 分: 5.0 / 领域分: 5.0
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <category>创业</category><category>组织变革</category><category>工作未来</category><category>人机协作</category><category>LLM</category><category>自主智能体</category><category>人机协作</category>
     </item>    <item>
-      <title>A Prescriptive Analytics Framework for Optimal Policy Deployment Using Heterogeneous Treatment Effects</title>
+      <title>利用异质处理效应实现最优政策部署的规定性分析框架</title>
       <link>https://ob-ai-papers.vercel.app/papers/86259</link>
       <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86259</guid>
-      <description>📝 A Prescriptive Analytics Framework for Optimal Policy Deployment Using Heterogeneous Treatment Effects
+      <description>📝 利用异质处理效应实现最优政策部署的规定性分析框架
+EN: A Prescriptive Analytics Framework for Optimal Policy Deployment Using Heterogeneous Treatment Effects
 
 💡 针对成本收益未知且预算受限的多项政策选择，结合随机实验、机器学习估计异质处理效应，并以整数线性规划制定个体化干预方案；相较平均处理效应、提升建模和上下文老虎机，更能利用群体与方案间差异并优化整体效用。
 
@@ -227,10 +288,11 @@ AI 分: 5.0 / 领域分: 5.0
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <category>决策</category><category>创新</category><category>人机协作</category><category>LLM</category><category>可解释 AI</category><category>算法决策</category><category>人机协作</category>
     </item>    <item>
-      <title>Ghost in the Machine: Biased AI Output About Stigmatized Groups Erodes Trust in AI Systems</title>
+      <title>机器中的幽灵：针对污名化群体的偏见AI输出侵蚀对AI系统的信任</title>
       <link>https://ob-ai-papers.vercel.app/papers/86214</link>
       <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86214</guid>
-      <description>📝 Ghost in the Machine: Biased AI Output About Stigmatized Groups Erodes Trust in AI Systems
+      <description>📝 机器中的幽灵：针对污名化群体的偏见AI输出侵蚀对AI系统的信任
+EN: Ghost in the Machine: Biased AI Output About Stigmatized Groups Erodes Trust in AI Systems
 
 💡 聚焦带有污名化群体偏见的AI输出如何削弱用户对AI系统的信任，提示模型公平性不仅影响弱势群体，也可能成为公众采纳AI的重要障碍。
 
@@ -430,70 +492,6 @@ AI 分: 5.0 / 领域分: 4.0
 📄 PDF: https://arxiv.org/pdf/2612.03035v1</description>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>劳动法</category><category>员工权益</category><category>AI伦理</category><category>隐私</category><category>机器学习</category><category>机器遗忘</category><category>AI治理</category>
-    </item>    <item>
-      <title>欧盟法院要求解释时，XAI是否适用？</title>
-      <link>https://ob-ai-papers.vercel.app/papers/86084</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86084</guid>
-      <description>📝 欧盟法院要求解释时，XAI是否适用？
-EN: When EU courts ask for explanations, is XAI fit for purpose?
-
-💡 依据欧盟法院判决，归纳自动化决策解释的四项要求：针对个人、揭示实际逻辑、可被理解且可申诉。案例分析显示，局部事后解释对简单模型可基本满足标准，对复杂模型则不忠实、难懂且遗漏争议依据；复杂系统仍需补充信息和针对性程序。
-
-📚 arXiv:cs.LG · 2026 · 引用 0
-👤 Mara Seyfert, Vongai Mitchell Makuwaza, Gunnar König, Timo Freiesleben, Emmanouil Bougiakiotis
-
-AI 分: 5.0 / 领域分: 4.0
-
-📄 PDF: https://arxiv.org/pdf/2612.04020v1</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>招聘</category><category>算法决策</category><category>AI治理</category><category>隐私</category><category>可解释 AI</category><category>机器学习</category><category>算法决策</category><category>AI招聘</category>
-    </item>    <item>
-      <title>面向工业岗位—人员匹配的小型语言模型多任务后训练：从SFT冷启动到强化学习</title>
-      <link>https://ob-ai-papers.vercel.app/papers/86083</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86083</guid>
-      <description>📝 面向工业岗位—人员匹配的小型语言模型多任务后训练：从SFT冷启动到强化学习
-EN: Multi-Task Post-Training of Small Language Models for Industrial Job-Person Matching: From SFT Cold-Start to Reinforcement Learning
-
-💡 面向招聘平台低成本、低延迟的人才匹配，构建基于Qwen3-4B的多任务能力阶梯，以蒸馏串联岗位维度提取、维度匹配和总体匹配，采用SFT冷启动后接GSPO强化学习。SFT与RL显著提升结构化任务，RL在可验证奖励上收益最大；噪声语义判断需SFT先行，总体匹配率约0.64。
-
-📚 arXiv:cs.CL · 2026 · 引用 0
-👤 Fuyuan Zhang, Xiaodong Zhong, Huabi Liang, Ping Lu, Guirong Xu
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2612.04106v1</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>招聘</category><category>HR</category><category>人才匹配</category><category>推荐系统</category><category>LLM</category><category>SFT</category><category>强化学习</category><category>AI招聘</category>
-    </item>    <item>
-      <title>人力资源职能的数字化转型：系统文献综述与研究议程</title>
-      <link>https://ob-ai-papers.vercel.app/papers/86077</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86077</guid>
-      <description>📝 人力资源职能的数字化转型：系统文献综述与研究议程
-EN: Digital Transformation of the Human Resource Function: A Systematic Literature Review and Research Agenda
-
-💡 系统综述175项研究，剖析AI等数字技术如何重塑HR职能。框架区分信息数字化、流程数字化与运营模式全面转型，并指出转型依赖数字与非数字微基础的组合，而非削弱动态能力；现有研究偏重数字化，对存量组织全面转型关注不足。
-
-📚 JMS · 2026 · 引用 0
-👤 Stefan Jooss, Thomas Garavan, Emma Parry
-
-AI 分: 4.0 / 领域分: 5.0</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>HR</category><category>组织变革</category><category>组织学习</category><category>数字化转型</category><category>人工智能</category>
-    </item>    <item>
-      <title>一致还是违背：对性别化人工智能建议的反应</title>
-      <link>https://ob-ai-papers.vercel.app/papers/86014</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86014</guid>
-      <description>📝 一致还是违背：对性别化人工智能建议的反应
-EN: Congruity or Violation: Reactions to Recommendations by Gendered Artificial Intelligence
-
-💡 依据题名推断，研究比较用户对符合或违背性别角色预期的AI推荐的反应，以一致性或刻板印象违背性为核心视角；因未提供摘要，具体实验设计、样本及结果方向无法可靠判断。
-
-📚 CHB · 2026 · 引用 0
-👤 Ziyang Li, Jialei Zhang, Yan Wang
-
-AI 分: 5.0 / 领域分: 5.0</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>消费者行为</category><category>偏见</category><category>人机交互</category><category>推荐系统</category><category>算法决策</category><category>公平性</category>
     </item>
   </channel>
 </rss>
