@@ -6,9 +6,122 @@
     <atom:link href="https://ob-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>组织行为学 / 营销学 / 管理学领域 AI 论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:00:00 +0000</lastBuildDate>
     <generator>ob-ai-papers export pipeline</generator>
     <item>
+      <title>解锁AI使用数据以支持劳动力市场研究：设计选择与权衡</title>
+      <link>https://ob-ai-papers.vercel.app/papers/88792</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/88792</guid>
+      <description>📝 解锁AI使用数据以支持劳动力市场研究：设计选择与权衡
+EN: Unlocking AI Usage Data for Labor Market Research: Design Choices and Tradeoffs
+
+💡 梳理前沿AI使用数据研究，指出跨平台口径不一、数据难以合并及选择偏差等八项局限；设计公共报告与受控访问两级数据框架，前者衡量采用与用途，后者联结职位、官方统计和就业记录，并明确多方分工及商业数据保障要求。
+
+📚 arXiv:cs.CY · 2026 · 引用 0
+👤 Matthew Sharp, Ole Teutloff, Bharat Chandar, Mateo Petel, Rishi Bommasani
+
+AI 分: 5.0 / 领域分: 3.0
+
+📄 PDF: https://arxiv.org/pdf/2612.15240v1</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>AI与就业</category><category>劳动力市场</category><category>数据治理</category><category>研究方法</category><category>GenAI</category><category>LLM</category><category>AI治理</category>
+    </item>    <item>
+      <title>合作基准：工具易用，人难协作</title>
+      <link>https://ob-ai-papers.vercel.app/papers/88786</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/88786</guid>
+      <description>📝 合作基准：工具易用，人难协作
+EN: Cooperation Bench: Tools Are Easy, People Are Hard
+
+💡 面向企业办公中LLM智能体“工具调用正确却无法完成工作”的问题，构建包含75项任务的Cooperation Bench，让智能体与有响应延迟的模拟同事协作；22个模型三轮测试中，最佳者可靠完成率仅38.7%，主要失败是不求助、不等待和不告知。
+
+📚 arXiv:cs.AI · 2026 · 引用 0
+👤 Razvan-Gabriel Dumitru, Tu Trinh, Edgar Arakelyan, Kelvin Luu, Rohit Agarwal
+
+AI 分: 5.0 / 领域分: 4.0
+
+📄 PDF: https://arxiv.org/pdf/2612.15271v1</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>人机协作</category><category>工作未来</category><category>知识管理</category><category>组织沟通</category><category>LLM</category><category>AI智能体</category><category>人机交互</category><category>工具使用</category>
+    </item>    <item>
+      <title>机器人日常考试：对日常工作中自我改进型机器人使用智能体的基准评测</title>
+      <link>https://ob-ai-papers.vercel.app/papers/88785</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/88785</guid>
+      <description>📝 机器人日常考试：对日常工作中自我改进型机器人使用智能体的基准评测
+EN: Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work
+
+💡 提出Robot Daily Exam基准，让多模态LLM智能体在六类真实工作场所连续10天与用户模拟器协作，并通过反馈沉淀记忆与控制代码。跨日记忆使各层级模型表现提升13.2%；持续交互反馈最终使隐藏场所约束的方案在第6—10天反超预先披露方案。
+
+📚 arXiv:cs.RO · 2026 · 引用 0
+👤 Jiaji Deng, Hao Chen, Yue Wu, Zhaoyang Liu, Bolin Ding
+
+AI 分: 5.0 / 领域分: 3.0
+
+📄 PDF: https://arxiv.org/pdf/2612.15352v1</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>机器人</category><category>人机协作</category><category>工作未来</category><category>组织学习</category><category>多模态</category><category>LLM</category><category>机器人</category><category>人机交互</category>
+    </item>    <item>
+      <title>战略管理研究中的溯因推理：AI时代的严谨探究框架</title>
+      <link>https://ob-ai-papers.vercel.app/papers/88756</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/88756</guid>
+      <description>📝 战略管理研究中的溯因推理：AI时代的严谨探究框架
+EN: Abduction in strategic management research: A framework for disciplined inquiry in the
+                    &amp;lt;scp&amp;gt;AI&amp;lt;/scp&amp;gt;
+                    era
+
+💡 针对AI时代战略管理研究易陷入模式识别与事后叙事混同的问题，界定溯因、归纳与演绎的关系，并提出将模式检测与解释分离的框架：以机器学习稳健识别模式，用生成式AI筛选和检验解释，同时控制过度拟合风险。
+
+📚 SMJ · 2026 · 引用 0
+👤 Vivianna Fang He, Phanish Puranam
+
+AI 分: 3.0 / 领域分: 5.0</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>战略管理</category><category>组织学习</category><category>研究方法</category><category>机器学习</category><category>GenAI</category>
+    </item>    <item>
+      <title>过度可视化与专家评级者决策：Dow Jones Sustainability World Index的证据</title>
+      <link>https://ob-ai-papers.vercel.app/papers/88754</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/88754</guid>
+      <description>📝 过度可视化与专家评级者决策：Dow Jones Sustainability World Index的证据
+EN: Excess visualization and expert raters' decisions: Evidence from the Dow Jones Sustainability World Index
+
+💡 以2018—2020年2570家企业报告中的43万余张图片及DJSI门槛附近样本，检验超额可视化与可持续指数入选的关系。机器学习图像识别显示，自然、生物多样性及多元人群等图像会降低入选概率，提升沟通可信度可缓解该效应。
+
+📚 SMJ · 2026 · 引用 0
+👤 Rodolphe Durand, Alexandre Madelaine, Luc Paugam, Hervé Stolowy
+
+AI 分: 3.0 / 领域分: 5.0</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>企业可持续性</category><category>印象管理</category><category>绿色漂洗</category><category>战略决策</category><category>机器学习</category><category>计算机视觉</category>
+    </item>    <item>
+      <title>生成式人工智能中感知到的（失）对齐因国家而异</title>
+      <link>https://ob-ai-papers.vercel.app/papers/88731</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/88731</guid>
+      <description>📝 生成式人工智能中感知到的（失）对齐因国家而异
+EN: Perceived (Mis)alignment in generative Artificial Intelligence Varies Across Countries
+
+💡 比较不同国家受众对生成式AI“对齐或错位”的主观感知，考察这种评价是否存在跨国差异。标题未提供样本、测量方法或方向性结果，具体方法与结论仍需依据全文确认。
+
+📚 CHB · 2026 · 引用 0
+👤 Laura Globig, Rachel Xu, Steve Rathje, Jay J. Van Bavel
+
+AI 分: 5.0 / 领域分: 4.0</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>AI治理</category><category>信任</category><category>跨文化研究</category><category>公众态度</category><category>GenAI</category><category>AI对齐</category><category>AI治理</category>
+    </item>    <item>
+      <title>同步性促进非人类化身作出利他决策</title>
+      <link>https://ob-ai-papers.vercel.app/papers/88724</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/88724</guid>
+      <description>📝 同步性促进非人类化身作出利他决策
+EN: Synchrony facilitates altruistic decision making for non-human avatars
+
+💡 探讨行为同步能否促进个体对非人类化身作出利他决策。据标题推断，研究通过操纵同步情境并比较后续选择，发现同步可能提高人们的利他倾向。
+
+📚 CHB · 2022 · 引用 21
+👤 Ken Fujiwara, Rens Hoegen, Jonathan Gratch, Norah E. Dunbar
+
+AI 分: 3.0 / 领域分: 4.0</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>利他行为</category><category>决策</category><category>社会心理学</category><category>虚拟角色</category><category>人机交互</category><category>行为同步</category>
+    </item>    <item>
       <title>内容探索之路：用户生成的链接如何促进在线探索</title>
       <link>https://ob-ai-papers.vercel.app/papers/86581</link>
       <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86581</guid>
@@ -32,10 +145,12 @@ EN: Machine Predictions and Causal Explanations: Evidence from a Field Experimen
 
 💡 对投资分析师开展为期六个月的随机现场实验，发现机器学习预测会形成“决策—解释”权衡：可改善决策却削弱因果解释，且对经验较少者尤为明显，表明AI辅助可能损害决策背后的理解积累。
 
-📚 OrgSci · 2026 · 引用 0
+📚 OrgSci · 2026 · 引用 3
 👤 Xi Kang, Hyunjin Kim
 
-AI 分: 5.0 / 领域分: 5.0</description>
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://doi.org/10.2139/ssrn.5520499</description>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <category>决策</category><category>人机协作</category><category>算法管理</category><category>可解释性</category><category>机器学习</category><category>算法决策</category><category>人机协作</category><category>可解释AI</category>
     </item>    <item>
@@ -383,115 +498,6 @@ AI 分: 5.0 / 领域分: 4.0
 📄 PDF: https://arxiv.org/pdf/2612.05930v1</description>
       <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
       <category>招聘</category><category>公平性</category><category>伦理</category><category>GenAI</category><category>LLM</category><category>AI招聘</category><category>算法决策</category>
-    </item>    <item>
-      <title>人员选拔中应聘者文章的计算机评分初步研究</title>
-      <link>https://ob-ai-papers.vercel.app/papers/86111</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86111</guid>
-      <description>📝 人员选拔中应聘者文章的计算机评分初步研究
-EN: Initial investigation into computer scoring of candidate essays for personnel selection.
-
-💡 针对人员选拔中候选人文章评分成本高、一致性不足的问题，初步比较计算机自动评分与人工评价，考察其评分效度及作为选拔辅助工具的可行性。
-
-📚 JAP · 2016 · 引用 106
-👤 Michael C. Campion, Michael A. Campion, Emily D. Campion, Matthew H. Reider
-
-AI 分: 5.0 / 领域分: 5.0</description>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-      <category>招聘</category><category>HR</category><category>绩效评估</category><category>算法管理</category><category>AI招聘</category><category>自然语言处理</category><category>算法决策</category>
-    </item>    <item>
-      <title>法律决策中的AI建议影响裁量判断与共情参与</title>
-      <link>https://ob-ai-papers.vercel.app/papers/86104</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86104</guid>
-      <description>📝 法律决策中的AI建议影响裁量判断与共情参与
-EN: AI advice in legal decision-making shapes discretionary judgments and empathic engagement
-
-💡 聚焦AI建议如何影响法律决策：当决策者面对可裁量事项时，AI建议不仅提供信息参照，还会塑造其主观判断及对当事人处境的共情投入，进而影响司法裁量。
-
-📚 CHB · 2026 · 引用 0
-👤 Eva-Madeleine Schmidt, Erik Tuchtfeld, Mengchen Dong
-
-AI 分: 5.0 / 领域分: 3.0</description>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-      <category>法律</category><category>决策</category><category>人机协作</category><category>伦理</category><category>算法决策</category><category>人机交互</category>
-    </item>    <item>
-      <title>人类何时服从AI：AI服从量表开发及AI服从的双路径动机框架</title>
-      <link>https://ob-ai-papers.vercel.app/papers/86103</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86103</guid>
-      <description>📝 人类何时服从AI：AI服从量表开发及AI服从的双路径动机框架
-EN: When Humans Obey AI: Development of the Obedience to Artificial Intelligence Scale and a Dual-Pathway Motivational Framework of Obedience to AI
-
-💡 聚焦人们服从人工智能的心理动因，开发“AI服从”量表，并提出双路径动机框架，用于刻画和解释个体服从AI的差异。
-
-📚 CHB · 2026 · 引用 0
-👤 Gabriel R. Lau, Eddie M.W. Tong, Yeun Joon Kim, Andree Hartanto
-
-AI 分: 5.0 / 领域分: 4.0</description>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机协作</category><category>信任</category><category>决策</category><category>人机交互</category>
-    </item>    <item>
-      <title>对话式AI过度个性化：面向AI介导披露中组合互动线索的隐私计算优化</title>
-      <link>https://ob-ai-papers.vercel.app/papers/86102</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86102</guid>
-      <description>📝 对话式AI过度个性化：面向AI介导披露中组合互动线索的隐私计算优化
-EN: When conversational AI personalises too much: Refining privacy calculus for bundled interactional cues in AI-mediated disclosure
-
-💡 考察对话式AI个性化过程中多种交互线索如何共同影响用户信息披露，并修订隐私计算模型，以纳入捆绑式交互线索及个性化风险。
-
-📚 CHB · 2026 · 引用 1
-👤 Khanh Duy Phan, Bao Quoc Truong-Dinh
-
-AI 分: 5.0 / 领域分: 4.0</description>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-      <category>隐私</category><category>人机交互</category><category>个性化</category><category>消费者行为</category><category>对话式AI</category><category>人机交互</category>
-    </item>    <item>
-      <title>PISA 2015协作问题解决评估：计算机智能体能否替代人类？</title>
-      <link>https://ob-ai-papers.vercel.app/papers/86096</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86096</guid>
-      <description>📝 PISA 2015协作问题解决评估：计算机智能体能否替代人类？
-EN: The assessment of collaborative problem solving in PISA 2015: Can computer agents replace humans?
-
-💡 比较计算机代理与人类在PISA 2015协作问题解决评估中的作用，检验计算机代理能否模拟或替代人类完成协作能力评估。
-
-📚 CHB · 2020 · 引用 61
-👤 Katharina Herborn, Matthias Stadler, Maida Mustafić, Samuel Greiff
-
-AI 分: 5.0 / 领域分: 3.0</description>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-      <category>教育</category><category>绩效评估</category><category>人机协作</category><category>智能体</category><category>计算机代理</category><category>人机交互</category>
-    </item>    <item>
-      <title>能力型智能体与黏性工具：韩国公共部门AI领航计划中的LLM工具扩散实验</title>
-      <link>https://ob-ai-papers.vercel.app/papers/86089</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86089</guid>
-      <description>📝 能力型智能体与黏性工具：韩国公共部门AI领航计划中的LLM工具扩散实验
-EN: Capable Agents, Sticky Tools: Tool-Diffusion Experiments with LLM Agents Inspired by a South Korean Public-Sector AI Champion Program
-
-💡 以韩国公共部门AI冠军计划为灵感，用LLM智能体模拟三家机构及校友的工具扩散。探索实验和两项预设高负荷测试显示，扩散主要卡在自制工具与直接交接，而非拒绝；被动上架难促成复用，继承性、部分提示的渠道才出现跨机构复用。
-
-📚 arXiv:cs.CY · 2026 · 引用 0
-👤 Wooyoung Kim, Jui Park, Hosang Shin
-
-AI 分: 5.0 / 领域分: 4.0
-
-📄 PDF: https://arxiv.org/pdf/2612.02884v1</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>组织学习</category><category>知识管理</category><category>培训</category><category>创新扩散</category><category>LLM</category><category>智能体</category><category>人机协作</category>
-    </item>    <item>
-      <title>雇主能否利用员工技能与身体特征训练AI：日本法关于管理权、恢复与机器遗忘的启示</title>
-      <link>https://ob-ai-papers.vercel.app/papers/86085</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86085</guid>
-      <description>📝 雇主能否利用员工技能与身体特征训练AI：日本法关于管理权、恢复与机器遗忘的启示
-EN: Can Employers Train AI on Workers' Skills and Physical Traits? Insights from Japanese Law on Managerial Prerogative, Restoration, and Machine Unlearning
-
-💡 基于日本劳动法与民法，分析雇主何时可要求员工提供职业技能和身体特征以训练AI，以及违法指令如何救济。提出“合同授权＋权利滥用”两阶段框架，通过贡献与配合度矩阵判断滥权；确认员工享有免于被AI学习的利益，并探讨机器遗忘作为模型恢复手段的可行性。
-
-📚 arXiv:cs.CY · 2026 · 引用 0
-👤 Yuki Okamura, Tomoya Yamashita, Miho Ikeda, Masanobu Kii
-
-AI 分: 5.0 / 领域分: 4.0
-
-📄 PDF: https://arxiv.org/pdf/2612.03035v1</description>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>劳动法</category><category>员工权益</category><category>AI伦理</category><category>隐私</category><category>机器学习</category><category>机器遗忘</category><category>AI治理</category>
     </item>
   </channel>
 </rss>
