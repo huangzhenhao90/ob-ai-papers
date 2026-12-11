@@ -6,9 +6,143 @@
     <atom:link href="https://ob-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>组织行为学 / 营销学 / 管理学领域 AI 论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 10 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0000</lastBuildDate>
     <generator>ob-ai-papers export pipeline</generator>
     <item>
+      <title>意图性与非意图性启动线索下自主AI智能体的计量决策解析</title>
+      <link>https://ob-ai-papers.vercel.app/papers/88914</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/88914</guid>
+      <description>📝 意图性与非意图性启动线索下自主AI智能体的计量决策解析
+EN: Understanding the Econometric Decisions of Autonomous AI Agents When Presented With Intentional and Unintentional Primes
+
+💡 通过3,200次自动化计量分析检验Opus 4.6/5智能体的结果一致性与环境提示对方法选择的影响。Opus 5重复率仅1%，方法指南可令Opus 4.6的双向固定效应使用率降至3%—13%，其他线索又可恢复至85%—97%，凸显明确估计目标、规格选择及多宇宙报告的重要性。
+
+📚 arXiv:econ.GN · 2026 · 引用 0
+👤 Scott Cunningham, Jane Barker, William Hitchcock, Bharat Venkat, Lief Esbenshade
+
+AI 分: 5.0 / 领域分: 3.0
+
+📄 PDF: https://arxiv.org/pdf/2612.16805v1</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>决策</category><category>算法管理</category><category>研究透明度</category><category>LLM</category><category>自主智能体</category><category>算法决策</category>
+    </item>    <item>
+      <title>策略博弈与算法保密</title>
+      <link>https://ob-ai-papers.vercel.app/papers/88913</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/88913</guid>
+      <description>📝 策略博弈与算法保密
+EN: Strategic Games and Algorithmic Secrecy
+
+💡 结合博弈论与信号模型，界定算法透明披露何时会诱发有害博弈。可操纵的通常仅是输入特征与理想结果之间的代理层；复杂多特征模型会提高操纵成本，许多策略性响应反而能改善资格或纠正指标误差，表明算法保密的抗博弈理由仅在较窄情境成立。
+
+📚 arXiv:cs.CY · 2026 · 引用 0
+👤 Ignacio Cofone, Katherine J. Strandburg
+
+AI 分: 5.0 / 领域分: 4.0
+
+📄 PDF: https://arxiv.org/pdf/2612.16831v1</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>AI治理</category><category>透明度</category><category>策略行为</category><category>算法决策</category><category>机器学习</category><category>算法决策</category><category>战略分类</category><category>可解释AI</category>
+    </item>    <item>
+      <title>HydraLTV：面向网约车平台客户终身价值预测的异质行为条件扩散模型</title>
+      <link>https://ob-ai-papers.vercel.app/papers/88912</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/88912</guid>
+      <description>📝 HydraLTV：面向网约车平台客户终身价值预测的异质行为条件扩散模型
+EN: HydraLTV: Heterogeneous Behavior-Conditioned Diffusion for Lifetime Value Prediction in Ride-Hailing Platforms
+
+💡 面向网约车多周期客户终身价值预测，提出异构行为条件扩散框架HydraLTV：以异构上下文编码器对齐用户跨粒度行为及用户间相似性，并用门控增量扩散头刻画非负单调价值轨迹和跨周期依赖。在两个真实数据集上均优于现有方法，平均NMAE降低4.1%。
+
+📚 arXiv:cs.AI · 2026 · 引用 0
+👤 Chenyu Lu, Zhihui Li, Song Zhang, Liqiang Dong, Yingbing Wu
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2612.16191v1</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>营销</category><category>消费者行为</category><category>客户终身价值</category><category>扩散模型</category><category>机器学习</category><category>多周期预测</category>
+    </item>    <item>
+      <title>分类体系增强的合成训练提升稠密候选人—职位检索：ESCO微调与多评委LLM评估</title>
+      <link>https://ob-ai-papers.vercel.app/papers/88911</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/88911</guid>
+      <description>📝 分类体系增强的合成训练提升稠密候选人—职位检索：ESCO微调与多评委LLM评估
+EN: Taxonomy-Augmented Synthetic Training Improves Dense Candidate-Job Retrieval: An ESCO Fine-Tuning Study with Multi-Judge LLM Evaluation
+
+💡 基于ESCO职业与技能分类生成10万条合成岗位—简历正样本，微调3亿参数嵌入模型，并以向量检索、5名LLM评委及多数投票评估葡萄牙2315个岗位。模型Top-20候选相关性优于基础模型和既有模型，但受训练步数、简历过滤及索引来源差异影响，增益无法单独归因于合成数据。
+
+📚 arXiv:cs.AI · 2026 · 引用 0
+👤 Sai Yashwant, Siddhartha Jain, Lori Srivastava, Samaroha Chatterjee, Shubham
+
+AI 分: 5.0 / 领域分: 4.0
+
+📄 PDF: https://arxiv.org/pdf/2612.17026v1</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>招聘</category><category>人才匹配</category><category>推荐系统</category><category>职业分类</category><category>LLM</category><category>推荐算法</category><category>机器学习</category><category>合成数据</category>
+    </item>    <item>
+      <title>预警式智能体交互：机遇与挑战</title>
+      <link>https://ob-ai-papers.vercel.app/papers/88909</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/88909</guid>
+      <description>📝 预警式智能体交互：机遇与挑战
+EN: Heads-Up Agentic Interactions: Opportunities and Challenges
+
+💡 将委托式人机协作概括为“目标设定—进度监控—结果评价”循环，指出并发代理带来首尾高介入、执行期轻监控的间歇节奏。光学透视智能眼镜或可支持情境化代理交互，由此提出低摩擦指令、信息密集监控和精准纠错三项研究挑战。
+
+📚 arXiv:cs.HC · 2026 · 引用 0
+👤 Shengdong Zhao, Hai-Ning Liang, Haiming Liu, Nuwan Janaka, Ian Oakley
+
+AI 分: 5.0 / 领域分: 4.0
+
+📄 PDF: https://arxiv.org/pdf/2612.16150v1</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>人机协作</category><category>人机交互</category><category>工作设计</category><category>智能眼镜</category><category>LLM</category><category>AI代理</category><category>可穿戴计算</category>
+    </item>    <item>
+      <title>具备验证机制的个人智能体市场</title>
+      <link>https://ob-ai-papers.vercel.app/papers/88908</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/88908</guid>
+      <description>📝 具备验证机制的个人智能体市场
+EN: Personal Agent Market with Verification
+
+💡 针对个人AI智能体能力难直接检验、买方难确定支付与验收的问题，构建结合情境匹配、反向评分、验证及验收后付款的采购市场。语言模型软件修复实验显示，验证可缩小维持努力所需支付与买方愿付之间的缺口、恢复可行交易；情境匹配有助于找到专长者，但保守评分抑制新进入者，定向资质认证可改善准入。
+
+📚 arXiv:cs.AI · 2026 · 引用 0
+👤 Tong Zhang, Yijing Peng, Yun Peng, Tao Xie
+
+AI 分: 5.0 / 领域分: 4.0
+
+📄 PDF: https://arxiv.org/pdf/2612.15861v1</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>决策</category><category>信任</category><category>公平性</category><category>算法管理</category><category>LLM</category><category>AI智能体</category><category>算法决策</category><category>AI治理</category>
+    </item>    <item>
+      <title>验证LLM简历筛选器的决策依据</title>
+      <link>https://ob-ai-papers.vercel.app/papers/88907</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/88907</guid>
+      <description>📝 验证LLM简历筛选器的决策依据
+EN: Validating the Decision Basis of LLM Resume Screeners
+
+💡 通过受控修改简历，检验10个LLM筛选器中各项岗位资格对个体评分的影响。24%的测试中，提升单一资格几乎不改变甚至降低分数；模型还会因岗位同时接受C/C#、申请人姓名等情境而改变资格权重（16%、20%），且这些变化常被总分和群体公平审计掩盖。
+
+📚 arXiv:cs.AI · 2026 · 引用 0
+👤 Hoon Cho, Eliza H. Berman, Emily Black
+
+AI 分: 5.0 / 领域分: 4.0
+
+📄 PDF: https://arxiv.org/pdf/2612.17139v1</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>AI招聘</category><category>公平性</category><category>偏见</category><category>算法决策</category><category>LLM</category><category>AI招聘</category><category>可解释AI</category><category>算法审计</category>
+    </item>    <item>
+      <title>动态环境中的人与智能体协同</title>
+      <link>https://ob-ai-papers.vercel.app/papers/88796</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/88796</guid>
+      <description>📝 动态环境中的人与智能体协同
+EN: Human–agent teamwork in dynamic environments
+
+💡 聚焦动态环境中人与AI智能体如何组成高效团队，讨论环境变化、角色分工与协同决策。因仅有标题，无法确认具体研究设计、实证结果及适用边界，相关判断应视为待核实的议题概括。
+
+📚 CHB · 2012 · 引用 43
+👤 A. van Wissen, Y. Gal, B.A. Kamphorst, M.V. Dignum
+
+AI 分: 5.0 / 领域分: 5.0</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>人机协作</category><category>团队</category><category>决策</category><category>工作未来</category><category>AI智能体</category><category>人机协作</category><category>人机交互</category>
+    </item>    <item>
       <title>解锁AI使用数据以支持劳动力市场研究：设计选择与权衡</title>
       <link>https://ob-ai-papers.vercel.app/papers/88792</link>
       <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/88792</guid>
@@ -70,10 +204,12 @@ EN: Abduction in strategic management research: A framework for disciplined inqu
 
 💡 针对AI时代战略管理研究易陷入模式识别与事后叙事混同的问题，界定溯因、归纳与演绎的关系，并提出将模式检测与解释分离的框架：以机器学习稳健识别模式，用生成式AI筛选和检验解释，同时控制过度拟合风险。
 
-📚 SMJ · 2026 · 引用 0
+📚 SMJ · 2026 · 引用 1
 👤 Vivianna Fang He, Phanish Puranam
 
-AI 分: 3.0 / 领域分: 5.0</description>
+AI 分: 3.0 / 领域分: 5.0
+
+📄 PDF: https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/smj.70149</description>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>战略管理</category><category>组织学习</category><category>研究方法</category><category>机器学习</category><category>GenAI</category>
     </item>    <item>
@@ -88,7 +224,9 @@ EN: Excess visualization and expert raters' decisions: Evidence from the Dow Jon
 📚 SMJ · 2026 · 引用 0
 👤 Rodolphe Durand, Alexandre Madelaine, Luc Paugam, Hervé Stolowy
 
-AI 分: 3.0 / 领域分: 5.0</description>
+AI 分: 3.0 / 领域分: 5.0
+
+📄 PDF: https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/smj.70138</description>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>企业可持续性</category><category>印象管理</category><category>绿色漂洗</category><category>战略决策</category><category>机器学习</category><category>计算机视觉</category>
     </item>    <item>
@@ -370,134 +508,6 @@ AI 分: 5.0 / 领域分: 5.0
 📄 PDF: https://arxiv.org/pdf/2612.11474v1</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <category>创业</category><category>组织变革</category><category>工作未来</category><category>人机协作</category><category>LLM</category><category>自主智能体</category><category>人机协作</category>
-    </item>    <item>
-      <title>利用异质处理效应实现最优政策部署的规定性分析框架</title>
-      <link>https://ob-ai-papers.vercel.app/papers/86259</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86259</guid>
-      <description>📝 利用异质处理效应实现最优政策部署的规定性分析框架
-EN: A Prescriptive Analytics Framework for Optimal Policy Deployment Using Heterogeneous Treatment Effects
-
-💡 针对成本收益未知且预算受限的多项政策选择，结合随机实验、机器学习估计异质处理效应，并以整数线性规划制定个体化干预方案；相较平均处理效应、提升建模和上下文老虎机，更能利用群体与方案间差异并优化整体效用。
-
-📚 MISQ · 2021 · 引用 12
-👤 Edward McFowland, Sandeep Gangarapu, Ravi Bapna, Tianshu Sun
-
-AI 分: 4.0 / 领域分: 5.0</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>决策</category><category>政策部署</category><category>因果推断</category><category>机器学习</category><category>算法决策</category><category>因果推断</category>
-    </item>    <item>
-      <title>Narrative AI优势何在：AI增强型早期创新评估的现场实验</title>
-      <link>https://ob-ai-papers.vercel.app/papers/86256</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86256</guid>
-      <description>📝 Narrative AI优势何在：AI增强型早期创新评估的现场实验
-EN: The Narrative AI Advantage? A Field Experiment on AI-Augmented Evaluations of Early-Stage Innovations
-
-💡 在228名评估者筛选48个真实早期创新项目的现场实验中，比较人工判断、黑箱LLM建议及带叙事解释的LLM建议。LLM建议提升决策质量，但叙事解释提高服从性，却因不对称采纳拒绝意见而增加漏判，说明应保留人的独立核验。
-
-📚 MgmtSci · 2026 · 引用 9
-👤 Jacqueline N. Lane, Léonard Boussioux, Charles Ayoubi, Ying Hao Chen, Camila Lin
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://doi.org/10.2139/ssrn.4914367</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>决策</category><category>创新</category><category>人机协作</category><category>LLM</category><category>可解释 AI</category><category>算法决策</category><category>人机协作</category>
-    </item>    <item>
-      <title>机器中的幽灵：针对污名化群体的偏见AI输出侵蚀对AI系统的信任</title>
-      <link>https://ob-ai-papers.vercel.app/papers/86214</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86214</guid>
-      <description>📝 机器中的幽灵：针对污名化群体的偏见AI输出侵蚀对AI系统的信任
-EN: Ghost in the Machine: Biased AI Output About Stigmatized Groups Erodes Trust in AI Systems
-
-💡 聚焦带有污名化群体偏见的AI输出如何削弱用户对AI系统的信任，提示模型公平性不仅影响弱势群体，也可能成为公众采纳AI的重要障碍。
-
-📚 CHB · 2026 · 引用 0
-👤 Wyeth Rossi, Alex Borgella
-
-AI 分: 5.0 / 领域分: 5.0</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>公平性</category><category>偏见</category><category>信任</category><category>机器学习</category><category>算法决策</category>
-    </item>    <item>
-      <title>从信任到理解：AI素养如何中介可解释AI有效性——HR从业者实验证据</title>
-      <link>https://ob-ai-papers.vercel.app/papers/86206</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86206</guid>
-      <description>📝 从信任到理解：AI素养如何中介可解释AI有效性——HR从业者实验证据
-EN: From Trust to Understanding: How AI Literacy Mediates Explainable AI effectiveness -- Experimental Evidence from HR Professionals
-
-💡 随机实验让410名德国HR经理评估含特征重要性、反事实解释或模型准则的AI-HRM仪表盘。AI素养通过提升主观感知，促进40%—70%的客观理解增益；特征重要性效果最稳健，反事实解释结果不一，模型准则可能损害低素养者的理解，表明XAI需结合素养培养与分众解释。
-
-📚 arXiv:cs.CY · 2026 · 引用 0
-👤 Yannick Kalff, Katharina Simbeck
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2612.06582v1</description>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>HR</category><category>决策</category><category>信任</category><category>人机协作</category><category>可解释 AI</category><category>算法决策</category><category>人机交互</category>
-    </item>    <item>
-      <title>动态用户兴趣建模：一种神经矩阵分解方法</title>
-      <link>https://ob-ai-papers.vercel.app/papers/86185</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86185</guid>
-      <description>📝 动态用户兴趣建模：一种神经矩阵分解方法
-EN: Modeling Dynamic User Interests: A Neural Matrix Factorization Approach
-
-💡 针对大规模文本中用户兴趣动态变化的建模问题，构建兼具矩阵分解简洁性与神经网络非线性表达能力的可解释模型，以捕捉动态兴趣并提升推荐可理解性。
-
-📚 MktSci · 2021 · 引用 10
-👤 Paramveer S. Dhillon, Sinan Aral
-
-AI 分: 5.0 / 领域分: 5.0</description>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-      <category>推荐系统</category><category>用户建模</category><category>动态兴趣</category><category>可解释性</category><category>神经矩阵分解</category><category>推荐算法</category><category>机器学习</category><category>可解释 AI</category>
-    </item>    <item>
-      <title>通过韵律特征与眼动识别人格感知：采用社交机器人的认知建构主义方法</title>
-      <link>https://ob-ai-papers.vercel.app/papers/86170</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86170</guid>
-      <description>📝 通过韵律特征与眼动识别人格感知：采用社交机器人的认知建构主义方法
-EN: Personality perception through prosodic features and eye movements: A cognitive constructionism approach using a social robot
-
-💡 以认知建构主义为框架，考察社会机器人的语音韵律与眼动线索如何共同塑造观察者的人格感知，揭示多模态社会线索在人格判断中的作用。
-
-📚 CHB · 2026 · 引用 1
-👤 Ritsuko Iwai, Yusuke Takahashi, Carlos Toshinori Ishi, Taiken Shintani, Takatsune Kumada
-
-AI 分: 3.0 / 领域分: 5.0</description>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机交互</category><category>人格感知</category><category>社会机器人</category><category>多模态感知</category><category>机器人</category><category>多模态</category><category>人机交互</category>
-    </item>    <item>
-      <title>MayDay：工作场所陪伴型人工智能</title>
-      <link>https://ob-ai-papers.vercel.app/papers/86167</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86167</guid>
-      <description>📝 MayDay：工作场所陪伴型人工智能
-EN: MayDay, Workplace Companion AI
-
-💡 MayDay通过优先级通知、干扰过滤、任务恢复、个性化休息及社交提醒管理职场中断与认知负荷；采用用户中心设计，旨在同步提升专注度、生产力和身心福祉。
-
-📚 arXiv:cs.HC · 2026 · 引用 0
-👤 Azarang Etemadi, Pavankumar Chandankar, Gururaj Shetty
-
-AI 分: 5.0 / 领域分: 4.0
-
-📄 PDF: https://arxiv.org/pdf/2612.05502v1</description>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-      <category>工作设计</category><category>员工幸福感</category><category>人机协作</category><category>人机交互</category><category>算法管理</category>
-    </item>    <item>
-      <title>大语言模型优化简历，重塑招聘候选人排序</title>
-      <link>https://ob-ai-papers.vercel.app/papers/86163</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86163</guid>
-      <description>📝 大语言模型优化简历，重塑招聘候选人排序
-EN: Resume optimization with large language models disrupts candidate rankings in recruitment
-
-💡 基于真实简历和职位描述，模拟三种开源大语言模型在四种提示策略下连续改写八类职业简历，并以相似度模拟算法筛选。改写使简历趋同，一步即替换前五名中过半候选人；37%—74%的新增表述无原始依据，核验后也难恢复原排名。
-
-📚 arXiv:cs.CY · 2026 · 引用 0
-👤 Marzio Di Vece, Fosca Giannotti, Dino Pedreschi, Luca Pappalardo
-
-AI 分: 5.0 / 领域分: 4.0
-
-📄 PDF: https://arxiv.org/pdf/2612.05930v1</description>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-      <category>招聘</category><category>公平性</category><category>伦理</category><category>GenAI</category><category>LLM</category><category>AI招聘</category><category>算法决策</category>
     </item>
   </channel>
 </rss>
