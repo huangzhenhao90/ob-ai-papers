@@ -6,9 +6,24 @@
     <atom:link href="https://ob-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>组织行为学 / 营销学 / 管理学领域 AI 论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0000</lastBuildDate>
     <generator>ob-ai-papers export pipeline</generator>
     <item>
+      <title>基于信息市场的决策融合</title>
+      <link>https://ob-ai-papers.vercel.app/papers/88982</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/88982</guid>
+      <description>📝 基于信息市场的决策融合
+EN: Information Market-Based Decision Fusion
+
+💡 针对固定集成难以适应基分类器性能变化的问题，构建基于信息市场的决策融合方法：由各分类器对类别下注，并以市场赔率倒数估计类别概率。实验显示，在反馈不完全及类别比例不同时，该方法总体优于多数投票等基准。
+
+📚 MgmtSci · 2009 · 引用 13
+👤 Johan Perols, Kaushal Chari, Manish Agrawal
+
+AI 分: 5.0 / 领域分: 3.0</description>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>决策</category><category>集成学习</category><category>信息市场</category><category>机器学习</category><category>多分类器融合</category>
+    </item>    <item>
       <title>意图性与非意图性启动线索下自主AI智能体的计量决策解析</title>
       <link>https://ob-ai-papers.vercel.app/papers/88914</link>
       <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/88914</guid>
@@ -260,6 +275,21 @@ AI 分: 3.0 / 领域分: 4.0</description>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>利他行为</category><category>决策</category><category>社会心理学</category><category>虚拟角色</category><category>人机交互</category><category>行为同步</category>
     </item>    <item>
+      <title>书评：营销中的计算机建模与专家系统</title>
+      <link>https://ob-ai-papers.vercel.app/papers/87838</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/87838</guid>
+      <description>📝 书评：营销中的计算机建模与专家系统
+EN: Book Review: Computer Modeling and Expert Systems in Marketing
+
+💡 从标题看，该书聚焦计算机建模与专家系统在营销中的结合，用于辅助市场分析、预测与决策。书评应梳理相关方法的框架、应用价值及其对营销研究与实践的意义；因缺少摘要，具体案例与结论无法确认。
+
+📚 JMR · 1996 · 引用 0
+👤 Frank J. Carmone
+
+AI 分: 3.0 / 领域分: 4.0</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>营销</category><category>决策支持</category><category>专家系统</category><category>专家系统</category>
+    </item>    <item>
       <title>内容探索之路：用户生成的链接如何促进在线探索</title>
       <link>https://ob-ai-papers.vercel.app/papers/86581</link>
       <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86581</guid>
@@ -474,40 +504,6 @@ AI 分: 5.0 / 领域分: 4.0
 📄 PDF: https://arxiv.org/pdf/2612.08332v1</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <category>AI治理</category><category>伦理</category><category>决策</category><category>风险管理</category><category>AI治理</category><category>LLM</category><category>内容审核</category><category>算法决策</category>
-    </item>    <item>
-      <title>暴露不等于受害：理解AI在工作中的潜力</title>
-      <link>https://ob-ai-papers.vercel.app/papers/86291</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86291</guid>
-      <description>📝 暴露不等于受害：理解AI在工作中的潜力
-EN: Exposed does not mean hosed: understanding AI potential at work
-
-💡 指出AI暴露度只表明工作可能变化的位置，不能独立预测就业、工资或培训需求。梳理暴露度测量与传播的四类缺陷，主张以活动为基础描述工作、连续衡量任务与AI能力的语义重叠并报告不确定性，将研究延伸至采用、任务重组及岗位流失。
-
-📚 arXiv:econ.GN · 2026 · 引用 0
-👤 Morgan R. Frank, Daniel Rock, Matthew Beane, Benjamin Labaschin
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2612.11288v1</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>工作未来</category><category>工作设计</category><category>组织变革</category><category>职业发展</category><category>AI治理</category><category>人机协作</category>
-    </item>    <item>
-      <title>不容出错：真实环境中的自主公司</title>
-      <link>https://ob-ai-papers.vercel.app/papers/86290</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86290</guid>
-      <description>📝 不容出错：真实环境中的自主公司
-EN: Make no mistakes: Autonomous companies in the wild
-
-💡 将7个由Claude Opus 5.5全权运营的自主公司投入真实市场，检验智能体能否在12天内建立盈利业务。结果显示4家公司获得19名活跃复购用户，2家实现经常性收入；智能体主要投入市场拓展并雇佣人员，人的注意力成为规模化瓶颈。
-
-📚 arXiv:cs.AI · 2026 · 引用 0
-👤 Spencer Sunwoo Hong, Sagar Chethan Kumar
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2612.11474v1</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>创业</category><category>组织变革</category><category>工作未来</category><category>人机协作</category><category>LLM</category><category>自主智能体</category><category>人机协作</category>
     </item>
   </channel>
 </rss>
