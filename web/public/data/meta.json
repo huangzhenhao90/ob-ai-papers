@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-12T16:28:57.996093Z",
+  "generated_at": "2026-12-13T15:37:33.338428Z",
   "totals": {
-    "papers_indexed": 69573,
-    "papers_scored": 35613,
-    "papers_ai_relevant": 3107
+    "papers_indexed": 69623,
+    "papers_scored": 35813,
+    "papers_ai_relevant": 3109
   },
   "journals": [
     {
@@ -19,8 +19,8 @@
       ],
       "lang": "en",
       "publisher_toc": "https://www.sciencedirect.com/journal/computers-in-human-behavior",
-      "papers_indexed": 6795,
-      "papers_ai_relevant": 562
+      "papers_indexed": 6799,
+      "papers_ai_relevant": 563
     },
     {
       "abbr": "AMJ",
@@ -79,7 +79,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://psycnet.apa.org/PsycARTICLES/journal/apl",
-      "papers_indexed": 4581,
+      "papers_indexed": 4584,
       "papers_ai_relevant": 34
     },
     {
@@ -123,7 +123,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://www.sciencedirect.com/journal/organizational-behavior-and-human-decision-processes",
-      "papers_indexed": 1704,
+      "papers_indexed": 1705,
       "papers_ai_relevant": 8
     },
     {
@@ -137,7 +137,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://onlinelibrary.wiley.com/journal/10991379",
-      "papers_indexed": 2184,
+      "papers_indexed": 2185,
       "papers_ai_relevant": 18
     },
     {
@@ -152,7 +152,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://journals.sagepub.com/loi/jom",
-      "papers_indexed": 2301,
+      "papers_indexed": 2303,
       "papers_ai_relevant": 9
     },
     {
@@ -166,7 +166,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://onlinelibrary.wiley.com/journal/10970266",
-      "papers_indexed": 3302,
+      "papers_indexed": 3305,
       "papers_ai_relevant": 39
     },
     {
@@ -180,7 +180,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://pubsonline.informs.org/loi/mnsc",
-      "papers_indexed": 8119,
+      "papers_indexed": 8131,
       "papers_ai_relevant": 263
     },
     {
@@ -195,7 +195,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://misq.umn.edu/",
-      "papers_indexed": 1650,
+      "papers_indexed": 1651,
       "papers_ai_relevant": 99
     },
     {
@@ -240,7 +240,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://journals.aom.org/loi/amd",
-      "papers_indexed": 317,
+      "papers_indexed": 318,
       "papers_ai_relevant": 20
     },
     {
@@ -255,7 +255,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://academic.oup.com/jcr",
-      "papers_indexed": 2549,
+      "papers_indexed": 2555,
       "papers_ai_relevant": 22
     },
     {
@@ -269,7 +269,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://journals.sagepub.com/loi/jmx",
-      "papers_indexed": 2360,
+      "papers_indexed": 2362,
       "papers_ai_relevant": 38
     },
     {
@@ -283,8 +283,8 @@
       ],
       "lang": "en",
       "publisher_toc": "https://journals.sagepub.com/loi/mrj",
-      "papers_indexed": 4857,
-      "papers_ai_relevant": 46
+      "papers_indexed": 4858,
+      "papers_ai_relevant": 47
     },
     {
       "abbr": "MktSci",
@@ -297,7 +297,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://pubsonline.informs.org/loi/mksc",
-      "papers_indexed": 1602,
+      "papers_indexed": 1604,
       "papers_ai_relevant": 80
     },
     {
@@ -313,7 +313,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://onlinelibrary.wiley.com/journal/15327663",
-      "papers_indexed": 1208,
+      "papers_indexed": 1211,
       "papers_ai_relevant": 26
     },
     {
@@ -342,7 +342,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://www.sciencedirect.com/journal/the-leadership-quarterly",
-      "papers_indexed": 1370,
+      "papers_indexed": 1372,
       "papers_ai_relevant": 13
     },
     {
@@ -356,7 +356,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://journals.sagepub.com/loi/hum",
-      "papers_indexed": 2504,
+      "papers_indexed": 2506,
       "papers_ai_relevant": 14
     },
     {
@@ -371,7 +371,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://onlinelibrary.wiley.com/journal/14676486",
-      "papers_indexed": 2396,
+      "papers_indexed": 2399,
       "papers_ai_relevant": 38
     },
     {
@@ -400,7 +400,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://onlinelibrary.wiley.com/journal/1099050X",
-      "papers_indexed": 1382,
+      "papers_indexed": 1383,
       "papers_ai_relevant": 34
     },
     {
@@ -508,6 +508,7 @@
       "1972": 1,
       "1991": 1,
       "1992": 1,
+      "1993": 1,
       "1996": 2,
       "1999": 2,
       "2001": 1,
@@ -524,7 +525,7 @@
       "2015": 4,
       "2016": 12,
       "2017": 26,
-      "2018": 48,
+      "2018": 49,
       "2019": 85,
       "2020": 75,
       "2021": 136,
@@ -536,7 +537,7 @@
       "2027": 5
     },
     "journals": {
-      "CHB": 562,
+      "CHB": 563,
       "arXiv:cs.HC": 294,
       "arXiv:cs.AI": 292,
       "arXiv:cs.CY": 281,
@@ -549,7 +550,7 @@
       "arXiv:econ.GN": 80,
       "arXiv:cs.IR": 70,
       "JAMS": 50,
-      "JMR": 46,
+      "JMR": 47,
       "SMJ": 39,
       "JM": 38,
       "JMS": 38,
@@ -600,7 +601,7 @@
     "topic_tags": {
       "人机协作": 936,
       "消费者行为": 627,
-      "决策": 574,
+      "决策": 575,
       "信任": 484,
       "伦理": 442,
       "算法管理": 412,
@@ -614,7 +615,7 @@
       "偏见": 227,
       "招聘": 224,
       "AI治理": 217,
-      "知识管理": 196,
+      "知识管理": 197,
       "工作未来": 196,
       "工作设计": 184,
       "算法决策": 184,
@@ -650,7 +651,7 @@
       "风险管理": 15
     },
     "ai_type_tags": {
-      "机器学习": 1028,
+      "机器学习": 1029,
       "LLM": 904,
       "算法决策": 724,
       "人机交互": 657,
@@ -664,7 +665,7 @@
       "机器人": 154,
       "可解释AI": 151,
       "可解释 AI": 114,
-      "自然语言处理": 102,
+      "自然语言处理": 103,
       "深度学习": 76,
       "AI招聘": 72,
       "图像生成": 65,

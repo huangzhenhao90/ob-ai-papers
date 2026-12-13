@@ -6,9 +6,24 @@
     <atom:link href="https://ob-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>组织行为学 / 营销学 / 管理学领域 AI 论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 00:00:00 +0000</lastBuildDate>
     <generator>ob-ai-papers export pipeline</generator>
     <item>
+      <title>Twitter 网络恶意用户检测的整体系统</title>
+      <link>https://ob-ai-papers.vercel.app/papers/89022</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89022</guid>
+      <description>📝 Twitter 网络恶意用户检测的整体系统
+EN: A holistic system for troll detection on Twitter
+
+💡 聚焦 Twitter 网络喷子识别，依据标题推断其构建融合内容、行为及关系等多维信号的整体检测系统，核心主张是综合判断而非依赖单一特征识别恶意账号。
+
+📚 CHB · 2018 · 引用 61
+👤 Paolo Fornacciari, Monica Mordonini, Agostino Poggi, Laura Sani, Michele Tomaiuolo
+
+AI 分: 5.0 / 领域分: 4.0</description>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <category>社交媒体治理</category><category>内容审核</category><category>网络欺凌</category><category>机器学习</category><category>自然语言处理</category><category>异常检测</category><category>社交网络分析</category>
+    </item>    <item>
       <title>基于信息市场的决策融合</title>
       <link>https://ob-ai-papers.vercel.app/papers/88982</link>
       <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/88982</guid>
@@ -275,6 +290,21 @@ AI 分: 3.0 / 领域分: 4.0</description>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>利他行为</category><category>决策</category><category>社会心理学</category><category>虚拟角色</category><category>人机交互</category><category>行为同步</category>
     </item>    <item>
+      <title>书评：Expert Systems</title>
+      <link>https://ob-ai-papers.vercel.app/papers/88561</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/88561</guid>
+      <description>📝 书评：Expert Systems
+EN: Book Review: Expert Systems
+
+💡 以书评形式评介《Expert Systems》，依据标题推断其梳理专家系统的知识表示、规则推理与决策支持价值；因缺少书目信息及正文，无法判断具体评价结论与实证发现。
+
+📚 JMR · 1993 · 引用 0
+👤 Frank J. Carmone
+
+AI 分: 5.0 / 领域分: 3.0</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>决策</category><category>知识管理</category><category>人工智能</category><category>专家系统</category><category>知识表示</category><category>规则推理</category>
+    </item>    <item>
       <title>书评：营销中的计算机建模与专家系统</title>
       <link>https://ob-ai-papers.vercel.app/papers/87838</link>
       <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/87838</guid>
@@ -470,40 +500,6 @@ AI 分: 5.0 / 领域分: 3.0
 📄 PDF: https://arxiv.org/pdf/2612.10274v1</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <category>人机协作</category><category>决策</category><category>不确定性</category><category>人机协作</category><category>机器学习</category><category>多模态</category><category>算法决策</category>
-    </item>    <item>
-      <title>AI使用限制与Token焦虑：资源可见性对模型选择、提示及推荐信任的影响</title>
-      <link>https://ob-ai-papers.vercel.app/papers/86293</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86293</guid>
-      <description>📝 AI使用限制与Token焦虑：资源可见性对模型选择、提示及推荐信任的影响
-EN: AI Usage Limits and Token Anxiety: The Effects of Resource Visibility on Model Selection, Prompting, and Trust in AI Recommendations
-
-💡 调查953名高频AI用户并对135人开展资源可见界面实验，检验令牌预算、消息成本和模型推荐的影响。持续显示资源会加剧“令牌焦虑”、促使切换模型和探索，却未降低消耗或改变提示策略；用户虽信任推荐，采用率却较低。
-
-📚 arXiv:cs.HC · 2026 · 引用 0
-👤 Felicia Fang-Yi Tan, Sandeep Avula, Oded Nov
-
-AI 分: 5.0 / 领域分: 4.0
-
-📄 PDF: https://arxiv.org/pdf/2612.11559v1</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机交互</category><category>信任</category><category>决策</category><category>用户体验</category><category>LLM</category><category>人机交互</category><category>可解释 AI</category>
-    </item>    <item>
-      <title>从安全信号到企业行动：已部署的负责任AI政策决策层与护栏校准方法</title>
-      <link>https://ob-ai-papers.vercel.app/papers/86292</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86292</guid>
-      <description>📝 从安全信号到企业行动：已部署的负责任AI政策决策层与护栏校准方法
-EN: From Safety Signals to Enterprise Actions: A Deployed Responsible AI Policy-Decision Layer and Guardrail Calibration Method
-
-💡 在两个金融产品中部署负责式AI决策层，将异构安全信号按可配置阈值、历史违规和风险偏好映射为放行、升级、阻断或终止会话。以297条跨职能标注提示校准后，宏平均F1由0.415升至0.892，准确率达0.892，并验证跨产品诊断与运行稳定性。
-
-📚 arXiv:cs.AI · 2026 · 引用 0
-👤 Syed Shariyar Murtaza, Utkarsh Soni, Robert Marineau, Siddhant Arora, Narayanan Srinivasan
-
-AI 分: 5.0 / 领域分: 4.0
-
-📄 PDF: https://arxiv.org/pdf/2612.08332v1</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>AI治理</category><category>伦理</category><category>决策</category><category>风险管理</category><category>AI治理</category><category>LLM</category><category>内容审核</category><category>算法决策</category>
     </item>
   </channel>
 </rss>
