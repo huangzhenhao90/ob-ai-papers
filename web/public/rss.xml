@@ -6,9 +6,158 @@
     <atom:link href="https://ob-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>组织行为学 / 营销学 / 管理学领域 AI 论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 13 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate>
     <generator>ob-ai-papers export pipeline</generator>
     <item>
+      <title>共创面向公共安全的负责任AI：理解利益相关者感知的混合方法</title>
+      <link>https://ob-ai-papers.vercel.app/papers/89104</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89104</guid>
+      <description>📝 共创面向公共安全的负责任AI：理解利益相关者感知的混合方法
+EN: Co-Creating Responsible AI for Public Safety: A Mixed-Method Approach Toward Understanding Stakeholder Perceptions
+
+💡 为负责任部署公共安全AI视频监控，研究结合3个焦点小组（21人）与公众调查（410人），分析社区成员、执法人员等利益相关者认知。多数参与者持积极态度，但担忧实时异常检测、可扩展性和系统学习；教育与族裔显著影响支持度，焦点小组结果揭示通知功能等共识及实时检测等分歧。
+
+📚 arXiv:cs.CY · 2026 · 引用 0
+👤 Babak Rahimi Ardabili, Armin Danesh Pazho, Jeri Guido, Philip Otienoburu, Jason Windett
+
+AI 分: 5.0 / 领域分: 4.0
+
+📄 PDF: https://arxiv.org/pdf/2612.18624v1</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>AI治理</category><category>公共安全</category><category>利益相关者参与</category><category>公平性</category><category>计算机视觉</category><category>机器学习</category><category>随机森林</category><category>AI治理</category>
+    </item>    <item>
+      <title>更少投入，更多收益：反向简报实现高效人机协作</title>
+      <link>https://ob-ai-papers.vercel.app/papers/89103</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89103</guid>
+      <description>📝 更少投入，更多收益：反向简报实现高效人机协作
+EN: Less Effort, More Gains: Back-Briefing for Efficient Human-AI Collaboration
+
+💡 针对LLM聊天中直接回答需反复核验、主动提问易产生无效轮次的问题，设计“回溯简报”范式，在答案旁附简洁任务进度摘要；构建决策感知用户模拟器，以RFT和DPO优化模型，并在编程、文档编辑及真人实验中验证其可兼顾任务绩效与降低用户努力。
+
+📚 arXiv:cs.CL · 2026 · 引用 0
+👤 Hongyong Zeng, Ante Wang, Yaoxiang Wang, Yujie Lin, Jingyao Liu
+
+AI 分: 5.0 / 领域分: 3.0
+
+📄 PDF: https://arxiv.org/pdf/2612.18539v1</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>人机协作</category><category>人机交互</category><category>工作设计</category><category>LLM</category><category>GenAI</category><category>人机协作</category>
+    </item>    <item>
+      <title>人类如何探索科学版图：探索、影响及对自主AI科学家的启示</title>
+      <link>https://ob-ai-papers.vercel.app/papers/89102</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89102</guid>
+      <description>📝 人类如何探索科学版图：探索、影响及对自主AI科学家的启示
+EN: How Humans Search the Scientific Landscape: Exploration, Impact, and Lessons for Autonomous AI Scientists
+
+💡 利用大规模论文数据、文本嵌入与引文网络刻画科学知识景观，比较研究者对成熟和欠探索方向的投入、引用认可与后续影响。欠开发区域及连接较少知识来源的工作引用较少却更具颠覆性；短期声望信号可能诱导自主AI科学家扎堆成熟领域，削弱探索。
+
+📚 arXiv:cs.AI · 2026 · 引用 0
+👤 Qinwen Ge, Tina Memarnishvili, Tyler Derr
+
+AI 分: 5.0 / 领域分: 3.0
+
+📄 PDF: https://arxiv.org/pdf/2612.17801v1</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>科研探索</category><category>创新</category><category>知识扩散</category><category>决策</category><category>自主AI</category><category>文本嵌入</category>
+    </item>    <item>
+      <title>“我知道我的方法，但不知如何展示”：人机协作渐进式意图规约支持方法图绘制</title>
+      <link>https://ob-ai-papers.vercel.app/papers/89099</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89099</guid>
+      <description>📝 “我知道我的方法，但不知如何展示”：人机协作渐进式意图规约支持方法图绘制
+EN: "I Know My Method, but Not How to Show It": Human-AI Collaborative Progressive Intent Specification for Methodology Figure Authoring
+
+💡 通过5人形成性研究归纳研究者绘制方法图时的渐进式意图明确过程，并设计HiFigure支持构思、外化与迭代视觉意图。30人实验显示，相比仅使用提示生成工具，该系统提升创造力支持、可用性、主人翁感与掌控感，方法图质量也获得更高自评和专家评分。
+
+📚 arXiv:cs.HC · 2026 · 引用 0
+👤 Hayley Y. W. Gu, Pangjing Wu, Ye Jia, Xu Yuan, Zhuohang Jiang
+
+AI 分: 5.0 / 领域分: 3.0
+
+📄 PDF: https://arxiv.org/pdf/2612.18193v1</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>人机协作</category><category>创意</category><category>科研可视化</category><category>GenAI</category><category>图像生成</category><category>人机协作</category><category>人机交互</category>
+    </item>    <item>
+      <title>超越更优算法：欧洲视角下的分布式能源系统AI部署</title>
+      <link>https://ob-ai-papers.vercel.app/papers/89098</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89098</guid>
+      <description>📝 超越更优算法：欧洲视角下的分布式能源系统AI部署
+EN: Beyond Better Algorithms: A European Perspective on AI Deployment for Distributed Energy Systems
+
+💡 聚焦AI在分布式能源系统中难以规模化部署的问题，指出瓶颈不只是算法性能，还包括现实证据不足、AI与电力实践整合薄弱及商业模式和监管不成熟；主张让运营方参与真实资产长期试验，并按故障后果配置自主权与人工监督，以建立可信、可持续的部署路径。
+
+📚 arXiv:eess.SY · 2026 · 引用 0
+👤 Fabio Pavirani, Jonas Van Gompel, Gargya Gokhale, Seyed Soroush Karimi Madahi, Aleksei Mashlakov
+
+AI 分: 5.0 / 领域分: 3.0
+
+📄 PDF: https://arxiv.org/pdf/2612.18882v1</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>AI治理</category><category>人机协作</category><category>信任</category><category>能源系统</category><category>机器学习</category><category>算法决策</category><category>AI治理</category><category>人机协作</category>
+    </item>    <item>
+      <title>人机决策中的认同陷阱</title>
+      <link>https://ob-ai-papers.vercel.app/papers/89095</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89095</guid>
+      <description>📝 人机决策中的认同陷阱
+EN: The Agreement Trap in Human-AI Decision-Making
+
+💡 针对算法筛选器与招聘专家过度一致反而损害人才池质量的现象，建立两阶段筛选模型并刻画临界一致度。基于约79.9万份申请和3608个职位的数据估算，在保守先验下，355个留出职位中筛选器降低入选质量平均概率为26%，表明专家一致性不能直接代表筛选有效性。
+
+📚 arXiv:cs.AI · 2026 · 引用 0
+👤 Prasanna Parasurama, Panos Ipeirotis
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2612.17588v1</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>招聘</category><category>决策</category><category>算法管理</category><category>人机协作</category><category>AI招聘</category><category>算法决策</category><category>机器学习</category><category>人机协作</category>
+    </item>    <item>
+      <title>AI增强的人机协作：实现意向性的现场实验</title>
+      <link>https://ob-ai-papers.vercel.app/papers/89094</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89094</guid>
+      <description>📝 AI增强的人机协作：实现意向性的现场实验
+EN: AI-Augmented Human Collaboration: A Field Experiment in Meeting Intentionality
+
+💡 检验AI辅助的前瞻反思能否改善职场会议协作。在156人、624场会议的随机现场实验中，相较于仅梳理会务事项的AI清单，反思工具显著提升了目标清晰度、成功标准理解与准备度，但后续行动增加证据不一，其他结果无显著变化。
+
+📚 arXiv:cs.HC · 2026 · 引用 0
+👤 Lev Tankelevitch, Emily Doherty, Martin Grayson, Britta Burlin, Payod Panda
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2612.18618v1</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>人机协作</category><category>工作设计</category><category>知识管理</category><category>团队</category><category>GenAI</category><category>人机交互</category><category>人机协作</category>
+    </item>    <item>
+      <title>禁止AI生成内容能否挽救用户生成式问答平台？</title>
+      <link>https://ob-ai-papers.vercel.app/papers/89090</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89090</guid>
+      <description>📝 禁止AI生成内容能否挽救用户生成式问答平台？
+EN: Can Banning AI-Generated Content Save User-Generated Q&amp;amp;amp;A Platforms?
+
+💡 针对问答平台禁用AI生成内容能否维持生态，研究区分平台内AI辅助生产与平台外AI替代两条渠道，并利用Stack Exchange分阶段禁令和广义合成控制法。禁令在未消除外部替代的情况下减少答案数量与质量，继而拖累提问质量及问题解决效果，损害来自内容民主化逆转和供给侧溢出。
+
+📚 MgmtSci · 2026 · 引用 0
+👤 Xiaoxiao Wang, Jinyang Zheng
+
+AI 分: 5.0 / 领域分: 5.0</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>平台治理</category><category>用户生成内容</category><category>知识共享</category><category>生成式AI治理</category><category>GenAI</category><category>ChatGPT</category><category>AIGC</category><category>AI治理</category>
+    </item>    <item>
+      <title>工作场所生成式AI的采用如何塑造员工静默离职：双机制模型</title>
+      <link>https://ob-ai-papers.vercel.app/papers/89077</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89077</guid>
+      <description>📝 工作场所生成式AI的采用如何塑造员工静默离职：双机制模型
+EN: How generative AI adoption at work shapes employee quiet quitting: A dual-mechanism model.
+
+💡 基于双机制模型，考察职场生成式AI采用如何塑造员工“静默离职”，即员工降低工作投入或组织承诺的现象。因无摘要，具体机制、样本、效应方向及适用边界无法仅凭标题确定。
+
+📚 JAP · 2026 · 引用 0
+👤 Minya Xu, Shengming Liu, Ying Wang, Liping Chen
+
+AI 分: 5.0 / 领域分: 5.0</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>员工幸福感</category><category>工作未来</category><category>组织变革</category><category>人机协作</category><category>GenAI</category><category>人机协作</category>
+    </item>    <item>
       <title>Twitter 网络恶意用户检测的整体系统</title>
       <link>https://ob-ai-papers.vercel.app/papers/89022</link>
       <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89022</guid>
@@ -351,155 +500,6 @@ AI 分: 5.0 / 领域分: 5.0
 📄 PDF: https://doi.org/10.2139/ssrn.5520499</description>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <category>决策</category><category>人机协作</category><category>算法管理</category><category>可解释性</category><category>机器学习</category><category>算法决策</category><category>人机协作</category><category>可解释AI</category>
-    </item>    <item>
-      <title>人们虽认为不透明的AI决策较难理解，却自信能够理解</title>
-      <link>https://ob-ai-papers.vercel.app/papers/86324</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86324</guid>
-      <description>📝 人们虽认为不透明的AI决策较难理解，却自信能够理解
-EN: People believe they personally understand opaque AI decisions even though they judge them as less understandable
-
-💡 考察个体面对不透明AI决策时的理解体验，发现人们虽认为此类决策较难理解，却仍相信自己掌握其含义，揭示主观理解信心与可理解性评价之间的偏差及潜在过度自信。
-
-📚 CHB · 2026 · 引用 0
-👤 Zoe A. Purcell, Steven A. Sloman, Jean-François Bonnefon
-
-AI 分: 5.0 / 领域分: 4.0</description>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>算法决策</category><category>可解释性</category><category>信任</category><category>认知偏差</category><category>黑箱AI</category><category>算法决策</category><category>可解释AI</category>
-    </item>    <item>
-      <title>博士顶点项目理论作为大学排名指标：机器学习方法的启示</title>
-      <link>https://ob-ai-papers.vercel.app/papers/86323</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86323</guid>
-      <description>📝 博士顶点项目理论作为大学排名指标：机器学习方法的启示
-EN: Doctoral capstone theories as indicators of university rankings: Insights from a machine learning approach
-
-💡 探讨博士项目capstone理论能否反映大学质量与排名，并运用机器学习检验其指标价值，表明理论成果可作为大学排名体系的补充性评价信号。
-
-📚 CHB · 2025 · 引用 2
-👤 Ionut Dorin Stanciu, Nicolae Nistor
-
-AI 分: 3.0 / 领域分: 3.0</description>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>教育评价</category><category>大学排名</category><category>博士教育</category><category>机器学习</category><category>教育数据挖掘</category><category>预测分析</category>
-    </item>    <item>
-      <title>重思无摩擦设计：生成式AI辅助任务绩效中有意摩擦的NeuroIS研究</title>
-      <link>https://ob-ai-papers.vercel.app/papers/86308</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86308</guid>
-      <description>📝 重思无摩擦设计：生成式AI辅助任务绩效中有意摩擦的NeuroIS研究
-EN: Rethinking Frictionless Design: A NeuroIS Investigation of Intentional Friction in Generative AI-Assisted Task Performance
-
-💡 检验生成式AI辅助组织决策中“有意摩擦”能否防止用户被动接受。32名参与者完成企业任务并接受多模态生理测量；摩擦未显著改变行为，但综合型与分布型界面呈现不同神经负荷，前者认知参与更理想。
-
-📚 arXiv:cs.HC · 2026 · 引用 0
-👤 K. Sollazzo, A. J. Karran, T. Rolon-Merette, C. K. Coursaris, S. Sénécal
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2612.11295v1</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机协作</category><category>决策</category><category>工作设计</category><category>信任</category><category>GenAI</category><category>人机交互</category><category>算法决策</category>
-    </item>    <item>
-      <title>在负责任AI中寻求人的角色</title>
-      <link>https://ob-ai-papers.vercel.app/papers/86307</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86307</guid>
-      <description>📝 在负责任AI中寻求人的角色
-EN: Seeking the Human in Responsible AI
-
-💡 指出负责任AI不仅依赖伦理原则、技术测量和治理程序，也取决于设计、部署和使用者的道德发展。现行原则与工程路径忽视支撑伦理判断的人类能力，主张以人的道德能动性及其实践培育重塑负责任AI。
-
-📚 arXiv:cs.HC · 2026 · 引用 0
-👤 Teresa Scantamburlo
-
-AI 分: 5.0 / 领域分: 3.0
-
-📄 PDF: https://arxiv.org/pdf/2612.08230v1</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>伦理</category><category>AI治理</category><category>教育</category><category>AI治理</category>
-    </item>    <item>
-      <title>它像我一样说话，但能替我发声吗？构建用于职场委托沟通的拟态智能体</title>
-      <link>https://ob-ai-papers.vercel.app/papers/86306</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86306</guid>
-      <description>📝 它像我一样说话，但能替我发声吗？构建用于职场委托沟通的拟态智能体
-EN: It Speaks Like Me, but Can It Speak for Me? Curating Mimetic Agents for Delegated Workplace Communication
-
-💡 探索用户如何认可代表自身的模仿型AI代理。34名参与者通过编辑代理档案或反馈消息进行校准；两种方式均提升言语准确度，但接受代表意愿提升较少，且用户对冲突与自我倡导情境的委托意愿最低。
-
-📚 arXiv:cs.HC · 2026 · 引用 0
-👤 Portia Wang, Dan Marshall, Amy Karlson, Ghada El Kawas, Alaysia Brown
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2612.11555v1</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机协作</category><category>信任</category><category>组织沟通</category><category>LLM</category><category>GenAI</category><category>人机交互</category>
-    </item>    <item>
-      <title>患者量自适应机器学习框架：急诊高峰期动态护士排班</title>
-      <link>https://ob-ai-papers.vercel.app/papers/86302</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86302</guid>
-      <description>📝 患者量自适应机器学习框架：急诊高峰期动态护士排班
-EN: Volume-Adaptive Machine Learning Framework for Dynamic Nurse Staffing in Emergency Department Surge Periods
-
-💡 面向急诊激增期构建长短期需求预测与实时排班两层架构，融合实时在院人数和历史数据生成护理配置建议。四个月试点显示，负荷—配置匹配度提升34%，每小时人力成本减少162美元，且未损害患者吞吐量。
-
-📚 arXiv:cs.DC · 2026 · 引用 0
-👤 Nitin Sikri
-
-AI 分: 5.0 / 领域分: 4.0
-
-📄 PDF: https://arxiv.org/pdf/2612.08284v1</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人力资源</category><category>工作设计</category><category>决策</category><category>医疗服务运营</category><category>机器学习</category><category>预测分析</category><category>算法决策</category><category>算法管理</category>
-    </item>    <item>
-      <title>在线社区共情回应的综合数据集与基准</title>
-      <link>https://ob-ai-papers.vercel.app/papers/86300</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86300</guid>
-      <description>📝 在线社区共情回应的综合数据集与基准
-EN: A Comprehensive Dataset and Benchmark for Empathetic Responses in Online Communities
-
-💡 构建真实在线社区中的共情回复数据集与评测基准，涵盖约14万条帖子和85万条回复、五个主题。开源大模型在真实情感互动上存在明显性能天花板，显示出数据复杂度与模型理解能力之间的落差。
-
-📚 arXiv:cs.CL · 2026 · 引用 0
-👤 Shihao Qi, Jiayi Lyu, Ming Liao, Rong Xiang, Jing Li
-
-AI 分: 5.0 / 领域分: 3.0
-
-📄 PDF: https://arxiv.org/pdf/2612.10629v1</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>在线社区</category><category>社会互动</category><category>AI评测</category><category>数据资源</category><category>LLM</category><category>GenAI</category><category>自然语言生成</category>
-    </item>    <item>
-      <title>求解错误问题的最优解？优化建模中人机协作再思考</title>
-      <link>https://ob-ai-papers.vercel.app/papers/86296</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86296</guid>
-      <description>📝 求解错误问题的最优解？优化建模中人机协作再思考
-EN: The optimal solution to the wrong problem? Rethinking human-AI collaboration in optimization modeling
-
-💡 生成式AI虽能快速完成优化建模、求解与解释，却会悄然补全模糊需求，导致技术正确但情境失真的模型。区分情境验证、需求核验和数学核验，并以四个系统对同一欠明确提示给出不同假设为例，强调人机分工应聚焦补充需求、审查假设与持续验证。
-
-📚 arXiv:cs.AI · 2026 · 引用 0
-👤 Shixiang Zhu, Peter Zhang, Holly Wiberg, Rema Padman, Ramayya Krishnan
-
-AI 分: 5.0 / 领域分: 4.0
-
-📄 PDF: https://arxiv.org/pdf/2612.08245v1</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机协作</category><category>决策</category><category>组织学习</category><category>知识管理</category><category>GenAI</category><category>人机协作</category><category>算法决策</category>
-    </item>    <item>
-      <title>CalibHAI：不确定性增强的人机聚合与自适应校准</title>
-      <link>https://ob-ai-papers.vercel.app/papers/86294</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86294</guid>
-      <description>📝 CalibHAI：不确定性增强的人机聚合与自适应校准
-EN: CalibHAI: Uncertainty-Enhanced Human-AI Aggregation with Adaptive Calibration
-
-💡 针对人机融合中将人类判断视为确定标签、导致联合预测置信度失配的问题，CalibHAI纳入类别级人类不确定性，并用样本依赖温度校准聚合结果。五个分类数据集及一个多模态数据集显示，其准确率更高，平均将期望校准误差降低22%。
-
-📚 arXiv:cs.AI · 2026 · 引用 0
-👤 Xuehan Zhao, Minhui Zhang, Jiaqi Liu, Zhiwen Yu
-
-AI 分: 5.0 / 领域分: 3.0
-
-📄 PDF: https://arxiv.org/pdf/2612.10274v1</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机协作</category><category>决策</category><category>不确定性</category><category>人机协作</category><category>机器学习</category><category>多模态</category><category>算法决策</category>
     </item>
   </channel>
 </rss>
