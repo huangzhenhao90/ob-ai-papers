@@ -6,9 +6,160 @@
     <atom:link href="https://ob-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>组织行为学 / 营销学 / 管理学领域 AI 论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate>
     <generator>ob-ai-papers export pipeline</generator>
     <item>
+      <title>人工智能技术广泛采用背景下化学研究的未来展望</title>
+      <link>https://ob-ai-papers.vercel.app/papers/89190</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89190</guid>
+      <description>📝 人工智能技术广泛采用背景下化学研究的未来展望
+EN: Pondering the Future of Chemical Research Amid the Wider Adoption of Artificial Intelligence Technologies
+
+💡 从自动化实验、自驱实验室、机器学习、数字孪生和大语言模型切入，讨论AI普及与资金、人才及职业结构压力如何共同重塑化学知识生产，并预见大学、产业和政府实验室权责与研究团队结构的变化。
+
+📚 arXiv:physics.chem-ph · 2026 · 引用 0
+👤 Daniil A. Boiko, Mikhail V. Polynski
+
+AI 分: 5.0 / 领域分: 3.0
+
+📄 PDF: https://arxiv.org/pdf/2612.19186v1</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>组织变革</category><category>工作未来</category><category>知识管理</category><category>科研组织</category><category>机器学习</category><category>自动化实验</category><category>数字孪生</category><category>LLM</category>
+    </item>    <item>
+      <title>SCOPE：LLM驱动的AI影响评估情景模拟</title>
+      <link>https://ob-ai-papers.vercel.app/papers/89189</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89189</guid>
+      <description>📝 SCOPE：LLM驱动的AI影响评估情景模拟
+EN: SCOPE: LLM-Driven Scenario Simulation for AI Impact Assessment
+
+💡 针对AI影响评估难以规模化的问题，SCOPE以LLM整合文档推理、事件生成、情景模拟与准则报告。四类系统实验及28名专家评审显示，该框架能识别更广泛影响与间接利益相关者，并在全面性和实用性上优于直接报告生成，支持人主导治理。
+
+📚 arXiv:cs.CY · 2026 · 引用 0
+👤 Yuna Park, Seunggeun Lee, Heejin Kim
+
+AI 分: 5.0 / 领域分: 3.0
+
+📄 PDF: https://arxiv.org/pdf/2612.21973v1</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>AI治理</category><category>伦理</category><category>风险评估</category><category>人机协作</category><category>LLM</category><category>AI治理</category><category>可解释AI</category>
+    </item>    <item>
+      <title>当证书不再证明专业能力时：生成式AI时代职业资格认证的权威维护</title>
+      <link>https://ob-ai-papers.vercel.app/papers/89188</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89188</guid>
+      <description>📝 当证书不再证明专业能力时：生成式AI时代职业资格认证的权威维护
+EN: Defending Authority When Artifacts No Longer Certify Expertise: Occupational Credentialing after Generative AI
+
+💡 基于对软件工程师、UX设计师和记者的120次访谈，考察生成式AI令专业成果难以证明能力后，职业成员如何重建权威。合法性正从产出转向过程与问责：工程师强调验证和担责，设计师强调问题界定与评价，记者强调公共责任。
+
+📚 arXiv:cs.HC · 2026 · 引用 0
+👤 Qing Xiao, Hancheng Cao, Arvind Karunakaran
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2612.22768v1</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>职业权威</category><category>专业认证</category><category>生成式AI</category><category>问责制</category><category>GenAI</category><category>人机协作</category>
+    </item>    <item>
+      <title>可持续干预点：AI流水线中高杠杆人类角色设计框架</title>
+      <link>https://ob-ai-papers.vercel.app/papers/89187</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89187</guid>
+      <description>📝 可持续干预点：AI流水线中高杠杆人类角色设计框架
+EN: Sustainable Intervention Points: A Framework for Designing High-Leverage Human Roles in AI Pipelines
+
+💡 针对人工复核易产生自动化偏误、警觉衰减和技能退化的问题，提出按干预杠杆划分四级人工作用，并以SIPS从质量、认知负荷、技能保持、学习信号及错误放大等维度比较配置，强调随系统演化持续评估。
+
+📚 arXiv:cs.HC · 2026 · 引用 0
+👤 Eduardo Baena, Gabriela Torres, Angelica Chíncaro
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2612.20213v1</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>人机协作</category><category>工作设计</category><category>决策</category><category>人机协作</category><category>算法决策</category><category>AI治理</category>
+    </item>    <item>
+      <title>论职业的相似性</title>
+      <link>https://ob-ai-papers.vercel.app/papers/89181</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89181</guid>
+      <description>📝 论职业的相似性
+EN: On the Similarity of Occupations
+
+💡 面向职业教育与劳动力市场中的职业分类和匹配需求，融合职业名称的词汇相似度与语义相似度，同时处理拼写变体、错别字及“软件开发者—程序员”等语义相近但表述不同的职业。
+
+📚 arXiv:cs.CL · 2026 · 引用 0
+👤 Alexander M. Esser, Thomas Reiser, Jan Jürjens, Jens Dörpinghaus
+
+AI 分: 3.0 / 领域分: 3.0
+
+📄 PDF: https://arxiv.org/pdf/2612.19405v1</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>职业教育</category><category>教育</category><category>劳动力市场</category><category>职业分类</category><category>自然语言处理</category><category>机器学习</category><category>文本嵌入</category><category>语义相似度</category>
+    </item>    <item>
+      <title>基于IoT人员计数的人群安全再分配决策：完整性监测与受约束LLM智能体</title>
+      <link>https://ob-ai-papers.vercel.app/papers/89178</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89178</guid>
+      <description>📝 基于IoT人员计数的人群安全再分配决策：完整性监测与受约束LLM智能体
+EN: Safe Crowd Redistribution Decisions from IoT People Counts with Integrity Monitoring and Guarded LLM Agents
+
+💡 面向宗教与遗产景点拥堵，C2D融合物联网人数计数、占用估计、可靠性校验、短期预测与分流规划，由LLM读取操作指令并受固定安全检查器约束。公开数据及麦地那模拟显示，混合传感误差仅占容量0.23%，规划较不干预减少12%—34%的超密度人时。
+
+📚 arXiv:eess.SY · 2026 · 引用 0
+👤 Aeshah Alsughayyir, Amil Khanzada, Ahmad Showail
+
+AI 分: 5.0 / 领域分: 3.0
+
+📄 PDF: https://arxiv.org/pdf/2612.21325v1</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>IoT</category><category>人群管理</category><category>公共安全</category><category>决策支持</category><category>LLM</category><category>机器学习</category><category>算法决策</category><category>AI治理</category>
+    </item>    <item>
+      <title>ExTENDS：赋能领域专家构建用于异步患者照护的个性化AI代理</title>
+      <link>https://ob-ai-papers.vercel.app/papers/89177</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89177</guid>
+      <description>📝 ExTENDS：赋能领域专家构建用于异步患者照护的个性化AI代理
+EN: ExTENDS: Empowering Domain Experts to Build Personalized AI Proxies for Asynchronous Patient Care
+
+💡 为解决通用医疗AI缺乏临床问责并可能损害信任的问题，通过营养师调查与访谈提炼代理设计要求，开发支持临床专家创建和评估个性化AI代理的ExTENDS；其结构化方法生成的代理在声音、职责范围、共情及部署信心方面优于无提示LLM。
+
+📚 arXiv:cs.AI · 2026 · 引用 0
+👤 Ray-Yuan Chung, Muying Li, Millie Wu, Ari Pollack, Wanda Pratt
+
+AI 分: 5.0 / 领域分: 4.0
+
+📄 PDF: https://arxiv.org/pdf/2612.19399v1</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>医疗健康</category><category>个性化医疗</category><category>医患沟通</category><category>信任</category><category>LLM</category><category>GenAI</category><category>AI代理</category><category>人机交互</category>
+    </item>    <item>
+      <title>面向劳动力市场问答的劳动力智能体</title>
+      <link>https://ob-ai-papers.vercel.app/papers/89175</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89175</guid>
+      <description>📝 面向劳动力市场问答的劳动力智能体
+EN: A Workforce Agent for Labor Market Question and Answering
+
+💡 面向招聘瓶颈、技能需求等开放式劳动力市场问题，Ishara将自然语言问题拆解为分析计划，调用劳动力工具并生成Text2SQL，经SQL-to-AST校验后输出可追溯的可视化与报告，支持可复现的组织决策。
+
+📚 arXiv:cs.AI · 2026 · 引用 0
+👤 Raghav Gupta, Mohan Reddy, Yuri Yerastov
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2612.19497v1</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>HR</category><category>决策</category><category>劳动力市场</category><category>组织变革</category><category>LLM</category><category>AI智能体</category><category>Text2SQL</category><category>数据分析</category>
+    </item>    <item>
+      <title>人机共生与错误信息传播：从情绪传染视角探索社交机器人参与机制</title>
+      <link>https://ob-ai-papers.vercel.app/papers/89113</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89113</guid>
+      <description>📝 人机共生与错误信息传播：从情绪传染视角探索社交机器人参与机制
+EN: Human-bot symbiosis and misinformation propagation: Exploring the mechanisms of social bot participation from the perspective of emotional contagion
+
+💡 从情绪传染视角考察人机共生情境中社交机器人的参与机制，重点分析机器人与人类互动如何通过情绪传递推动错误信息扩散，揭示人机协同传播的关键环节。
+
+📚 CHB · 2026 · 引用 4
+👤 Shiying Zhang, Qing Ke, Linyi Zhang, Xuhong Zhang, Aijie Li
+
+AI 分: 4.0 / 领域分: 4.0</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>人机协作</category><category>错误信息</category><category>情绪传染</category><category>社交媒体</category><category>社交机器人</category><category>情感分析</category><category>自然语言处理</category>
+    </item>    <item>
       <title>共创面向公共安全的负责任AI：理解利益相关者感知的混合方法</title>
       <link>https://ob-ai-papers.vercel.app/papers/89104</link>
       <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89104</guid>
@@ -136,10 +287,12 @@ EN: Can Banning AI-Generated Content Save User-Generated Q&amp;amp;amp;A Platfor
 
 💡 针对问答平台禁用AI生成内容能否维持生态，研究区分平台内AI辅助生产与平台外AI替代两条渠道，并利用Stack Exchange分阶段禁令和广义合成控制法。禁令在未消除外部替代的情况下减少答案数量与质量，继而拖累提问质量及问题解决效果，损害来自内容民主化逆转和供给侧溢出。
 
-📚 MgmtSci · 2026 · 引用 0
+📚 MgmtSci · 2026 · 引用 9
 👤 Xiaoxiao Wang, Jinyang Zheng
 
-AI 分: 5.0 / 领域分: 5.0</description>
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://doi.org/10.2139/ssrn.4750326</description>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>平台治理</category><category>用户生成内容</category><category>知识共享</category><category>生成式AI治理</category><category>GenAI</category><category>ChatGPT</category><category>AIGC</category><category>AI治理</category>
     </item>    <item>
@@ -355,151 +508,6 @@ AI 分: 5.0 / 领域分: 4.0
 📄 PDF: https://arxiv.org/pdf/2612.15271v1</description>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>人机协作</category><category>工作未来</category><category>知识管理</category><category>组织沟通</category><category>LLM</category><category>AI智能体</category><category>人机交互</category><category>工具使用</category>
-    </item>    <item>
-      <title>机器人日常考试：对日常工作中自我改进型机器人使用智能体的基准评测</title>
-      <link>https://ob-ai-papers.vercel.app/papers/88785</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/88785</guid>
-      <description>📝 机器人日常考试：对日常工作中自我改进型机器人使用智能体的基准评测
-EN: Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work
-
-💡 提出Robot Daily Exam基准，让多模态LLM智能体在六类真实工作场所连续10天与用户模拟器协作，并通过反馈沉淀记忆与控制代码。跨日记忆使各层级模型表现提升13.2%；持续交互反馈最终使隐藏场所约束的方案在第6—10天反超预先披露方案。
-
-📚 arXiv:cs.RO · 2026 · 引用 0
-👤 Jiaji Deng, Hao Chen, Yue Wu, Zhaoyang Liu, Bolin Ding
-
-AI 分: 5.0 / 领域分: 3.0
-
-📄 PDF: https://arxiv.org/pdf/2612.15352v1</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <category>机器人</category><category>人机协作</category><category>工作未来</category><category>组织学习</category><category>多模态</category><category>LLM</category><category>机器人</category><category>人机交互</category>
-    </item>    <item>
-      <title>战略管理研究中的溯因推理：AI时代的严谨探究框架</title>
-      <link>https://ob-ai-papers.vercel.app/papers/88756</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/88756</guid>
-      <description>📝 战略管理研究中的溯因推理：AI时代的严谨探究框架
-EN: Abduction in strategic management research: A framework for disciplined inquiry in the
-                    &amp;lt;scp&amp;gt;AI&amp;lt;/scp&amp;gt;
-                    era
-
-💡 针对AI时代战略管理研究易陷入模式识别与事后叙事混同的问题，界定溯因、归纳与演绎的关系，并提出将模式检测与解释分离的框架：以机器学习稳健识别模式，用生成式AI筛选和检验解释，同时控制过度拟合风险。
-
-📚 SMJ · 2026 · 引用 1
-👤 Vivianna Fang He, Phanish Puranam
-
-AI 分: 3.0 / 领域分: 5.0
-
-📄 PDF: https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/smj.70149</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <category>战略管理</category><category>组织学习</category><category>研究方法</category><category>机器学习</category><category>GenAI</category>
-    </item>    <item>
-      <title>过度可视化与专家评级者决策：Dow Jones Sustainability World Index的证据</title>
-      <link>https://ob-ai-papers.vercel.app/papers/88754</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/88754</guid>
-      <description>📝 过度可视化与专家评级者决策：Dow Jones Sustainability World Index的证据
-EN: Excess visualization and expert raters' decisions: Evidence from the Dow Jones Sustainability World Index
-
-💡 以2018—2020年2570家企业报告中的43万余张图片及DJSI门槛附近样本，检验超额可视化与可持续指数入选的关系。机器学习图像识别显示，自然、生物多样性及多元人群等图像会降低入选概率，提升沟通可信度可缓解该效应。
-
-📚 SMJ · 2026 · 引用 0
-👤 Rodolphe Durand, Alexandre Madelaine, Luc Paugam, Hervé Stolowy
-
-AI 分: 3.0 / 领域分: 5.0
-
-📄 PDF: https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/smj.70138</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <category>企业可持续性</category><category>印象管理</category><category>绿色漂洗</category><category>战略决策</category><category>机器学习</category><category>计算机视觉</category>
-    </item>    <item>
-      <title>生成式人工智能中感知到的（失）对齐因国家而异</title>
-      <link>https://ob-ai-papers.vercel.app/papers/88731</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/88731</guid>
-      <description>📝 生成式人工智能中感知到的（失）对齐因国家而异
-EN: Perceived (Mis)alignment in generative Artificial Intelligence Varies Across Countries
-
-💡 比较不同国家受众对生成式AI“对齐或错位”的主观感知，考察这种评价是否存在跨国差异。标题未提供样本、测量方法或方向性结果，具体方法与结论仍需依据全文确认。
-
-📚 CHB · 2026 · 引用 0
-👤 Laura Globig, Rachel Xu, Steve Rathje, Jay J. Van Bavel
-
-AI 分: 5.0 / 领域分: 4.0</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <category>AI治理</category><category>信任</category><category>跨文化研究</category><category>公众态度</category><category>GenAI</category><category>AI对齐</category><category>AI治理</category>
-    </item>    <item>
-      <title>同步性促进非人类化身作出利他决策</title>
-      <link>https://ob-ai-papers.vercel.app/papers/88724</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/88724</guid>
-      <description>📝 同步性促进非人类化身作出利他决策
-EN: Synchrony facilitates altruistic decision making for non-human avatars
-
-💡 探讨行为同步能否促进个体对非人类化身作出利他决策。据标题推断，研究通过操纵同步情境并比较后续选择，发现同步可能提高人们的利他倾向。
-
-📚 CHB · 2022 · 引用 21
-👤 Ken Fujiwara, Rens Hoegen, Jonathan Gratch, Norah E. Dunbar
-
-AI 分: 3.0 / 领域分: 4.0</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <category>利他行为</category><category>决策</category><category>社会心理学</category><category>虚拟角色</category><category>人机交互</category><category>行为同步</category>
-    </item>    <item>
-      <title>书评：Expert Systems</title>
-      <link>https://ob-ai-papers.vercel.app/papers/88561</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/88561</guid>
-      <description>📝 书评：Expert Systems
-EN: Book Review: Expert Systems
-
-💡 以书评形式评介《Expert Systems》，依据标题推断其梳理专家系统的知识表示、规则推理与决策支持价值；因缺少书目信息及正文，无法判断具体评价结论与实证发现。
-
-📚 JMR · 1993 · 引用 0
-👤 Frank J. Carmone
-
-AI 分: 5.0 / 领域分: 3.0</description>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>决策</category><category>知识管理</category><category>人工智能</category><category>专家系统</category><category>知识表示</category><category>规则推理</category>
-    </item>    <item>
-      <title>书评：营销中的计算机建模与专家系统</title>
-      <link>https://ob-ai-papers.vercel.app/papers/87838</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/87838</guid>
-      <description>📝 书评：营销中的计算机建模与专家系统
-EN: Book Review: Computer Modeling and Expert Systems in Marketing
-
-💡 从标题看，该书聚焦计算机建模与专家系统在营销中的结合，用于辅助市场分析、预测与决策。书评应梳理相关方法的框架、应用价值及其对营销研究与实践的意义；因缺少摘要，具体案例与结论无法确认。
-
-📚 JMR · 1996 · 引用 0
-👤 Frank J. Carmone
-
-AI 分: 3.0 / 领域分: 4.0</description>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>营销</category><category>决策支持</category><category>专家系统</category><category>专家系统</category>
-    </item>    <item>
-      <title>内容探索之路：用户生成的链接如何促进在线探索</title>
-      <link>https://ob-ai-papers.vercel.app/papers/86581</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86581</guid>
-      <description>📝 内容探索之路：用户生成的链接如何促进在线探索
-EN: The Quest for Content: How User-Generated Links can Facilitate Online Exploration
-
-💡 结合YouTube网络分析、随机重接线及七项网络实验，发现用户生成链接与算法推荐并存的双重网络能发挥内容经纪作用，缩短用户找到理想内容的时间，提高产品评分和探索满意度；该效应在动态网络及另一内容网站中得到复现。
-
-📚 JMR · 2012 · 引用 89
-👤 Jacob Goldenberg, Gal Oestreicher-Singer, Shachar Reichman
-
-AI 分: 3.0 / 领域分: 5.0</description>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>推荐系统</category><category>消费者行为</category><category>人机交互</category><category>推荐算法</category>
-    </item>    <item>
-      <title>机器预测与因果解释：一项田野实验的证据</title>
-      <link>https://ob-ai-papers.vercel.app/papers/86351</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/86351</guid>
-      <description>📝 机器预测与因果解释：一项田野实验的证据
-EN: Machine Predictions and Causal Explanations: Evidence from a Field Experiment
-
-💡 对投资分析师开展为期六个月的随机现场实验，发现机器学习预测会形成“决策—解释”权衡：可改善决策却削弱因果解释，且对经验较少者尤为明显，表明AI辅助可能损害决策背后的理解积累。
-
-📚 OrgSci · 2026 · 引用 3
-👤 Xi Kang, Hyunjin Kim
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://doi.org/10.2139/ssrn.5520499</description>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>决策</category><category>人机协作</category><category>算法管理</category><category>可解释性</category><category>机器学习</category><category>算法决策</category><category>人机协作</category><category>可解释AI</category>
     </item>
   </channel>
 </rss>
