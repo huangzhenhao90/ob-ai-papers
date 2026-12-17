@@ -6,9 +6,58 @@
     <atom:link href="https://ob-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>组织行为学 / 营销学 / 管理学领域 AI 论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate>
     <generator>ob-ai-papers export pipeline</generator>
     <item>
+      <title>AI在业务运营中的自主性水平</title>
+      <link>https://ob-ai-papers.vercel.app/papers/89334</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89334</guid>
+      <description>📝 AI在业务运营中的自主性水平
+EN: Autonomy Levels of AI in Business Operations
+
+💡 以两项关联任务建模企业向AI委托决策及人工核验的权衡。更有价值或更易核验的方案会扩大前一任务授权，却增加验证负荷，迫使企业保留后一任务审批，并产生验证反弹；AI自主权应按完整工作流统一配置。
+
+📚 arXiv:cs.AI · 2026 · 引用 0
+👤 Tinglong Dai, Jayashankar M. Swaminathan
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2612.25861v1</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <category>决策权</category><category>算法管理</category><category>工作设计</category><category>组织治理</category><category>算法决策</category><category>AI治理</category><category>人机协作</category>
+    </item>    <item>
+      <title>无数据条件下的全国性调查预测</title>
+      <link>https://ob-ai-papers.vercel.app/papers/89331</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89331</guid>
+      <description>📝 无数据条件下的全国性调查预测
+EN: Predicting a National Survey Without Its Data
+
+💡 检验DeepMimic以生成式生活史驱动2万名LLM受访者，在不接触真实调查数据时预测西班牙消费者信心调查。22项变量响应分布平均重合98.1%，类别占比相关系数0.999、平均绝对误差0.66个百分点；但党派构成偏差限制了其政治经济预测用途。
+
+📚 arXiv:physics.soc-ph · 2026 · 引用 0
+👤 Jose Luis Florez, Veronica Lezana
+
+AI 分: 5.0 / 领域分: 3.0
+
+📄 PDF: https://arxiv.org/pdf/2612.26238v1</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <category>消费者行为</category><category>社会调查</category><category>预测方法</category><category>LLM</category><category>合成数据</category><category>仿真</category>
+    </item>    <item>
+      <title>管理者归责与防御性遵从：组织如何催生人工智能过度依赖</title>
+      <link>https://ob-ai-papers.vercel.app/papers/89311</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89311</guid>
+      <description>📝 管理者归责与防御性遵从：组织如何催生人工智能过度依赖
+EN: Managerial Blame and Defensive Adherence: How Organizations Create Artificial Intelligence Overreliance
+
+💡 构建并实证检验管理者责备与防御性服从机制：组织允许管理者归咎于员工推翻算法，员工即使掌握更精确证据也倾向于遵守推荐，形成AI过度依赖并降低决策绩效。
+
+📚 MgmtSci · 2026 · 引用 0
+👤 Hossein Nikpayam, Mirko Kremer, Francis de Véricourt
+
+AI 分: 5.0 / 领域分: 5.0</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <category>算法管理</category><category>决策</category><category>组织激励</category><category>人机协作</category><category>算法决策</category><category>人机协作</category><category>AI治理</category>
+    </item>    <item>
       <title>Useful, Ubiquitous, Uneven: Findings from Google's AI &amp; Economy ATLAS 2.0</title>
       <link>https://ob-ai-papers.vercel.app/papers/89263</link>
       <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89263</guid>
@@ -460,53 +509,6 @@ AI 分: 5.0 / 领域分: 5.0
 📄 PDF: https://arxiv.org/pdf/2612.18618v1</description>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>人机协作</category><category>工作设计</category><category>知识管理</category><category>团队</category><category>GenAI</category><category>人机交互</category><category>人机协作</category>
-    </item>    <item>
-      <title>禁止AI生成内容能否挽救用户生成式问答平台？</title>
-      <link>https://ob-ai-papers.vercel.app/papers/89090</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89090</guid>
-      <description>📝 禁止AI生成内容能否挽救用户生成式问答平台？
-EN: Can Banning AI-Generated Content Save User-Generated Q&amp;amp;amp;A Platforms?
-
-💡 针对问答平台禁用AI生成内容能否维持生态，研究区分平台内AI辅助生产与平台外AI替代两条渠道，并利用Stack Exchange分阶段禁令和广义合成控制法。禁令在未消除外部替代的情况下减少答案数量与质量，继而拖累提问质量及问题解决效果，损害来自内容民主化逆转和供给侧溢出。
-
-📚 MgmtSci · 2026 · 引用 9
-👤 Xiaoxiao Wang, Jinyang Zheng
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://doi.org/10.2139/ssrn.4750326</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <category>平台治理</category><category>用户生成内容</category><category>知识共享</category><category>生成式AI治理</category><category>GenAI</category><category>ChatGPT</category><category>AIGC</category><category>AI治理</category>
-    </item>    <item>
-      <title>工作场所生成式AI的采用如何塑造员工静默离职：双机制模型</title>
-      <link>https://ob-ai-papers.vercel.app/papers/89077</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89077</guid>
-      <description>📝 工作场所生成式AI的采用如何塑造员工静默离职：双机制模型
-EN: How generative AI adoption at work shapes employee quiet quitting: A dual-mechanism model.
-
-💡 基于双机制模型，考察职场生成式AI采用如何塑造员工“静默离职”，即员工降低工作投入或组织承诺的现象。因无摘要，具体机制、样本、效应方向及适用边界无法仅凭标题确定。
-
-📚 JAP · 2026 · 引用 0
-👤 Minya Xu, Shengming Liu, Ying Wang, Liping Chen
-
-AI 分: 5.0 / 领域分: 5.0</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <category>员工幸福感</category><category>工作未来</category><category>组织变革</category><category>人机协作</category><category>GenAI</category><category>人机协作</category>
-    </item>    <item>
-      <title>Twitter 网络恶意用户检测的整体系统</title>
-      <link>https://ob-ai-papers.vercel.app/papers/89022</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89022</guid>
-      <description>📝 Twitter 网络恶意用户检测的整体系统
-EN: A holistic system for troll detection on Twitter
-
-💡 聚焦 Twitter 网络喷子识别，依据标题推断其构建融合内容、行为及关系等多维信号的整体检测系统，核心主张是综合判断而非依赖单一特征识别恶意账号。
-
-📚 CHB · 2018 · 引用 61
-👤 Paolo Fornacciari, Monica Mordonini, Agostino Poggi, Laura Sani, Michele Tomaiuolo
-
-AI 分: 5.0 / 领域分: 4.0</description>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>社交媒体治理</category><category>内容审核</category><category>网络欺凌</category><category>机器学习</category><category>自然语言处理</category><category>异常检测</category><category>社交网络分析</category>
     </item>
   </channel>
 </rss>
