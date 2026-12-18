@@ -6,9 +6,111 @@
     <atom:link href="https://ob-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>组织行为学 / 营销学 / 管理学领域 AI 论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0000</lastBuildDate>
     <generator>ob-ai-papers export pipeline</generator>
     <item>
+      <title>学生如何适应技术变革：职业预期与人力资本决策</title>
+      <link>https://ob-ai-papers.vercel.app/papers/89412</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89412</guid>
+      <description>📝 学生如何适应技术变革：职业预期与人力资本决策
+EN: How Students Adapt to Technological Change: Career Expectations and Human Capital Decisions
+
+💡 考察AI冲击下学生如何调整职业预期与大学专业选择。合并50余国PISA调查及20国本科申请数据，发现2022年后，青少年每提高一单位AI职业暴露，目标职业占比下降6%—9%；至2026年，计算机科学申请较2022年下降约两成，工程等需求上升，且调整存在性别与经济资源差异。
+
+📚 arXiv:econ.GN · 2026 · 引用 0
+👤 R. Maria del Rio-Chanona, Pedro Aldighieri, Julian Jacobs, Mihai Codreanu, Alex Imas
+
+AI 分: 4.0 / 领域分: 4.0
+
+📄 PDF: https://arxiv.org/pdf/2612.29231v1</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <category>教育</category><category>人力资本</category><category>职业选择</category><category>公平性</category><category>机器学习</category><category>AI就业影响</category>
+    </item>    <item>
+      <title>AI输出逐字提交的态度与行为相关因素：535名日本大学生调查</title>
+      <link>https://ob-ai-papers.vercel.app/papers/89411</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89411</guid>
+      <description>📝 AI输出逐字提交的态度与行为相关因素：535名日本大学生调查
+EN: Attitudinal and Behavioral Correlates of Verbatim AI-Output Submission: A Survey of 535 Japanese University Students
+
+💡 调查535名使用生成式AI学习外语的日本大学生，36.3%曾原样提交AI答案。回归分析显示，对AI越信任、越频繁跨工具比较及断供焦虑越强，原样提交概率越高；主要原因是时间压力、规则不明确和独立完成任务困难，凸显明确使用规范与过程性评价的必要性。
+
+📚 arXiv:cs.CY · 2026 · 引用 0
+👤 Sachiko Kimura, Shin-nosuke Ishikawa
+
+AI 分: 5.0 / 领域分: 3.0
+
+📄 PDF: https://arxiv.org/pdf/2612.27893v1</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <category>教育</category><category>学术诚信</category><category>AI伦理</category><category>学习行为</category><category>GenAI</category><category>人机协作</category>
+    </item>    <item>
+      <title>谁为其买单？评估AI介导视觉分析中的推理成本</title>
+      <link>https://ob-ai-papers.vercel.app/papers/89409</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89409</guid>
+      <description>📝 谁为其买单？评估AI介导视觉分析中的推理成本
+EN: Who Paid for It? Evaluating Reasoning Cost in AI-Mediated Visual Analytics
+
+💡 AI参与可视化分析时，图表或交互轨迹的合理性会掩盖人类实际承担了多少推理。框架沿意图—编码—制品—解释的交接，将推理成本划分为已传递、已卸载、错误归属和蒸发四态，指出三种状态可留下相同轨迹，仅凭最终制品无法评价人的批判性思考。
+
+📚 arXiv:cs.HC · 2026 · 引用 0
+👤 Aritra Dasgupta, Naga Datha Saikiran Battula
+
+AI 分: 5.0 / 领域分: 3.0
+
+📄 PDF: https://arxiv.org/pdf/2612.27451v1</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <category>人机协作</category><category>决策</category><category>人机交互</category><category>伦理</category><category>人机协作</category><category>人机交互</category><category>可解释 AI</category>
+    </item>    <item>
+      <title>大型语言模型（LLM）的商业未来：通过广告变现实现收入多元化</title>
+      <link>https://ob-ai-papers.vercel.app/papers/89404</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89404</guid>
+      <description>📝 大型语言模型（LLM）的商业未来：通过广告变现实现收入多元化
+EN: The Commercial Future of Large Language Models: Revenue Diversification through Advertising-Based Monetization
+
+💡 针对LLM服务商如何实现可持续变现，构建包含五类、12种广告收入模式的分类体系，并运用基于主体的模拟评估广告与混合策略。结果显示，广告可成为重要收入来源，但激进投放会加剧用户流失、损害长期利润；广告与订阅结合的混合策略长期表现更优。
+
+📚 arXiv:cs.AI · 2026 · 引用 0
+👤 Grzegorz Chodak, Kamil Adamczewski, Wiktoria Mieleszczenko-Kowszewicz, Tomasz Kajdanowicz, Jan Kocoń
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2612.28760v1</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <category>营销</category><category>商业模式</category><category>收入管理</category><category>用户留存</category><category>LLM</category>
+    </item>    <item>
+      <title>协作而不妥协：人机团队共同适应性的度量</title>
+      <link>https://ob-ai-papers.vercel.app/papers/89403</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89403</guid>
+      <description>📝 协作而不妥协：人机团队共同适应性的度量
+EN: Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt
+
+💡 对106项实验的元分析发现，人机团队总体优于人类，却通常不及最佳成员。数学模型指出，双方心理模型不一致会产生“旋转”效应并导致协作失控；由机器人实施纠偏，可在不改变双方模型的前提下提升协同稳定性。
+
+📚 arXiv:cs.AI · 2026 · 引用 0
+👤 Matthew Gombolay
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2612.29398v1</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <category>团队</category><category>人机协作</category><category>工作未来</category><category>人机协作</category><category>机器人</category><category>多智能体系统</category>
+    </item>    <item>
+      <title>SmartInvest：多视角企业排序与LLM辅助的投资分析</title>
+      <link>https://ob-ai-papers.vercel.app/papers/89402</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89402</guid>
+      <description>📝 SmartInvest：多视角企业排序与LLM辅助的投资分析
+EN: SmartInvest: Multi-view Enterprise Ranking and LLM-Assisted Investment Analysis
+
+💡 SmartInvest整合工商、创新、招聘、风险、新闻与融资等多源数据，对宁波15万余家企业排序，并以LLM智能体重写问题、生成SQL和综合答案。多视图排序器融合树模型与语言模型，在1.0263万家企业中将52个优质目标的Recall@100提升至92.3%。
+
+📚 arXiv:cs.AI · 2026 · 引用 0
+👤 Jinchang Zhang, Jian Fang, Xiaojian Sun, Gongsheng Yuan, Cheng Peng
+
+AI 分: 4.0 / 领域分: 3.0
+
+📄 PDF: https://arxiv.org/pdf/2612.28321v1</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <category>决策</category><category>创业</category><category>创新</category><category>LLM</category><category>机器学习</category><category>算法决策</category><category>人机交互</category>
+    </item>    <item>
       <title>AI在业务运营中的自主性水平</title>
       <link>https://ob-ai-papers.vercel.app/papers/89334</link>
       <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89334</guid>
@@ -51,17 +153,20 @@ EN: Managerial Blame and Defensive Adherence: How Organizations Create Artificia
 
 💡 构建并实证检验管理者责备与防御性服从机制：组织允许管理者归咎于员工推翻算法，员工即使掌握更精确证据也倾向于遵守推荐，形成AI过度依赖并降低决策绩效。
 
-📚 MgmtSci · 2026 · 引用 0
+📚 MgmtSci · 2026 · 引用 5
 👤 Hossein Nikpayam, Mirko Kremer, Francis de Véricourt
 
-AI 分: 5.0 / 领域分: 5.0</description>
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: http://dx.doi.org/10.2139/ssrn.4966186</description>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
       <category>算法管理</category><category>决策</category><category>组织激励</category><category>人机协作</category><category>算法决策</category><category>人机协作</category><category>AI治理</category>
     </item>    <item>
-      <title>Useful, Ubiquitous, Uneven: Findings from Google's AI &amp; Economy ATLAS 2.0</title>
+      <title>实用、普及、不均：Google's AI &amp; Economy ATLAS 2.0</title>
       <link>https://ob-ai-papers.vercel.app/papers/89263</link>
       <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89263</guid>
-      <description>📝 Useful, Ubiquitous, Uneven: Findings from Google's AI &amp;amp; Economy ATLAS 2.0
+      <description>📝 实用、普及、不均：Google's AI &amp;amp; Economy ATLAS 2.0
+EN: Useful, Ubiquitous, Uneven: Findings from Google's AI &amp;amp; Economy ATLAS 2.0
 
 💡 基于Gemini等平台6000万次匿名交互，分析151个国家AI在职业、家庭与学习中的扩散。发现AI覆盖广但使用浅：250项活动贡献73%的工作使用，AI通常只触及职位少数环节；国家差距主要来自普及广度而非使用深度，数字接入、年龄和城乡差异显著影响采用。
 
@@ -74,10 +179,11 @@ AI 分: 5.0 / 领域分: 4.0
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>工作未来</category><category>消费者行为</category><category>教育</category><category>数字鸿沟</category><category>GenAI</category><category>LLM</category><category>对话式AI</category>
     </item>    <item>
-      <title>The Politics of Verification in Frontier AI Governance</title>
+      <title>前沿AI治理中的验证政治</title>
       <link>https://ob-ai-papers.vercel.app/papers/89261</link>
       <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89261</guid>
-      <description>📝 The Politics of Verification in Frontier AI Governance
+      <description>📝 前沿AI治理中的验证政治
+EN: The Politics of Verification in Frontier AI Governance
 
 💡 提出前沿AI核验的“政治学”分析框架，将技术监测置于监控、判断、回应与战略背景中，并以第三方审计、芯片监控等方案说明其隐含假设。核验能否有效取决于可接受的监督权限、可信监管主体、可信的违规后果，以及机制与具体合作问题的匹配。
 
@@ -226,17 +332,20 @@ AI 分: 5.0 / 领域分: 4.0
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>创新扩散</category><category>AI采用</category><category>预测建模</category><category>区域经济</category><category>机器学习</category><category>图特征学习</category><category>时间序列预测</category>
     </item>    <item>
-      <title>Beyond AI adoption: Extending return on AI through applications, implementation, and organizational structure</title>
+      <title>超越AI采用：通过应用、实施与组织结构拓展AI投资回报</title>
       <link>https://ob-ai-papers.vercel.app/papers/89243</link>
       <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89243</guid>
-      <description>📝 Beyond AI adoption: Extending return on AI through applications, implementation, and organizational structure
+      <description>📝 超越AI采用：通过应用、实施与组织结构拓展AI投资回报
+EN: Beyond AI adoption: Extending return on AI through applications, implementation, and organizational structure
 
 💡 扩展营销AI投资的回报框架，区分底层技术、应用与组织实施，并以三项命题解释价值实现条件：保留员工实质判断可减少营销能力侵蚀；决策权与实施责任匹配可提升应用绩效向增量现金流的转化；组织结构分散会增加协调成本，整合机制可予缓释。
 
 📚 JAMS · 2026 · 引用 0
 👤 David W. Stewart
 
-AI 分: 5.0 / 领域分: 5.0</description>
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://link.springer.com/content/pdf/10.1007/s11747-026-01227-4.pdf</description>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>营销</category><category>战略</category><category>组织变革</category><category>工作设计</category><category>AI应用</category><category>人机协作</category><category>算法决策</category>
     </item>    <item>
@@ -407,108 +516,6 @@ AI 分: 5.0 / 领域分: 4.0
 📄 PDF: https://arxiv.org/pdf/2612.18624v1</description>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>AI治理</category><category>公共安全</category><category>利益相关者参与</category><category>公平性</category><category>计算机视觉</category><category>机器学习</category><category>随机森林</category><category>AI治理</category>
-    </item>    <item>
-      <title>更少投入，更多收益：反向简报实现高效人机协作</title>
-      <link>https://ob-ai-papers.vercel.app/papers/89103</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89103</guid>
-      <description>📝 更少投入，更多收益：反向简报实现高效人机协作
-EN: Less Effort, More Gains: Back-Briefing for Efficient Human-AI Collaboration
-
-💡 针对LLM聊天中直接回答需反复核验、主动提问易产生无效轮次的问题，设计“回溯简报”范式，在答案旁附简洁任务进度摘要；构建决策感知用户模拟器，以RFT和DPO优化模型，并在编程、文档编辑及真人实验中验证其可兼顾任务绩效与降低用户努力。
-
-📚 arXiv:cs.CL · 2026 · 引用 0
-👤 Hongyong Zeng, Ante Wang, Yaoxiang Wang, Yujie Lin, Jingyao Liu
-
-AI 分: 5.0 / 领域分: 3.0
-
-📄 PDF: https://arxiv.org/pdf/2612.18539v1</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机协作</category><category>人机交互</category><category>工作设计</category><category>LLM</category><category>GenAI</category><category>人机协作</category>
-    </item>    <item>
-      <title>人类如何探索科学版图：探索、影响及对自主AI科学家的启示</title>
-      <link>https://ob-ai-papers.vercel.app/papers/89102</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89102</guid>
-      <description>📝 人类如何探索科学版图：探索、影响及对自主AI科学家的启示
-EN: How Humans Search the Scientific Landscape: Exploration, Impact, and Lessons for Autonomous AI Scientists
-
-💡 利用大规模论文数据、文本嵌入与引文网络刻画科学知识景观，比较研究者对成熟和欠探索方向的投入、引用认可与后续影响。欠开发区域及连接较少知识来源的工作引用较少却更具颠覆性；短期声望信号可能诱导自主AI科学家扎堆成熟领域，削弱探索。
-
-📚 arXiv:cs.AI · 2026 · 引用 0
-👤 Qinwen Ge, Tina Memarnishvili, Tyler Derr
-
-AI 分: 5.0 / 领域分: 3.0
-
-📄 PDF: https://arxiv.org/pdf/2612.17801v1</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <category>科研探索</category><category>创新</category><category>知识扩散</category><category>决策</category><category>自主AI</category><category>文本嵌入</category>
-    </item>    <item>
-      <title>“我知道我的方法，但不知如何展示”：人机协作渐进式意图规约支持方法图绘制</title>
-      <link>https://ob-ai-papers.vercel.app/papers/89099</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89099</guid>
-      <description>📝 “我知道我的方法，但不知如何展示”：人机协作渐进式意图规约支持方法图绘制
-EN: "I Know My Method, but Not How to Show It": Human-AI Collaborative Progressive Intent Specification for Methodology Figure Authoring
-
-💡 通过5人形成性研究归纳研究者绘制方法图时的渐进式意图明确过程，并设计HiFigure支持构思、外化与迭代视觉意图。30人实验显示，相比仅使用提示生成工具，该系统提升创造力支持、可用性、主人翁感与掌控感，方法图质量也获得更高自评和专家评分。
-
-📚 arXiv:cs.HC · 2026 · 引用 0
-👤 Hayley Y. W. Gu, Pangjing Wu, Ye Jia, Xu Yuan, Zhuohang Jiang
-
-AI 分: 5.0 / 领域分: 3.0
-
-📄 PDF: https://arxiv.org/pdf/2612.18193v1</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机协作</category><category>创意</category><category>科研可视化</category><category>GenAI</category><category>图像生成</category><category>人机协作</category><category>人机交互</category>
-    </item>    <item>
-      <title>超越更优算法：欧洲视角下的分布式能源系统AI部署</title>
-      <link>https://ob-ai-papers.vercel.app/papers/89098</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89098</guid>
-      <description>📝 超越更优算法：欧洲视角下的分布式能源系统AI部署
-EN: Beyond Better Algorithms: A European Perspective on AI Deployment for Distributed Energy Systems
-
-💡 聚焦AI在分布式能源系统中难以规模化部署的问题，指出瓶颈不只是算法性能，还包括现实证据不足、AI与电力实践整合薄弱及商业模式和监管不成熟；主张让运营方参与真实资产长期试验，并按故障后果配置自主权与人工监督，以建立可信、可持续的部署路径。
-
-📚 arXiv:eess.SY · 2026 · 引用 0
-👤 Fabio Pavirani, Jonas Van Gompel, Gargya Gokhale, Seyed Soroush Karimi Madahi, Aleksei Mashlakov
-
-AI 分: 5.0 / 领域分: 3.0
-
-📄 PDF: https://arxiv.org/pdf/2612.18882v1</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <category>AI治理</category><category>人机协作</category><category>信任</category><category>能源系统</category><category>机器学习</category><category>算法决策</category><category>AI治理</category><category>人机协作</category>
-    </item>    <item>
-      <title>人机决策中的认同陷阱</title>
-      <link>https://ob-ai-papers.vercel.app/papers/89095</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89095</guid>
-      <description>📝 人机决策中的认同陷阱
-EN: The Agreement Trap in Human-AI Decision-Making
-
-💡 针对算法筛选器与招聘专家过度一致反而损害人才池质量的现象，建立两阶段筛选模型并刻画临界一致度。基于约79.9万份申请和3608个职位的数据估算，在保守先验下，355个留出职位中筛选器降低入选质量平均概率为26%，表明专家一致性不能直接代表筛选有效性。
-
-📚 arXiv:cs.AI · 2026 · 引用 0
-👤 Prasanna Parasurama, Panos Ipeirotis
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2612.17588v1</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <category>招聘</category><category>决策</category><category>算法管理</category><category>人机协作</category><category>AI招聘</category><category>算法决策</category><category>机器学习</category><category>人机协作</category>
-    </item>    <item>
-      <title>AI增强的人机协作：实现意向性的现场实验</title>
-      <link>https://ob-ai-papers.vercel.app/papers/89094</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89094</guid>
-      <description>📝 AI增强的人机协作：实现意向性的现场实验
-EN: AI-Augmented Human Collaboration: A Field Experiment in Meeting Intentionality
-
-💡 检验AI辅助的前瞻反思能否改善职场会议协作。在156人、624场会议的随机现场实验中，相较于仅梳理会务事项的AI清单，反思工具显著提升了目标清晰度、成功标准理解与准备度，但后续行动增加证据不一，其他结果无显著变化。
-
-📚 arXiv:cs.HC · 2026 · 引用 0
-👤 Lev Tankelevitch, Emily Doherty, Martin Grayson, Britta Burlin, Payod Panda
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2612.18618v1</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机协作</category><category>工作设计</category><category>知识管理</category><category>团队</category><category>GenAI</category><category>人机交互</category><category>人机协作</category>
     </item>
   </channel>
 </rss>
