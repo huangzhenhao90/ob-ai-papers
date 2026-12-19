@@ -6,9 +6,24 @@
     <atom:link href="https://ob-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>组织行为学 / 营销学 / 管理学领域 AI 论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0000</lastBuildDate>
     <generator>ob-ai-papers export pipeline</generator>
     <item>
+      <title>AI外包中的搭便车问题：数据、人才与计算资源</title>
+      <link>https://ob-ai-papers.vercel.app/papers/89456</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89456</guid>
+      <description>📝 AI外包中的搭便车问题：数据、人才与计算资源
+EN: AI Outsourcing under Free-Riding: Data, Talent, and Computing Resources
+
+💡 针对企业因人才与算力短缺外包AI开发时，企业与供应商在数据、人才和算力投入上因道德风险相互搭便车的问题，构建多投入自由搭车模型。发现结果导向合同会导致投入不足，交互效应会加剧该问题；若同时就算力投资及成本分担进行纳什谈判，可消除算力投入不足。
+
+📚 ISR · 2026 · 引用 0
+👤 Chenglong Zhang, Jiayin Liu, Zhengrui Jiang
+
+AI 分: 5.0 / 领域分: 5.0</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <category>创新</category><category>供应商管理</category><category>合同设计</category><category>战略</category><category>AI治理</category><category>人工智能外包</category>
+    </item>    <item>
       <title>学生如何适应技术变革：职业预期与人力资本决策</title>
       <link>https://ob-ai-papers.vercel.app/papers/89412</link>
       <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89412</guid>
@@ -499,23 +514,6 @@ EN: Human-bot symbiosis and misinformation propagation: Exploring the mechanisms
 AI 分: 4.0 / 领域分: 4.0</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
       <category>人机协作</category><category>错误信息</category><category>情绪传染</category><category>社交媒体</category><category>社交机器人</category><category>情感分析</category><category>自然语言处理</category>
-    </item>    <item>
-      <title>共创面向公共安全的负责任AI：理解利益相关者感知的混合方法</title>
-      <link>https://ob-ai-papers.vercel.app/papers/89104</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89104</guid>
-      <description>📝 共创面向公共安全的负责任AI：理解利益相关者感知的混合方法
-EN: Co-Creating Responsible AI for Public Safety: A Mixed-Method Approach Toward Understanding Stakeholder Perceptions
-
-💡 为负责任部署公共安全AI视频监控，研究结合3个焦点小组（21人）与公众调查（410人），分析社区成员、执法人员等利益相关者认知。多数参与者持积极态度，但担忧实时异常检测、可扩展性和系统学习；教育与族裔显著影响支持度，焦点小组结果揭示通知功能等共识及实时检测等分歧。
-
-📚 arXiv:cs.CY · 2026 · 引用 0
-👤 Babak Rahimi Ardabili, Armin Danesh Pazho, Jeri Guido, Philip Otienoburu, Jason Windett
-
-AI 分: 5.0 / 领域分: 4.0
-
-📄 PDF: https://arxiv.org/pdf/2612.18624v1</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <category>AI治理</category><category>公共安全</category><category>利益相关者参与</category><category>公平性</category><category>计算机视觉</category><category>机器学习</category><category>随机森林</category><category>AI治理</category>
     </item>
   </channel>
 </rss>
