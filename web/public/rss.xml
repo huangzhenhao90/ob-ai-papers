@@ -6,9 +6,58 @@
     <atom:link href="https://ob-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>组织行为学 / 营销学 / 管理学领域 AI 论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
     <generator>ob-ai-papers export pipeline</generator>
     <item>
+      <title>弥合AI信任鸿沟：以人为本的端到端评估与保障框架</title>
+      <link>https://ob-ai-papers.vercel.app/papers/89579</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89579</guid>
+      <description>📝 弥合AI信任鸿沟：以人为本的端到端评估与保障框架
+EN: Closing the AI Trust Gap: An End-to-End Framework for Human-Centred Evaluation and Assurance
+
+💡 针对负责任AI实践与真实社会技术成效、可验证证据及信任沟通之间的断层，比较10项治理与鉴证工具，识别出以人为中心的成效评估、生命周期审查和独立验证缺口，并提出整合利益相关者参与、技术评估与证据 assurance 的HCEA六阶段框架。
+
+📚 arXiv:cs.CY · 2026 · 引用 0
+👤 Jiaee Cheong, Farah Nanji, Catherine Feldmen
+
+AI 分: 5.0 / 领域分: 4.0
+
+📄 PDF: https://arxiv.org/pdf/2612.30974v1</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>AI治理</category><category>信任</category><category>伦理</category><category>人机协作</category><category>AI治理</category><category>可解释AI</category><category>人机交互</category>
+    </item>    <item>
+      <title>教育者作为评估者：设计由教育者主导的GenAI教育评估</title>
+      <link>https://ob-ai-papers.vercel.app/papers/89578</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89578</guid>
+      <description>📝 教育者作为评估者：设计由教育者主导的GenAI教育评估
+EN: Educators as Evaluators: Designing for Educator-Led Evaluation of GenAI in Education
+
+💡 针对教育者承担生成式AI评估责任却缺少标准、时间和低负担工具的问题，通过两次跨学科工作坊共同设计以情境判断为核心的评价标准与方法，产出评价标准图谱、轻量评估流程及支持教育者主导评估的生成式AI与工作环境设计概念。
+
+📚 arXiv:cs.HC · 2026 · 引用 0
+👤 Yujin Kim, Xinyi Lu, Yan Tao, Zoe Kaputa, Pragati Maheshwary
+
+AI 分: 5.0 / 领域分: 3.0
+
+📄 PDF: https://arxiv.org/pdf/2612.29754v1</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>教育</category><category>培训</category><category>人机协作</category><category>工作设计</category><category>GenAI</category><category>人机交互</category><category>AI治理</category>
+    </item>    <item>
+      <title>AI赋能世界的人类社会进步：数字心理学与教育论坛</title>
+      <link>https://ob-ai-papers.vercel.app/papers/89512</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89512</guid>
+      <description>📝 AI赋能世界的人类社会进步：数字心理学与教育论坛
+EN: Advancing Human Society in an AI-Powered World: Offering a Forum for Digital Psychology and Education
+
+💡 聚焦AI驱动社会转型中的数字心理学与教育议题，倡议搭建跨学科论坛，汇聚心理学、教育学及相关领域研究，探讨AI对认知、学习和社会发展的影响，推动以数字心理与教育视角促进AI时代的人类福祉。
+
+📚 CHB · 2026 · 引用 0
+👤 Matthieu J. Guitton, Di Zou
+
+AI 分: 5.0 / 领域分: 4.0</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>教育</category><category>数字心理学</category><category>人机协作</category><category>人工智能</category><category>人机交互</category>
+    </item>    <item>
       <title>AI外包中的搭便车问题：数据、人才与计算资源</title>
       <link>https://ob-ai-papers.vercel.app/papers/89456</link>
       <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89456</guid>
@@ -465,55 +514,6 @@ AI 分: 5.0 / 领域分: 3.0
 📄 PDF: https://arxiv.org/pdf/2612.21325v1</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
       <category>IoT</category><category>人群管理</category><category>公共安全</category><category>决策支持</category><category>LLM</category><category>机器学习</category><category>算法决策</category><category>AI治理</category>
-    </item>    <item>
-      <title>ExTENDS：赋能领域专家构建用于异步患者照护的个性化AI代理</title>
-      <link>https://ob-ai-papers.vercel.app/papers/89177</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89177</guid>
-      <description>📝 ExTENDS：赋能领域专家构建用于异步患者照护的个性化AI代理
-EN: ExTENDS: Empowering Domain Experts to Build Personalized AI Proxies for Asynchronous Patient Care
-
-💡 为解决通用医疗AI缺乏临床问责并可能损害信任的问题，通过营养师调查与访谈提炼代理设计要求，开发支持临床专家创建和评估个性化AI代理的ExTENDS；其结构化方法生成的代理在声音、职责范围、共情及部署信心方面优于无提示LLM。
-
-📚 arXiv:cs.AI · 2026 · 引用 0
-👤 Ray-Yuan Chung, Muying Li, Millie Wu, Ari Pollack, Wanda Pratt
-
-AI 分: 5.0 / 领域分: 4.0
-
-📄 PDF: https://arxiv.org/pdf/2612.19399v1</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <category>医疗健康</category><category>个性化医疗</category><category>医患沟通</category><category>信任</category><category>LLM</category><category>GenAI</category><category>AI代理</category><category>人机交互</category>
-    </item>    <item>
-      <title>面向劳动力市场问答的劳动力智能体</title>
-      <link>https://ob-ai-papers.vercel.app/papers/89175</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89175</guid>
-      <description>📝 面向劳动力市场问答的劳动力智能体
-EN: A Workforce Agent for Labor Market Question and Answering
-
-💡 面向招聘瓶颈、技能需求等开放式劳动力市场问题，Ishara将自然语言问题拆解为分析计划，调用劳动力工具并生成Text2SQL，经SQL-to-AST校验后输出可追溯的可视化与报告，支持可复现的组织决策。
-
-📚 arXiv:cs.AI · 2026 · 引用 0
-👤 Raghav Gupta, Mohan Reddy, Yuri Yerastov
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2612.19497v1</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <category>HR</category><category>决策</category><category>劳动力市场</category><category>组织变革</category><category>LLM</category><category>AI智能体</category><category>Text2SQL</category><category>数据分析</category>
-    </item>    <item>
-      <title>人机共生与错误信息传播：从情绪传染视角探索社交机器人参与机制</title>
-      <link>https://ob-ai-papers.vercel.app/papers/89113</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89113</guid>
-      <description>📝 人机共生与错误信息传播：从情绪传染视角探索社交机器人参与机制
-EN: Human-bot symbiosis and misinformation propagation: Exploring the mechanisms of social bot participation from the perspective of emotional contagion
-
-💡 从情绪传染视角考察人机共生情境中社交机器人的参与机制，重点分析机器人与人类互动如何通过情绪传递推动错误信息扩散，揭示人机协同传播的关键环节。
-
-📚 CHB · 2026 · 引用 4
-👤 Shiying Zhang, Qing Ke, Linyi Zhang, Xuhong Zhang, Aijie Li
-
-AI 分: 4.0 / 领域分: 4.0</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机协作</category><category>错误信息</category><category>情绪传染</category><category>社交媒体</category><category>社交机器人</category><category>情感分析</category><category>自然语言处理</category>
     </item>
   </channel>
 </rss>
