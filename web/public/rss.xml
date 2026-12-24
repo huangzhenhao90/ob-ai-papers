@@ -6,9 +6,106 @@
     <atom:link href="https://ob-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>组织行为学 / 营销学 / 管理学领域 AI 论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0000</lastBuildDate>
     <generator>ob-ai-papers export pipeline</generator>
     <item>
+      <title>Understanding Interdependent Privacy in LLM Use</title>
+      <link>https://ob-ai-papers.vercel.app/papers/89696</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89696</guid>
+      <description>📝 Understanding Interdependent Privacy in LLM Use
+
+💡 对527名LLM用户开展混合方法调查，分析其在人际、医疗和职场场景中披露他人信息的方式与隐私认知。用户常因紧急事务、照护和情感诉求披露信息，却易低估风险；同时用户承担责任、平台掌握实际控制，治理需引入情境化同意及全生命周期问责机制。
+
+📚 arXiv:cs.HC · 2026 · 引用 0
+👤 Xiao Zhan, Hana Kopecka, Guangzhi Sun, Jose Such
+
+AI 分: 5.0 / 领域分: 4.0
+
+📄 PDF: https://arxiv.org/pdf/2612.35786v1</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>隐私</category><category>伦理</category><category>AI治理</category><category>人机交互</category><category>LLM</category><category>AI治理</category>
+    </item>    <item>
+      <title>情境而非技巧：情境背景对LLM决策支持的影响大于提示技术</title>
+      <link>https://ob-ai-papers.vercel.app/papers/89695</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89695</guid>
+      <description>📝 情境而非技巧：情境背景对LLM决策支持的影响大于提示技术
+EN: Context, Not Craft: Situational Context Outweighs Prompting Techniques in LLM Decision Support
+
+💡 通过3款前沿LLM、20个专家验证的管理场景及1,080条建议的全因子实验，比较情境信息、提示技术与模型选择。场景差异解释28%的方差，超过提示与模型合计的17%；补充约95词情境信息对决策质量的提升高于思维链提示，富情境配普通指令也胜过简情境配逐步推理，角色设定与单次自我优化无平均增益。
+
+📚 arXiv:cs.CY · 2026 · 引用 0
+👤 Jonathan Kuzmanko
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2612.36623v1</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>决策</category><category>人机协作</category><category>LLM</category><category>GenAI</category><category>算法决策</category>
+    </item>    <item>
+      <title>文本到图像生成中的人口统计偏差：职业刻板印象的跨模型评估与缓解策略</title>
+      <link>https://ob-ai-papers.vercel.app/papers/89694</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89694</guid>
+      <description>📝 文本到图像生成中的人口统计偏差：职业刻板印象的跨模型评估与缓解策略
+EN: Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies
+
+💡 用4个文生图模型、420条职业提示生成84,000张图，并结合三类分类器与人工验证，评估性别、年龄和种族偏差及缓解策略。基线明显偏男性，女性占比仅6.9%—15.7%；提示去偏可将其提高至41.5%—50.8%，使性别均衡偏差降低81%—98%，但宗教情境会进一步降低女性代表性，总体改善也不必然消除职业特定偏差。
+
+📚 arXiv:cs.CV · 2026 · 引用 0
+👤 Adnan Faisal, Shiti Chowdhury, Ajwad Abrar
+
+AI 分: 5.0 / 领域分: 3.0
+
+📄 PDF: https://arxiv.org/pdf/2612.37735v1</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>公平性</category><category>偏见</category><category>职业刻板印象</category><category>图像生成</category><category>生成式AI</category><category>算法偏见</category>
+    </item>    <item>
+      <title>概率多智能体系统中偏差推理的量化策略逻辑</title>
+      <link>https://ob-ai-papers.vercel.app/papers/89693</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89693</guid>
+      <description>📝 概率多智能体系统中偏差推理的量化策略逻辑
+EN: A Quantitative Strategic Logic for Reasoning about Bias in Probabilistic Multiagent Systems
+
+💡 将并发随机博弈扩展为偏差感知多智能体系统，定义固定策略、联盟可保证最大偏差及对手下的最小最坏偏差，并提出带策略概率与偏差度量的qBATL。模型检查可判定，复杂度为ExpTime；联盟策略有限时相关算子降至PTime、NP或coNP，而概率算子至少与简单随机博弈同难。
+
+📚 arXiv:cs.AI · 2026 · 引用 0
+👤 Chunyan Mu
+
+AI 分: 5.0 / 领域分: 3.0
+
+📄 PDF: https://arxiv.org/pdf/2612.36864v1</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>公平性</category><category>偏见</category><category>多智能体系统</category><category>多智能体系统</category><category>概率逻辑</category><category>模型检查</category>
+    </item>    <item>
+      <title>KokoroChat-M$^3$: A Multimodal, Multi-Session Japanese Role-Playing Counseling Dataset with Moment-Level Client Feedback</title>
+      <link>https://ob-ai-papers.vercel.app/papers/89691</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89691</guid>
+      <description>📝 KokoroChat-M$^3$: A Multimodal, Multi-Session Japanese Role-Playing Counseling Dataset with Moment-Level Client Feedback
+
+💡 构建可共享的日本语多模态、多轮心理咨询数据集KokoroChat-M³，涵盖45名来访者、16名咨询师的135次会话及2700个逐时刻反馈。实验显示，多模态LLM预测来访者状态与反应仍具挑战，微调和利用历史会话均能提升预测。
+
+📚 arXiv:cs.CL · 2026 · 引用 0
+👤 Zhiyang Qi, Fujio Toriumi, Michimasa Inaba
+
+AI 分: 3.0 / 领域分: 3.0
+
+📄 PDF: https://arxiv.org/pdf/2612.37320v1</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>心理健康</category><category>心理咨询</category><category>人机交互</category><category>情感识别</category><category>多模态</category><category>LLM</category><category>微调</category>
+    </item>    <item>
+      <title>EXPRESS: The Triumph of Diversity: The Benefits of Emotional Diversity in Online Reviews</title>
+      <link>https://ob-ai-papers.vercel.app/papers/89679</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89679</guid>
+      <description>📝 EXPRESS: The Triumph of Diversity: The Benefits of Emotional Diversity in Online Reviews
+
+💡 基于情感作为社会信息模型，结合大规模字段分析与实验发现，情感多样的在线评论能传递真诚与努力，提高感知有用性、购买意向和加购行为；该效应在自然评论中更强，被感知为AI辅助时减弱，提示干预可在不改变评价的情况下提升多样性及营销效果。
+
+📚 JMR · 2026 · 引用 0
+👤 Zengxiang Chen, Fengyan Cai, Haipeng Allan Chen, Lin Wang, Tong Wu
+
+AI 分: 3.0 / 领域分: 5.0</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>消费者行为</category><category>营销</category><category>在线评论</category><category>生成式AI</category><category>GenAI</category><category>提示工程</category>
+    </item>    <item>
       <title>市场智能测量：人类基线悖论</title>
       <link>https://ob-ai-papers.vercel.app/papers/89638</link>
       <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89638</guid>
@@ -410,108 +507,6 @@ AI 分: 5.0 / 领域分: 3.0
 📄 PDF: https://arxiv.org/pdf/2612.26238v1</description>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
       <category>消费者行为</category><category>社会调查</category><category>预测方法</category><category>LLM</category><category>合成数据</category><category>仿真</category>
-    </item>    <item>
-      <title>管理者归责与防御性遵从：组织如何催生人工智能过度依赖</title>
-      <link>https://ob-ai-papers.vercel.app/papers/89311</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89311</guid>
-      <description>📝 管理者归责与防御性遵从：组织如何催生人工智能过度依赖
-EN: Managerial Blame and Defensive Adherence: How Organizations Create Artificial Intelligence Overreliance
-
-💡 构建并实证检验管理者责备与防御性服从机制：组织允许管理者归咎于员工推翻算法，员工即使掌握更精确证据也倾向于遵守推荐，形成AI过度依赖并降低决策绩效。
-
-📚 MgmtSci · 2026 · 引用 5
-👤 Hossein Nikpayam, Mirko Kremer, Francis de Véricourt
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: http://dx.doi.org/10.2139/ssrn.4966186</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <category>算法管理</category><category>决策</category><category>组织激励</category><category>人机协作</category><category>算法决策</category><category>人机协作</category><category>AI治理</category>
-    </item>    <item>
-      <title>实用、普及、不均：Google's AI &amp; Economy ATLAS 2.0</title>
-      <link>https://ob-ai-papers.vercel.app/papers/89263</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89263</guid>
-      <description>📝 实用、普及、不均：Google's AI &amp;amp; Economy ATLAS 2.0
-EN: Useful, Ubiquitous, Uneven: Findings from Google's AI &amp;amp; Economy ATLAS 2.0
-
-💡 基于Gemini等平台6000万次匿名交互，分析151个国家AI在职业、家庭与学习中的扩散。发现AI覆盖广但使用浅：250项活动贡献73%的工作使用，AI通常只触及职位少数环节；国家差距主要来自普及广度而非使用深度，数字接入、年龄和城乡差异显著影响采用。
-
-📚 arXiv:econ.GN · 2026 · 引用 0
-👤 Rossi Abi-Rafeh, Guillaume Aimard, Yiyuan Chen, Mihai Codreanu, Zanna Iscenko
-
-AI 分: 5.0 / 领域分: 4.0
-
-📄 PDF: https://arxiv.org/pdf/2612.24667v1</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>工作未来</category><category>消费者行为</category><category>教育</category><category>数字鸿沟</category><category>GenAI</category><category>LLM</category><category>对话式AI</category>
-    </item>    <item>
-      <title>前沿AI治理中的验证政治</title>
-      <link>https://ob-ai-papers.vercel.app/papers/89261</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89261</guid>
-      <description>📝 前沿AI治理中的验证政治
-EN: The Politics of Verification in Frontier AI Governance
-
-💡 提出前沿AI核验的“政治学”分析框架，将技术监测置于监控、判断、回应与战略背景中，并以第三方审计、芯片监控等方案说明其隐含假设。核验能否有效取决于可接受的监督权限、可信监管主体、可信的违规后果，以及机制与具体合作问题的匹配。
-
-📚 arXiv:cs.CY · 2026 · 引用 0
-👤 Sophia Hatz, Magnus Lundgren
-
-AI 分: 5.0 / 领域分: 3.0
-
-📄 PDF: https://arxiv.org/pdf/2612.24531v1</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>AI治理</category><category>监管</category><category>国际合作</category><category>信任</category><category>前沿AI</category><category>AI治理</category><category>AI监管</category><category>第三方审计</category>
-    </item>    <item>
-      <title>生成式AI如何改进科学研究设计：人机协作机制</title>
-      <link>https://ob-ai-papers.vercel.app/papers/89259</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89259</guid>
-      <description>📝 生成式AI如何改进科学研究设计：人机协作机制
-EN: How Does Generative AI Improve Scientific Research Design? Mechanisms of Human-AI Collaboration
-
-💡 混合方法研究结合30名研究者、25名专家盲评及29组配对方案，发现生成式AI辅助方案更受偏好。其作用分为知识表达带来的表述优化，以及探索、修正带来的实质优化；资深研究者与事先向AI披露原方案者获益更大，凸显知识、披露与整合能力差异。
-
-📚 arXiv:cs.HC · 2026 · 引用 0
-👤 Lijie Zhou, Junyu Ji, Peiran Wang, Xiaoting Xu, Jiang Li
-
-AI 分: 5.0 / 领域分: 3.0
-
-📄 PDF: https://arxiv.org/pdf/2612.23752v1</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机协作</category><category>创新</category><category>知识管理</category><category>GenAI</category><category>人机协作</category><category>人机交互</category>
-    </item>    <item>
-      <title>社会性但不过度社会化：机器人揭示人类社会行为的门控机制</title>
-      <link>https://ob-ai-papers.vercel.app/papers/89258</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89258</guid>
-      <description>📝 社会性但不过度社会化：机器人揭示人类社会行为的门控机制
-EN: Social but Not Too Social: What Robots Reveal About the Gating of Human Social Behavior
-
-💡 综述三十年人机交互证据并提出“互动门控”假说：机器人因“足够像人又不完全像人”，会选择性激活社会行为机制，同时削弱部分表达条件，因而可诱发人未示范或未明示、面向他人及机器人离开后仍持续的行为，且难由其他技术复现。
-
-📚 arXiv:cs.HC · 2026 · 引用 0
-👤 Rebecca Ramnauth, Brian Scassellati
-
-AI 分: 4.0 / 领域分: 3.0
-
-📄 PDF: https://arxiv.org/pdf/2612.24428v1</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机交互</category><category>社会行为</category><category>社会能力评估</category><category>机器人</category><category>人机交互</category>
-    </item>    <item>
-      <title>以人为传感器：通过潜在群体状态建模，仅凭队友信息推断个体状态</title>
-      <link>https://ob-ai-papers.vercel.app/papers/89257</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89257</guid>
-      <description>📝 以人为传感器：通过潜在群体状态建模，仅凭队友信息推断个体状态
-EN: Human-as-a-Sensor: Inferring Individual States from Teammates Alone via Latent Group State Modeling
-
-💡 提出“人类即传感器”任务，仅依据队友的多模态行为推断目标成员的投入度与涌现领导力，并以潜在群体状态模型编码共享互动动态。三人团队实验显示，该方法显著优于机器学习、深度学习及视觉语言模型基线，多模态融合在互动密集片段贡献最大。
-
-📚 arXiv:cs.LG · 2026 · 引用 0
-👤 Zhaobo Zheng, Navid Salami Pargoo, Kumar Akash, Teruhisa Misu
-
-AI 分: 4.0 / 领域分: 4.0
-
-📄 PDF: https://arxiv.org/pdf/2612.23516v1</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>团队</category><category>领导力</category><category>隐私</category><category>多模态协作</category><category>多模态</category><category>机器学习</category><category>群体状态建模</category>
     </item>
   </channel>
 </rss>
