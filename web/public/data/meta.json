@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-25T08:42:12.857790Z",
+  "generated_at": "2026-12-26T08:15:10.405360Z",
   "totals": {
-    "papers_indexed": 70401,
-    "papers_scored": 38178,
-    "papers_ai_relevant": 3178
+    "papers_indexed": 70423,
+    "papers_scored": 38378,
+    "papers_ai_relevant": 3187
   },
   "journals": [
     {
@@ -19,8 +19,8 @@
       ],
       "lang": "en",
       "publisher_toc": "https://www.sciencedirect.com/journal/computers-in-human-behavior",
-      "papers_indexed": 6910,
-      "papers_ai_relevant": 567
+      "papers_indexed": 6912,
+      "papers_ai_relevant": 568
     },
     {
       "abbr": "AMJ",
@@ -65,7 +65,7 @@
       "lang": "en",
       "publisher_toc": "https://journals.sagepub.com/loi/asq",
       "papers_indexed": 1672,
-      "papers_ai_relevant": 14
+      "papers_ai_relevant": 15
     },
     {
       "abbr": "JAP",
@@ -123,7 +123,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://www.sciencedirect.com/journal/organizational-behavior-and-human-decision-processes",
-      "papers_indexed": 1731,
+      "papers_indexed": 1732,
       "papers_ai_relevant": 8
     },
     {
@@ -137,7 +137,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://onlinelibrary.wiley.com/journal/10991379",
-      "papers_indexed": 2202,
+      "papers_indexed": 2203,
       "papers_ai_relevant": 18
     },
     {
@@ -180,7 +180,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://pubsonline.informs.org/loi/mnsc",
-      "papers_indexed": 8234,
+      "papers_indexed": 8239,
       "papers_ai_relevant": 266
     },
     {
@@ -195,8 +195,8 @@
       ],
       "lang": "en",
       "publisher_toc": "https://misq.umn.edu/",
-      "papers_indexed": 1658,
-      "papers_ai_relevant": 100
+      "papers_indexed": 1659,
+      "papers_ai_relevant": 104
     },
     {
       "abbr": "ISR",
@@ -256,7 +256,7 @@
       "lang": "en",
       "publisher_toc": "https://academic.oup.com/jcr",
       "papers_indexed": 2569,
-      "papers_ai_relevant": 23
+      "papers_ai_relevant": 24
     },
     {
       "abbr": "JM",
@@ -269,7 +269,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://journals.sagepub.com/loi/jmx",
-      "papers_indexed": 2389,
+      "papers_indexed": 2390,
       "papers_ai_relevant": 38
     },
     {
@@ -283,8 +283,8 @@
       ],
       "lang": "en",
       "publisher_toc": "https://journals.sagepub.com/loi/mrj",
-      "papers_indexed": 4864,
-      "papers_ai_relevant": 48
+      "papers_indexed": 4865,
+      "papers_ai_relevant": 49
     },
     {
       "abbr": "MktSci",
@@ -298,7 +298,7 @@
       "lang": "en",
       "publisher_toc": "https://pubsonline.informs.org/loi/mksc",
       "papers_indexed": 1617,
-      "papers_ai_relevant": 80
+      "papers_ai_relevant": 81
     },
     {
       "abbr": "JCP",
@@ -313,7 +313,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://onlinelibrary.wiley.com/journal/15327663",
-      "papers_indexed": 1234,
+      "papers_indexed": 1238,
       "papers_ai_relevant": 26
     },
     {
@@ -327,7 +327,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://link.springer.com/journal/11747",
-      "papers_indexed": 1679,
+      "papers_indexed": 1680,
       "papers_ai_relevant": 51
     },
     {
@@ -356,7 +356,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://journals.sagepub.com/loi/hum",
-      "papers_indexed": 2534,
+      "papers_indexed": 2536,
       "papers_ai_relevant": 14
     },
     {
@@ -400,7 +400,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://onlinelibrary.wiley.com/journal/1099050X",
-      "papers_indexed": 1395,
+      "papers_indexed": 1398,
       "papers_ai_relevant": 34
     },
     {
@@ -523,8 +523,8 @@
       "2013": 2,
       "2014": 8,
       "2015": 4,
-      "2016": 12,
-      "2017": 27,
+      "2016": 16,
+      "2017": 30,
       "2018": 49,
       "2019": 85,
       "2020": 75,
@@ -533,11 +533,11 @@
       "2023": 351,
       "2024": 411,
       "2025": 685,
-      "2026": 1143,
+      "2026": 1145,
       "2027": 5
     },
     "journals": {
-      "CHB": 567,
+      "CHB": 568,
       "arXiv:cs.HC": 308,
       "arXiv:cs.AI": 305,
       "arXiv:cs.CY": 288,
@@ -545,12 +545,12 @@
       "ISR": 173,
       "arXiv:cs.CL": 168,
       "arXiv:cs.LG": 108,
-      "MISQ": 100,
+      "MISQ": 104,
       "arXiv:econ.GN": 87,
-      "MktSci": 80,
+      "MktSci": 81,
       "arXiv:cs.IR": 70,
       "JAMS": 51,
-      "JMR": 48,
+      "JMR": 49,
       "SMJ": 39,
       "JM": 38,
       "JMS": 38,
@@ -560,13 +560,13 @@
       "arXiv:cs.SE": 27,
       "JCP": 26,
       "OrgSci": 26,
-      "JCR": 23,
+      "JCR": 24,
       "AOM-Discoveries": 20,
       "arXiv:cs.CV": 19,
       "JOB": 18,
       "PPsych": 18,
+      "ASQ": 15,
       "AMJ": 14,
-      "ASQ": 14,
       "HR": 14,
       "arXiv:cs.MA": 14,
       "LQ": 13,
@@ -600,73 +600,73 @@
       "arXiv:math.OC": 1
     },
     "topic_tags": {
-      "人机协作": 959,
-      "消费者行为": 633,
-      "决策": 588,
-      "信任": 492,
-      "伦理": 447,
+      "人机协作": 961,
+      "消费者行为": 636,
+      "决策": 589,
+      "信任": 493,
+      "伦理": 448,
       "算法管理": 415,
-      "营销": 377,
+      "营销": 380,
       "公平性": 338,
       "人机交互": 313,
-      "组织变革": 308,
+      "组织变革": 309,
       "推荐系统": 295,
-      "创新": 273,
-      "教育": 253,
+      "创新": 275,
+      "教育": 254,
       "偏见": 231,
       "招聘": 227,
       "AI治理": 226,
+      "知识管理": 203,
       "工作未来": 203,
-      "知识管理": 202,
       "工作设计": 194,
       "算法决策": 184,
       "组织学习": 182,
       "HR": 161,
-      "战略": 129,
+      "战略": 131,
       "绩效评估": 128,
       "培训": 124,
       "隐私": 113,
       "团队": 91,
+      "创意": 90,
+      "广告": 90,
       "机器学习": 89,
-      "创意": 89,
-      "广告": 89,
       "员工幸福感": 84,
       "零工经济": 64,
       "领导力": 58,
       "创业": 57,
-      "品牌": 44,
+      "品牌": 45,
       "劳动力市场": 42,
       "可解释AI": 33,
-      "社交媒体": 30,
+      "社交媒体": 32,
       "组织行为": 27,
       "研究方法": 26,
       "AI招聘": 23,
       "平台经济": 22,
       "机器人": 21,
       "金融": 20,
+      "文本分析": 20,
       "个性化": 19,
-      "文本分析": 18,
       "心理健康": 17,
       "因果推断": 17,
       "算法治理": 17,
       "风险管理": 16
     },
     "ai_type_tags": {
-      "机器学习": 1042,
+      "机器学习": 1049,
       "LLM": 921,
-      "算法决策": 740,
-      "人机交互": 674,
+      "算法决策": 741,
+      "人机交互": 675,
       "GenAI": 617,
       "人机协作": 473,
       "AI治理": 430,
-      "推荐算法": 312,
+      "推荐算法": 313,
       "算法管理": 262,
       "多模态": 167,
       "机器人": 158,
       "ChatGPT": 157,
       "可解释AI": 154,
       "可解释 AI": 115,
-      "自然语言处理": 108,
+      "自然语言处理": 113,
       "深度学习": 76,
       "AI招聘": 74,
       "图像生成": 67,
@@ -677,10 +677,10 @@
       "强化学习": 39,
       "聊天机器人": 31,
       "AI智能体": 24,
+      "文本挖掘": 23,
       "人工智能": 22,
       "多智能体": 21,
       "计算机视觉": 20,
-      "文本挖掘": 20,
       "AI 客服": 19
     }
   }

@@ -6,13 +6,44 @@
     <atom:link href="https://ob-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>组织行为学 / 营销学 / 管理学领域 AI 论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 00:00:00 +0000</lastBuildDate>
     <generator>ob-ai-papers export pipeline</generator>
     <item>
-      <title>Youth Employment Shares and Prime-Age Educational Upgrading in AI-Exposed Occupations in Korea</title>
+      <title>EXPRESS：建模动态消费者偏好的贝叶斯机器学习方法</title>
+      <link>https://ob-ai-papers.vercel.app/papers/89859</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89859</guid>
+      <description>📝 EXPRESS：建模动态消费者偏好的贝叶斯机器学习方法
+EN: EXPRESS: Bayesian Machine Learning Approach for Modeling Dynamic Consumer Preferences
+
+💡 针对动态市场中的消费者偏好与群体异质性，融合狄利克雷过程和高斯过程，构建贝叶斯非参数框架，以捕捉偏好轨迹及多峰分布。模拟、零售数据和优惠券定向结果显示，其预测精度与营销利润优于或匹敌高斯过程基准。
+
+📚 JMR · 2026 · 引用 0
+👤 Hengxu Lin, Kohei Onzo, Asim Ansari
+
+AI 分: 5.0 / 领域分: 5.0</description>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <category>营销</category><category>消费者行为</category><category>偏好预测</category><category>机器学习</category><category>贝叶斯学习</category><category>非参数模型</category>
+    </item>    <item>
+      <title>AI建议改变政治选择，而人们仍将其视为自己的选择</title>
+      <link>https://ob-ai-papers.vercel.app/papers/89849</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89849</guid>
+      <description>📝 AI建议改变政治选择，而人们仍将其视为自己的选择
+EN: AI advice shifts political choices while people continue to experience them as their own
+
+💡 聚焦AI建议对政治选择的影响及个体对建议来源的感知。标题表明，AI建议能够改变政治立场，但人们仍将这些选择体验为自己的决定，凸显人机协作中的自主性、归因与信任风险。
+
+📚 CHB · 2026 · 引用 0
+👤 Esme Stanford-Durkin
+
+AI 分: 5.0 / 领域分: 4.0</description>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <category>决策</category><category>人机协作</category><category>信任</category><category>伦理</category><category>算法决策</category><category>人机交互</category>
+    </item>    <item>
+      <title>韩国AI暴露岗位的青年就业占比与劳动年龄人口教育升级</title>
       <link>https://ob-ai-papers.vercel.app/papers/89847</link>
       <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89847</guid>
-      <description>📝 Youth Employment Shares and Prime-Age Educational Upgrading in AI-Exposed Occupations in Korea
+      <description>📝 韩国AI暴露岗位的青年就业占比与劳动年龄人口教育升级
+EN: Youth Employment Shares and Prime-Age Educational Upgrading in AI-Exposed Occupations in Korea
 
 💡 利用韩国2016下半年至2026上半年20期地区劳动力调查及职业AI暴露指数，分解高AI暴露职业的青年就业份额变化。结果显示，青年份额下降主要源于中年就业与教育升级，而非青年人数减少，提示该指标可能误判AI对青年就业的冲击。
 
@@ -25,10 +56,11 @@ AI 分: 4.0 / 领域分: 3.0
       <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
       <category>劳动力市场</category><category>青年就业</category><category>教育</category><category>职业结构</category><category>AI暴露</category>
     </item>    <item>
-      <title>No AI, AI Before, AI After, or AI Throughout? How AI Workflow Configuration Shapes Experiences and Outcomes in Workplace Tasks</title>
+      <title>无AI、AI前置、AI后置还是全程AI？AI工作流配置如何塑造职场任务体验与成效</title>
       <link>https://ob-ai-papers.vercel.app/papers/89845</link>
       <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89845</guid>
-      <description>📝 No AI, AI Before, AI After, or AI Throughout? How AI Workflow Configuration Shapes Experiences and Outcomes in Workplace Tasks
+      <description>📝 无AI、AI前置、AI后置还是全程AI？AI工作流配置如何塑造职场任务体验与成效
+EN: No AI, AI Before, AI After, or AI Throughout? How AI Workflow Configuration Shapes Experiences and Outcomes in Workplace Tasks
 
 💡 对251名企业知识工作者开展调查，并以103人随机实验比较无AI、AI前置、AI后置和全程AI四种流程。全程AI虽降低任务难度并提高质量，却削弱认知投入和心理所有权、导致产出趋同；AI介入时机应成为组织设计决策。
 
@@ -41,10 +73,11 @@ AI 分: 5.0 / 领域分: 5.0
       <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
       <category>工作设计</category><category>知识工作</category><category>创意</category><category>员工投入</category><category>生成式 AI</category><category>人机协作</category>
     </item>    <item>
-      <title>The Missing First Rung: Young Workers in AI-Exposed Occupations Before and After ChatGPT</title>
+      <title>缺失的第一级职业阶梯：ChatGPT前后AI暴露岗位中的青年劳动者</title>
       <link>https://ob-ai-papers.vercel.app/papers/89765</link>
       <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89765</guid>
-      <description>📝 The Missing First Rung: Young Workers in AI-Exposed Occupations Before and After ChatGPT
+      <description>📝 缺失的第一级职业阶梯：ChatGPT前后AI暴露岗位中的青年劳动者
+EN: The Missing First Rung: Young Workers in AI-Exposed Occupations Before and After ChatGPT
 
 💡 整合2014—2025年294个职业的公开数据，比较不同AI使用强度职业的年龄就业结构。AI高暴露职业中20—24岁相对于35—44岁的就业人数比下降，且多数变化在2022年、即ChatGPT发布前后已发生；此后差距扩大尚不显著，也无法识别因果。
 
@@ -472,36 +505,6 @@ AI 分: 5.0 / 领域分: 3.0
 📄 PDF: https://arxiv.org/pdf/2612.29754v1</description>
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
       <category>教育</category><category>培训</category><category>人机协作</category><category>工作设计</category><category>GenAI</category><category>人机交互</category><category>AI治理</category>
-    </item>    <item>
-      <title>AI赋能世界的人类社会进步：数字心理学与教育论坛</title>
-      <link>https://ob-ai-papers.vercel.app/papers/89512</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89512</guid>
-      <description>📝 AI赋能世界的人类社会进步：数字心理学与教育论坛
-EN: Advancing Human Society in an AI-Powered World: Offering a Forum for Digital Psychology and Education
-
-💡 聚焦AI驱动社会转型中的数字心理学与教育议题，倡议搭建跨学科论坛，汇聚心理学、教育学及相关领域研究，探讨AI对认知、学习和社会发展的影响，推动以数字心理与教育视角促进AI时代的人类福祉。
-
-📚 CHB · 2026 · 引用 0
-👤 Matthieu J. Guitton, Di Zou
-
-AI 分: 5.0 / 领域分: 4.0</description>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <category>教育</category><category>数字心理学</category><category>人机协作</category><category>人工智能</category><category>人机交互</category>
-    </item>    <item>
-      <title>AI外包中的搭便车问题：数据、人才与计算资源</title>
-      <link>https://ob-ai-papers.vercel.app/papers/89456</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89456</guid>
-      <description>📝 AI外包中的搭便车问题：数据、人才与计算资源
-EN: AI Outsourcing under Free-Riding: Data, Talent, and Computing Resources
-
-💡 针对企业因人才与算力短缺外包AI开发时，企业与供应商在数据、人才和算力投入上因道德风险相互搭便车的问题，构建多投入自由搭车模型。发现结果导向合同会导致投入不足，交互效应会加剧该问题；若同时就算力投资及成本分担进行纳什谈判，可消除算力投入不足。
-
-📚 ISR · 2026 · 引用 0
-👤 Chenglong Zhang, Jiayin Liu, Zhengrui Jiang
-
-AI 分: 5.0 / 领域分: 5.0</description>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-      <category>创新</category><category>供应商管理</category><category>合同设计</category><category>战略</category><category>AI治理</category><category>人工智能外包</category>
     </item>
   </channel>
 </rss>
