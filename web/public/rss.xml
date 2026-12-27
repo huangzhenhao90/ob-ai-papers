@@ -6,9 +6,39 @@
     <atom:link href="https://ob-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>组织行为学 / 营销学 / 管理学领域 AI 论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 26 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 00:00:00 +0000</lastBuildDate>
     <generator>ob-ai-papers export pipeline</generator>
     <item>
+      <title>寻找灵感：外部流动与技术内部创业者的兴起</title>
+      <link>https://ob-ai-papers.vercel.app/papers/89885</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89885</guid>
+      <description>📝 寻找灵感：外部流动与技术内部创业者的兴起
+EN: In Search of Inspiration: External Mobility and the Emergence of Technology Intrapreneurs
+
+💡 比较大型科技公司内部晋升与外部招聘的产品经理是否更具内部创业倾向，并以机器学习比对职位描述和创业声明、用粗化精确匹配控制差异。结果显示外聘者创业倾向显著更高，但也更易离职，招聘创新人才因而难以持续。
+
+📚 OrgSci · 2022 · 引用 11
+👤 Weiyi Ng, Eliot L. Sherman
+
+AI 分: 3.0 / 领域分: 5.0</description>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+      <category>招聘</category><category>创新</category><category>创业</category><category>组织学习</category><category>机器学习</category><category>自然语言处理</category>
+    </item>    <item>
+      <title>Spiritus Ex Machina：增强现实、赛博幽灵与外化意识</title>
+      <link>https://ob-ai-papers.vercel.app/papers/89874</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89874</guid>
+      <description>📝 Spiritus Ex Machina：增强现实、赛博幽灵与外化意识
+EN: Spiritus Ex Machina: Augmented reality, cyberghosts and externalised consciousness
+
+💡 从标题推断，文章以概念性分析讨论增强现实、网络幽灵等数字技术如何将人的感知、记忆与判断外置，进而扩展或重构意识及人机关系；核心观点是技术正推动人—机器边界的分布式化。
+
+📚 CHB · 2016 · 引用 7
+👤 François Giard, Matthieu J. Guitton
+
+AI 分: 3.0 / 领域分: 3.0</description>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+      <category>人机交互</category><category>增强现实</category><category>认知外包</category><category>数字分身</category><category>增强现实</category><category>人机交互</category><category>数字人</category>
+    </item>    <item>
       <title>EXPRESS：建模动态消费者偏好的贝叶斯机器学习方法</title>
       <link>https://ob-ai-papers.vercel.app/papers/89859</link>
       <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89859</guid>
@@ -18,7 +48,7 @@ EN: EXPRESS: Bayesian Machine Learning Approach for Modeling Dynamic Consumer Pr
 💡 针对动态市场中的消费者偏好与群体异质性，融合狄利克雷过程和高斯过程，构建贝叶斯非参数框架，以捕捉偏好轨迹及多峰分布。模拟、零售数据和优惠券定向结果显示，其预测精度与营销利润优于或匹敌高斯过程基准。
 
 📚 JMR · 2026 · 引用 0
-👤 Hengxu Lin, Kohei Onzo, Asim Ansari
+👤 H. L. Lin, Kohei Onzo, Asim Ansari
 
 AI 分: 5.0 / 领域分: 5.0</description>
       <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
@@ -471,40 +501,6 @@ EN: Humans incorrectly reject confident accusatory AI judgments
 AI 分: 5.0 / 领域分: 3.0</description>
       <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
       <category>决策</category><category>信任</category><category>人机协作</category><category>算法决策</category><category>人机交互</category>
-    </item>    <item>
-      <title>弥合AI信任鸿沟：以人为本的端到端评估与保障框架</title>
-      <link>https://ob-ai-papers.vercel.app/papers/89579</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89579</guid>
-      <description>📝 弥合AI信任鸿沟：以人为本的端到端评估与保障框架
-EN: Closing the AI Trust Gap: An End-to-End Framework for Human-Centred Evaluation and Assurance
-
-💡 针对负责任AI实践与真实社会技术成效、可验证证据及信任沟通之间的断层，比较10项治理与鉴证工具，识别出以人为中心的成效评估、生命周期审查和独立验证缺口，并提出整合利益相关者参与、技术评估与证据 assurance 的HCEA六阶段框架。
-
-📚 arXiv:cs.CY · 2026 · 引用 0
-👤 Jiaee Cheong, Farah Nanji, Catherine Feldmen
-
-AI 分: 5.0 / 领域分: 4.0
-
-📄 PDF: https://arxiv.org/pdf/2612.30974v1</description>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <category>AI治理</category><category>信任</category><category>伦理</category><category>人机协作</category><category>AI治理</category><category>可解释AI</category><category>人机交互</category>
-    </item>    <item>
-      <title>教育者作为评估者：设计由教育者主导的GenAI教育评估</title>
-      <link>https://ob-ai-papers.vercel.app/papers/89578</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89578</guid>
-      <description>📝 教育者作为评估者：设计由教育者主导的GenAI教育评估
-EN: Educators as Evaluators: Designing for Educator-Led Evaluation of GenAI in Education
-
-💡 针对教育者承担生成式AI评估责任却缺少标准、时间和低负担工具的问题，通过两次跨学科工作坊共同设计以情境判断为核心的评价标准与方法，产出评价标准图谱、轻量评估流程及支持教育者主导评估的生成式AI与工作环境设计概念。
-
-📚 arXiv:cs.HC · 2026 · 引用 0
-👤 Yujin Kim, Xinyi Lu, Yan Tao, Zoe Kaputa, Pragati Maheshwary
-
-AI 分: 5.0 / 领域分: 3.0
-
-📄 PDF: https://arxiv.org/pdf/2612.29754v1</description>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <category>教育</category><category>培训</category><category>人机协作</category><category>工作设计</category><category>GenAI</category><category>人机交互</category><category>AI治理</category>
     </item>
   </channel>
 </rss>
