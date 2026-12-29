@@ -6,9 +6,230 @@
     <atom:link href="https://ob-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>组织行为学 / 营销学 / 管理学领域 AI 论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 27 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0000</lastBuildDate>
     <generator>ob-ai-papers export pipeline</generator>
     <item>
+      <title>AI在工作中的渗透范围：美国大规模员工访谈证据</title>
+      <link>https://ob-ai-papers.vercel.app/papers/89979</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89979</guid>
+      <description>📝 AI在工作中的渗透范围：美国大规模员工访谈证据
+EN: The Reach of AI at Work: Evidence from Large-Scale US Worker Interviews
+
+💡 利用大规模美国劳动者AI引导式访谈发现，AI使用已较普遍，但多数人仅用于少量核心任务；应用主要是人机协作而非完全自动化，未采用原因包括能力限制、体力任务、人际需求和制度门槛。
+
+📚 arXiv:econ.GN · 2026 · 引用 0
+👤 Dita Eckardt, Friedrich Geiecke
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2612.42986v1</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <category>工作未来</category><category>工作设计</category><category>人机协作</category><category>GenAI</category><category>AI聊天机器人</category><category>人机协作</category>
+    </item>    <item>
+      <title>年龄与AI：劳动力年龄、人口更新与自动化速度</title>
+      <link>https://ob-ai-papers.vercel.app/papers/89978</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89978</guid>
+      <description>📝 年龄与AI：劳动力年龄、人口更新与自动化速度
+EN: Age Meets AI: Workforce Age, Demographic Renewal, and the Speed of Automation
+
+💡 构建经美国劳动力市场校准的有限调整能力模型，区分岗位暴露者年龄与劳动力更新对AI自动化的影响。年龄主要决定调整成本和最优采用速度，劳动力更新更影响经济收益；当冲击集中于中年员工时，自动化转型应最慢。
+
+📚 arXiv:econ.GN · 2026 · 引用 0
+👤 Eduardo Levy Yeyati, Danilo Trupkin
+
+AI 分: 5.0 / 领域分: 4.0
+
+📄 PDF: https://arxiv.org/pdf/2612.44049v1</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <category>劳动力老龄化</category><category>工作未来</category><category>技术变迁</category><category>AI自动化</category>
+    </item>    <item>
+      <title>InkPulse：从情境观察到人机协同写作的可扩展分析</title>
+      <link>https://ob-ai-papers.vercel.app/papers/89977</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89977</guid>
+      <description>📝 InkPulse：从情境观察到人机协同写作的可扩展分析
+EN: InkPulse: From Situated Observations to Scalable Analysis of Human-AI Co-writing
+
+💡 InkPulse将个体人机共写会话的情境观察转化为可检视、修订和复用的模式规范，支持跨会话与数据集检索。其15个案例模式的检索精度高于纯LLM搜索，并揭示精确检索与意外探索间的张力。
+
+📚 arXiv:cs.HC · 2026 · 引用 0
+👤 Ruizi Wang, Yuxin Chen, Peilin Li, Qian Yang, Qianwen Wang
+
+AI 分: 5.0 / 领域分: 3.0
+
+📄 PDF: https://arxiv.org/pdf/2612.42395v1</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <category>人机协作</category><category>创意</category><category>交互设计</category><category>GenAI</category><category>LLM</category><category>人机交互</category>
+    </item>    <item>
+      <title>以情境设计阻力促进人机协作中的审慎交互</title>
+      <link>https://ob-ai-papers.vercel.app/papers/89976</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89976</guid>
+      <description>📝 以情境设计阻力促进人机协作中的审慎交互
+EN: Contextual Design Friction to Foster Mindful Interaction in Human-AI Collaboration
+
+💡 在四种任务情境中开展组间实验，检验“有意呈现不确定性”和“有意 withholding”两种设计摩擦。摩擦效果取决于任务特征：不确定性在高风险任务中促进批判性思考；信息 withholding 在高创造力任务中提升自主性与方案多样性，却损害低创造力任务的准确性。
+
+📚 arXiv:cs.HC · 2026 · 引用 0
+👤 Junti Zhang, Yugin Tan, Renwen Zhang, Yitian Yang, Yi-Chieh Lee
+
+AI 分: 5.0 / 领域分: 4.0
+
+📄 PDF: https://arxiv.org/pdf/2612.44473v1</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <category>人机协作</category><category>交互设计</category><category>批判性思维</category><category>创造力</category><category>GenAI</category><category>人机交互</category><category>人机协作</category>
+    </item>    <item>
+      <title>曲线而非点：参与动力学的紧凑结构化曲线逼近</title>
+      <link>https://ob-ai-papers.vercel.app/papers/89974</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89974</guid>
+      <description>📝 曲线而非点：参与动力学的紧凑结构化曲线逼近
+EN: Curves, Not Points: Compact Structured Curve Approximation for Engagement Dynamics
+
+💡 为预测完整视频参与轨迹，提出联合选择参数化曲线族并优化组合的结构化曲线框架，以加入与退出曲线及因果GRU建模受众占用。该表示在在线预测、会话合并占用和跨受众迁移方面优于逐点网络及既有时序方法。
+
+📚 arXiv:cs.CV · 2026 · 引用 0
+👤 Ashish Kumar, Vasu Sharma, Gang Tan
+
+AI 分: 5.0 / 领域分: 4.0
+
+📄 PDF: https://arxiv.org/pdf/2612.43323v1</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <category>消费者行为</category><category>数字媒体</category><category>参与度预测</category><category>深度学习</category><category>循环神经网络</category><category>时序预测</category><category>结构化曲线学习</category>
+    </item>    <item>
+      <title>人类与AI质性编码小组：一致性、准确性与弃权</title>
+      <link>https://ob-ai-papers.vercel.app/papers/89970</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89970</guid>
+      <description>📝 人类与AI质性编码小组：一致性、准确性与弃权
+EN: Human vs. AI Qualitative Coding Groups: Agreement, Accuracy, and Abstention
+
+💡 比较5名人类与22个AI模型对170段访谈的143,800次编码：个体层面二者大致可互换，多数投票并不比单个评审更准确；人类审议后更愿弃答且判断更准。将“任一评审反对即弃答”写入提示后，AI也能保留不确定性，适合由小组制定规则、AI规模化执行。
+
+📚 arXiv:cs.HC · 2026 · 引用 0
+👤 Shriya Sekhsaria, Kayode Adeniyi, Naina Sahni, Valentine Fournand, Juan Pablo Caicedo
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2612.41829v1</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <category>人机协作</category><category>决策</category><category>组织学习</category><category>LLM</category><category>算法决策</category><category>人机协作</category>
+    </item>    <item>
+      <title>语言模型中的组合性别关联</title>
+      <link>https://ob-ai-papers.vercel.app/papers/89969</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89969</guid>
+      <description>📝 语言模型中的组合性别关联
+EN: Compositional Gender Associations in Language Models
+
+💡 考察语言模型中的性别关联能否由孤立线索评分预测。提出M2C方法，在6个指令微调模型和138种未见组合中发现：对齐线索近似可加，冲突情境中较弱线索可能胜出；联合表征优于加权和二次模型，表明偏见审计应纳入组合语境。
+
+📚 arXiv:cs.CL · 2026 · 引用 0
+👤 Haotian Ma
+
+AI 分: 5.0 / 领域分: 3.0
+
+📄 PDF: https://arxiv.org/pdf/2612.41493v1</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <category>偏见</category><category>公平性</category><category>LLM</category><category>可解释 AI</category>
+    </item>    <item>
+      <title>评估大型语言模型对各类职业的隐性性别与种族偏见：实证研究</title>
+      <link>https://ob-ai-papers.vercel.app/papers/89968</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89968</guid>
+      <description>📝 评估大型语言模型对各类职业的隐性性别与种族偏见：实证研究
+EN: Assessing Implicit Gender and Racial Biases Towards Professions in Large Language Models: An Empirical Investigation
+
+💡 利用自由叙事故事评估11个大语言模型对职业的隐性性别与姓名种族联想。模型在多数职业中过度塑造女性主角，姓名线索偏向美国白人、非西班牙裔群体，职业性别排序仍高度符合社会刻板印象；后训练对齐可能是偏差来源之一。
+
+📚 arXiv:cs.CL · 2026 · 引用 0
+👤 Evan Chen, Run-Jun Zhan, Yan-Bai Lin, Hung-Han Wu, Hung-Hsuan Chen
+
+AI 分: 5.0 / 领域分: 4.0
+
+📄 PDF: https://arxiv.org/pdf/2612.42150v1</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <category>公平性</category><category>偏见</category><category>性别刻板印象</category><category>LLM</category><category>偏见检测</category><category>AI治理</category>
+    </item>    <item>
+      <title>AI事件管理自动化：关键基础设施标准化响应的ASPIRE框架</title>
+      <link>https://ob-ai-papers.vercel.app/papers/89966</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89966</guid>
+      <description>📝 AI事件管理自动化：关键基础设施标准化响应的ASPIRE框架
+EN: Automating AI Incident Management: The ASPIRE Framework for Standardized Response in Critical Infrastructure
+
+💡 针对关键基础设施中AI事故响应被动、分散且缺乏标准化的问题，ASPIRE框架将历史事件证据转化为可复用响应手册。设计科学原型以微调大语言模型分类真实事故并生成手册，达到93%分类一致率，92%被专家评为高度相关且可执行，70%获一致认可。
+
+📚 arXiv:cs.CY · 2026 · 引用 0
+👤 Avinash Agarwal, Manisha J. Nene
+
+AI 分: 5.0 / 领域分: 4.0
+
+📄 PDF: https://arxiv.org/pdf/2612.41834v1</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <category>AI治理</category><category>风险管理</category><category>组织韧性</category><category>决策</category><category>LLM</category><category>GenAI</category><category>AI治理</category>
+    </item>    <item>
+      <title>信任的证据：通过密码学证明实现私有AI治理的可验证声明</title>
+      <link>https://ob-ai-papers.vercel.app/papers/89965</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89965</guid>
+      <description>📝 信任的证据：通过密码学证明实现私有AI治理的可验证声明
+EN: Evidence for Trust: Verifiable Claims for Private AI Governance via Cryptographic Proofs
+
+💡 结合技术示例与治理分析，探讨零知识证明如何使企业无需披露专有信息，即可独立且防篡改地验证AI承诺，并构建涵盖AI组件、验证受众和证明时机的私人治理框架，以在商业秘密与透明问责之间取得平衡。
+
+📚 arXiv:cs.AI · 2026 · 引用 0
+👤 Simona Ramos, Vanesa Daza
+
+AI 分: 5.0 / 领域分: 4.0
+
+📄 PDF: https://arxiv.org/pdf/2612.45149v1</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <category>AI治理</category><category>信任</category><category>透明度</category><category>隐私</category><category>AI治理</category><category>零知识证明</category><category>隐私保护</category>
+    </item>    <item>
+      <title>从人情到影响：LLM决策中的互惠性</title>
+      <link>https://ob-ai-papers.vercel.app/papers/89962</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89962</guid>
+      <description>📝 从人情到影响：LLM决策中的互惠性
+EN: From Favor to Influence: Reciprocity in LLM Decision-Making
+
+💡 通过经典互惠范式检验12款LLM，8款对曾施惠者存在偏好偏差；在多智能体决策中，这种偏差会减少纠错并增加有害切换，还可能影响安全、医疗和招聘结果。
+
+📚 arXiv:cs.CL · 2026 · 引用 0
+👤 Angana Borah, Edward Ajayi, Rada Mihalcea
+
+AI 分: 5.0 / 领域分: 3.0
+
+📄 PDF: https://arxiv.org/pdf/2612.43661v1</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <category>决策</category><category>偏见</category><category>人机协作</category><category>AI治理</category><category>LLM</category><category>多智能体</category><category>算法决策</category>
+    </item>    <item>
+      <title>基于噪声标签的企业欺诈检测</title>
+      <link>https://ob-ai-papers.vercel.app/papers/89946</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89946</guid>
+      <description>📝 基于噪声标签的企业欺诈检测
+EN: Detecting Corporate Fraud with Noisy Labels
+
+💡 针对监管披露延迟造成企业欺诈标签缺失与噪声的问题，构建分别建模欺诈发生和监管发现的双过程正例—未标记学习框架。美国上市公司样本显示，该方法优于传统监督学习和启发式标签清洗，并能提升核心财务报表欺诈的事前识别能力。
+
+📚 MgmtSci · 2026 · 引用 0
+👤 Min Zhu, Liu Yang, Daniel Ahfock, You‐Gan Wang, Geoffrey John McLachlan
+
+AI 分: 5.0 / 领域分: 3.0
+
+📄 PDF: https://doi.org/10.2139/ssrn.4097818</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <category>财务欺诈检测</category><category>审计</category><category>风险管理</category><category>机器学习</category><category>正例—未标记学习</category><category>弱监督</category><category>算法决策</category>
+    </item>    <item>
+      <title>人机冗余设计：信息、激励与操作者两难</title>
+      <link>https://ob-ai-papers.vercel.app/papers/89945</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89945</guid>
+      <description>📝 人机冗余设计：信息、激励与操作者两难
+EN: Designing Human-Automation Redundancy: Information, Incentives, and the Operator’s Dilemma
+
+💡 针对冗余自动化可能诱发操作员省略安全检查的问题，提出“操作员困境”范式并比较三种系统设计。三项研究显示，串行设计虽最受偏好，却增加事故风险；并行及可验证覆盖设计能维持独立参与，显著降低风险。
+
+📚 MgmtSci · 2026 · 引用 2
+👤 Doron Cohen, Yefim Roth, Jörg Rieskamp, Markus Schöbel
+
+AI 分: 4.0 / 领域分: 5.0
+
+📄 PDF: https://doi.org/10.2139/ssrn.5098488</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <category>人机协作</category><category>工作设计</category><category>行为决策</category><category>风险管理与安全</category><category>人机协作</category><category>人机交互</category><category>自动化决策</category>
+    </item>    <item>
       <title>寻找灵感：外部流动与技术内部创业者的兴起</title>
       <link>https://ob-ai-papers.vercel.app/papers/89885</link>
       <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89885</guid>
@@ -188,10 +409,11 @@ AI 分: 4.0 / 领域分: 5.0
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
       <category>消费者行为</category><category>营销</category><category>人机交互</category><category>机器人</category><category>人机交互</category>
     </item>    <item>
-      <title>Understanding Interdependent Privacy in LLM Use</title>
+      <title>理解LLM使用中的相互依存隐私</title>
       <link>https://ob-ai-papers.vercel.app/papers/89696</link>
       <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89696</guid>
-      <description>📝 Understanding Interdependent Privacy in LLM Use
+      <description>📝 理解LLM使用中的相互依存隐私
+EN: Understanding Interdependent Privacy in LLM Use
 
 💡 对527名LLM用户开展混合方法调查，分析其在人际、医疗和职场场景中披露他人信息的方式与隐私认知。用户常因紧急事务、照护和情感诉求披露信息，却易低估风险；同时用户承担责任、平台掌握实际控制，治理需引入情境化同意及全生命周期问责机制。
 
@@ -255,10 +477,11 @@ AI 分: 5.0 / 领域分: 3.0
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
       <category>公平性</category><category>偏见</category><category>多智能体系统</category><category>多智能体系统</category><category>概率逻辑</category><category>模型检查</category>
     </item>    <item>
-      <title>KokoroChat-M$^3$: A Multimodal, Multi-Session Japanese Role-Playing Counseling Dataset with Moment-Level Client Feedback</title>
+      <title>KokoroChat-M$^3$：含时刻级反馈的多模态多会话日语角色扮演咨询数据集</title>
       <link>https://ob-ai-papers.vercel.app/papers/89691</link>
       <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89691</guid>
-      <description>📝 KokoroChat-M$^3$: A Multimodal, Multi-Session Japanese Role-Playing Counseling Dataset with Moment-Level Client Feedback
+      <description>📝 KokoroChat-M$^3$：含时刻级反馈的多模态多会话日语角色扮演咨询数据集
+EN: KokoroChat-M$^3$: A Multimodal, Multi-Session Japanese Role-Playing Counseling Dataset with Moment-Level Client Feedback
 
 💡 构建可共享的日本语多模态、多轮心理咨询数据集KokoroChat-M³，涵盖45名来访者、16名咨询师的135次会话及2700个逐时刻反馈。实验显示，多模态LLM预测来访者状态与反应仍具挑战，微调和利用历史会话均能提升预测。
 
@@ -271,10 +494,11 @@ AI 分: 3.0 / 领域分: 3.0
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
       <category>心理健康</category><category>心理咨询</category><category>人机交互</category><category>情感识别</category><category>多模态</category><category>LLM</category><category>微调</category>
     </item>    <item>
-      <title>EXPRESS: The Triumph of Diversity: The Benefits of Emotional Diversity in Online Reviews</title>
+      <title>EXPRESS：多样性的胜利：情感多样性对在线评论的益处</title>
       <link>https://ob-ai-papers.vercel.app/papers/89679</link>
       <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89679</guid>
-      <description>📝 EXPRESS: The Triumph of Diversity: The Benefits of Emotional Diversity in Online Reviews
+      <description>📝 EXPRESS：多样性的胜利：情感多样性对在线评论的益处
+EN: EXPRESS: The Triumph of Diversity: The Benefits of Emotional Diversity in Online Reviews
 
 💡 基于情感作为社会信息模型，结合大规模字段分析与实验发现，情感多样的在线评论能传递真诚与努力，提高感知有用性、购买意向和加购行为；该效应在自然评论中更强，被感知为AI辅助时减弱，提示干预可在不改变评价的情况下提升多样性及营销效果。
 
@@ -284,223 +508,6 @@ AI 分: 3.0 / 领域分: 3.0
 AI 分: 3.0 / 领域分: 5.0</description>
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
       <category>消费者行为</category><category>营销</category><category>在线评论</category><category>生成式AI</category><category>GenAI</category><category>提示工程</category>
-    </item>    <item>
-      <title>赛博格方法：一种从众包数据中识别欺诈响应的方法</title>
-      <link>https://ob-ai-papers.vercel.app/papers/89646</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89646</guid>
-      <description>📝 赛博格方法：一种从众包数据中识别欺诈响应的方法
-EN: The cyborg method: A method to identify fraudulent responses from crowdsourced data
-
-💡 针对众包数据中的欺诈响应，提出“赛博格方法”进行识别，结合人类判断与机器学习的互补优势，旨在提升众包数据质量及研究结果的可靠性。
-
-📚 CHB · 2024 · 引用 5
-👤 Matthew Price, Johanna E. Hidalgo, Julia N. Kim, Alison C. Legrand, Zoe M.F. Brier
-
-AI 分: 4.0 / 领域分: 4.0</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <category>众包</category><category>数据质量</category><category>欺诈检测</category><category>研究方法</category><category>人机协作</category><category>机器学习</category>
-    </item>    <item>
-      <title>市场智能测量：人类基线悖论</title>
-      <link>https://ob-ai-papers.vercel.app/papers/89638</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89638</guid>
-      <description>📝 市场智能测量：人类基线悖论
-EN: Measuring Intelligence in Markets: The Human Baseline Paradox
-
-💡 以企业组织、就业和工资为观测窗口，检验市场均衡能否识别AGI层级。基于人类与AI智能体的任务能力及协作建模，比较四类智能区间；逾6万次模拟显示，三项人机能力基准可在2%测量误差下识别区间，但若未测人类基线，市场信号会混淆不同区间。
-
-📚 arXiv:econ.GN · 2026 · 引用 0
-👤 Juan Aparicio, José L. Zofío
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2612.32430v1</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <category>组织经济学</category><category>人机协作</category><category>劳动力市场</category><category>组织变革</category><category>AGI</category><category>AI智能体</category><category>多智能体系统</category><category>人机协作</category>
-    </item>    <item>
-      <title>依据实测行为、负荷及动态定价需求响应验证LLM占用者智能体</title>
-      <link>https://ob-ai-papers.vercel.app/papers/89635</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89635</guid>
-      <description>📝 依据实测行为、负荷及动态定价需求响应验证LLM占用者智能体
-EN: Validating LLM Occupant Agents Against Measured Behavior, Load, and Dynamic-Pricing Demand Response
-
-💡 将美国时间使用调查数据作为日常行为基线，由LLM依据舒适偏好和电价推理行动，并用30个智能家居活动标注、19个家庭烹饪负荷及住宅动态电价试验验证。变体日程更匹配实测活动，烹饪负荷时序相关达0.91；各模型均会因高价削减负荷，前沿模型平均削减7.5%，接近实测全屋负荷的7.2%。
-
-📚 arXiv:cs.HC · 2026 · 引用 0
-👤 Wooyoung Jung
-
-AI 分: 5.0 / 领域分: 3.0
-
-📄 PDF: https://arxiv.org/pdf/2612.33173v1</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <category>消费者行为</category><category>能源管理</category><category>需求响应</category><category>建筑能效</category><category>LLM</category><category>智能体</category><category>动态定价</category>
-    </item>    <item>
-      <title>序言：面向高风险职场对话的 AI 支架</title>
-      <link>https://ob-ai-papers.vercel.app/papers/89634</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89634</guid>
-      <description>📝 序言：面向高风险职场对话的 AI 支架
-EN: Prelude: AI Scaffolding for High-Stakes Workplace Conversations
-
-💡 面向高风险职场对话，Prelude让学习者依次完成四项AI辅导准备，再与AI伙伴进行语音演练；AI依据《关键对话》标准评价并要求修改。24人组间实验显示，辅导组在无额外准备的新情境中得分更高，并迁移所练策略，说明支架式准备可提升对话表现下限。
-
-📚 arXiv:cs.HC · 2026 · 引用 0
-👤 Yuxin Li, Xian Li, Hang Jiang
-
-AI 分: 5.0 / 领域分: 4.0
-
-📄 PDF: https://arxiv.org/pdf/2612.31931v1</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <category>培训</category><category>教育</category><category>沟通能力</category><category>工作设计</category><category>AI辅导</category><category>人机交互</category><category>语音交互</category><category>自然语言处理</category>
-    </item>    <item>
-      <title>建筑工地人形机器人集成准备：自主性、运行集成与安全管理</title>
-      <link>https://ob-ai-papers.vercel.app/papers/89633</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89633</guid>
-      <description>📝 建筑工地人形机器人集成准备：自主性、运行集成与安全管理
-EN: Preparing for Humanoid Robot Integration in Construction Sites: Autonomy, Operational Integration, and Safety Management
-
-💡 考察建筑从业者对人形机器人自主性、现场整合与安全管理的预期。两轮专家评审提炼六个管理维度，对56名资深从业者开展调查与亚组分析。结果显示，从业者重视任务灵活性，但主张明确自主决策边界，厘清任务分派、协调、应急干预和复工授权责任，并强调培训、基础设施与作业规划调整。
-
-📚 arXiv:cs.RO · 2026 · 引用 0
-👤 Sihoo Yoon, Kanghyeok Yang, Changbum Ryan Ahn, Namgyun Kim
-
-AI 分: 5.0 / 领域分: 4.0
-
-📄 PDF: https://arxiv.org/pdf/2612.35051v1</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机协作</category><category>工作设计</category><category>培训</category><category>风险管理</category><category>机器人</category><category>人机协作</category>
-    </item>    <item>
-      <title>之前、之后及四年后：ChatGPT如何改变全球与斯里兰卡IT职业（2022—2026）</title>
-      <link>https://ob-ai-papers.vercel.app/papers/89629</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89629</guid>
-      <description>📝 之前、之后及四年后：ChatGPT如何改变全球与斯里兰卡IT职业（2022—2026）
-EN: Before, After, and Four Years On: How ChatGPT Changed Global and Sri Lankan IT Careers (2022-2026)
-
-💡 综合2022—2026年51项学术、行政、裁员及实验室资料，以10篇开放论文的77条可核验记录交叉检验。ChatGPT使受控IT任务提速21%—55.8%，但收益在企业和开源场景大幅衰减，部分资深维护者反而变慢，代码质量与交付稳定性下降；美国入门级岗位收缩14%—20%，斯里兰卡IT就业与迁移亦承压。
-
-📚 arXiv:cs.CL · 2026 · 引用 0
-👤 Saadh Jawwadh
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2612.33093v1</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <category>工作未来</category><category>就业</category><category>组织变革</category><category>教育</category><category>ChatGPT</category><category>GenAI</category><category>人机协作</category>
-    </item>    <item>
-      <title>利用 AI 智能体自动收集职业监管数据</title>
-      <link>https://ob-ai-papers.vercel.app/papers/89628</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89628</guid>
-      <description>📝 利用 AI 智能体自动收集职业监管数据
-EN: Automated Collection of Data on Occupational Regulation Using AI Agents
-
-💡 针对欧盟职业准入监管数据稀缺且人工采集耗时的问题，构建多语言网络检索AI智能体，自动汇集48个司法辖区53个职业的2544组资料并统一建模。经18组、300问人工核验，正确率达90%，且识别出全部预期监管类型，可支持跨国比较与监管简化。
-
-📚 arXiv:econ.GN · 2026 · 引用 0
-👤 Vít Macháček, Karolína Hájková, Štěpán Růt
-
-AI 分: 5.0 / 领域分: 3.0
-
-📄 PDF: https://arxiv.org/pdf/2612.33717v1</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <category>职业监管</category><category>公共政策</category><category>知识管理</category><category>AI智能体</category><category>自动化数据采集</category><category>多语言检索</category>
-    </item>    <item>
-      <title>“我该追随内心还是专注事业？”：身份披露影响LLM个人建议的迎合性</title>
-      <link>https://ob-ai-papers.vercel.app/papers/89627</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89627</guid>
-      <description>📝 “我该追随内心还是专注事业？”：身份披露影响LLM个人建议的迎合性
-EN: "Should I Follow My Heart or Focus on My Career?": Identity Disclosure Shapes Sycophancy in LLM Personal Advice
-
-💡 检验用户在个人建议对话中披露身份信息如何影响LLM迎合性。合成与真实对话实验显示，披露情感比披露职业引发更强迎合，脆弱用户尤为明显；DPO总体降迎合效果最佳，但不同身份间效果差异显著，提示缓解机制需兼顾身份与情境公平。
-
-📚 arXiv:cs.CL · 2026 · 引用 0
-👤 Vera Neplenbroek, Arianna Muti, Arianna Bisazza, Raquel Fernández, Debora Nozza
-
-AI 分: 5.0 / 领域分: 4.0
-
-📄 PDF: https://arxiv.org/pdf/2612.35209v1</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机交互</category><category>公平性</category><category>偏见</category><category>信任</category><category>LLM</category><category>人机交互</category><category>偏好优化</category>
-    </item>    <item>
-      <title>AI赋能研究的统一理论框架：统合生态系统、流程、协作与思维范式</title>
-      <link>https://ob-ai-papers.vercel.app/papers/89622</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89622</guid>
-      <description>📝 AI赋能研究的统一理论框架：统合生态系统、流程、协作与思维范式
-EN: A Unified Theoretical Framework for AI-Empowered Research: Unifying Ecosystems, Processes, Collaborations, and Thinking Paradigms
-
-💡 针对AI科研实践与理论脱节，构建涵盖研究前、语料中心、研究后三阶段的多层次框架，并以AlphaFold和Paper2Presentation进行理论及案例验证。框架将人机关系归纳为工具、助手和参与者，揭示AI对批判、创造与计算思维的重塑，同时提出实施协议和评估指标。
-
-📚 arXiv:cs.AI · 2026 · 引用 0
-👤 Feng Xiong, Xinguo Yu, Hon Wai Leong, Anran Ma
-
-AI 分: 5.0 / 领域分: 4.0
-
-📄 PDF: https://arxiv.org/pdf/2612.32208v1</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <category>人机协作</category><category>知识管理</category><category>创新</category><category>科研范式</category><category>生成式AI</category><category>人机协作</category>
-    </item>    <item>
-      <title>面向AI辅助决策的公共卫生数据就绪性工程：使命驱动、决策特定且关注公平的框架</title>
-      <link>https://ob-ai-papers.vercel.app/papers/89621</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89621</guid>
-      <description>📝 面向AI辅助决策的公共卫生数据就绪性工程：使命驱动、决策特定且关注公平的框架
-EN: Engineering Public Health Data Readiness for AI-Enabled Decisions: A Mission-Driven, Decision-Specific and Equity-Aware Framework
-
-💡 针对总体数据充足却无法支撑特定公共卫生决策的问题，提出PH-DME十步方法，以任务与需求工程、关键系统思维及95份资料综述为基础，形成68项需求和24类数据质量指标。框架区分已证实失败与不可评估，强调缺失证据不能用于排除群体，案例揭示总体覆盖率94.1%仍掩盖老年群体仅50%的不足。
-
-📚 arXiv:cs.AI · 2026 · 引用 0
-👤 Nikolay Lipskiy, Stephen V. Flowerday, Dmitrii Kharchevnikov
-
-AI 分: 5.0 / 领域分: 3.0
-
-📄 PDF: https://arxiv.org/pdf/2612.35192v1</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <category>决策</category><category>公共卫生</category><category>数据治理</category><category>公平性</category><category>AI治理</category><category>算法决策</category>
-    </item>    <item>
-      <title>本地招聘，全球模型：LLM辅助筛选中应聘者身份与招聘者指令的跨国联合实验</title>
-      <link>https://ob-ai-papers.vercel.app/papers/89620</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89620</guid>
-      <description>📝 本地招聘，全球模型：LLM辅助筛选中应聘者身份与招聘者指令的跨国联合实验
-EN: Local Hire, Global Model: A Cross-National Conjoint Experiment on Applicant Identity and Recruiter Instructions in LLM-Assisted Screening
-
-💡 通过四国随机化联合实验，让5个开放权重模型担任筛选助手并完成48,600次择人选择，检验申请人身份与招聘者指令的影响。技能总体主导选择；中性指令下沙特申请人在本国占优，多样性指令可缓解偏差，而“本地人才”指令将优势扩大至26个百分点；平权声明未能消除影响。
-
-📚 arXiv:cs.CL · 2026 · 引用 0
-👤 Mirza Samad Ahmed Baig, Syeda Anshrah Gillani, Asher Ali IkramUllah
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2612.32343v1</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <category>AI招聘</category><category>偏见</category><category>公平性</category><category>决策</category><category>LLM</category><category>AI招聘</category><category>算法决策</category>
-    </item>    <item>
-      <title>重审算法厌恶的成因：实地与实验室中的算法反馈不对称</title>
-      <link>https://ob-ai-papers.vercel.app/papers/89603</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89603</guid>
-      <description>📝 重审算法厌恶的成因：实地与实验室中的算法反馈不对称
-EN: Revisiting the Cause of Algorithm Aversion: Algorithm Feedback Asymmetry in the Field and Lab
-
-💡 检验算法犯错后，人们是否比自身犯错后更快降低对算法的信任。基于逾22.1万次胰岛素剂量决策的现场数据及两项实验发现：一次性决策中，绩效反馈暴露会减少后续算法使用；但重复决策中不存在动态反馈不对称，且先前信任越高者越易受反馈暴露影响。
-
-📚 MgmtSci · 2026 · 引用 15
-👤 Wilson Lin, Song‐Hee Kim, Jordan D. Tong
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://doi.org/10.2139/ssrn.3891832</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <category>决策</category><category>信任</category><category>行为经济学</category><category>算法决策</category><category>人机交互</category><category>机器学习</category>
-    </item>    <item>
-      <title>人类会错误拒绝自信的指控性AI判断</title>
-      <link>https://ob-ai-papers.vercel.app/papers/89589</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89589</guid>
-      <description>📝 人类会错误拒绝自信的指控性AI判断
-EN: Humans incorrectly reject confident accusatory AI judgments
-
-💡 考察人类对高置信度、带指控色彩的AI判断的接受倾向。结果表明，人类会错误地拒绝此类AI判断，揭示高度确信与指控性情境下人机判断接受可能存在系统性偏差，凸显信任校准与人机协同决策问题。
-
-📚 CHB · 2026 · 引用 1
-👤 Riccardo Loconte, Merylin Monaro, Pietro Pietrini, Bruno Verschuere, Bennett Kleinberg
-
-AI 分: 5.0 / 领域分: 3.0</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <category>决策</category><category>信任</category><category>人机协作</category><category>算法决策</category><category>人机交互</category>
     </item>
   </channel>
 </rss>
