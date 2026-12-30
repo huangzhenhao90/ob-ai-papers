@@ -6,9 +6,58 @@
     <atom:link href="https://ob-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>组织行为学 / 营销学 / 管理学领域 AI 论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0000</lastBuildDate>
     <generator>ob-ai-papers export pipeline</generator>
     <item>
+      <title>生成式AI与客户服务绩效：规模化自动化与增强的实地证据</title>
+      <link>https://ob-ai-papers.vercel.app/papers/90046</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/90046</guid>
+      <description>📝 生成式AI与客户服务绩效：规模化自动化与增强的实地证据
+EN: Generative AI and Customer Service Performance: Field Evidence from Automation and Augmentation at Scale
+
+💡 以巴西出行与支付平台为场景，评估生成式AI用于客服自动化和前台员工增强的效果。时间序列与固定效应面板分析显示，GenAI时期聊天机器人日均承接率整体提高；副驾驶使用与同因重复来电率下降相关，但对处理时长和客户满意度无显著影响。
+
+📚 arXiv:cs.HC · 2026 · 引用 0
+👤 Pedro C. Pimentel, Fernando S. de Paiva, Herlani A. B. Junior
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2612.45694v1</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <category>客户服务</category><category>人机协作</category><category>工作未来</category><category>GenAI</category><category>AI客服</category><category>人机协作</category>
+    </item>    <item>
+      <title>动态风险分层与精准医学：基于细胞遗传学信息的多臂老虎机癌症治疗方法</title>
+      <link>https://ob-ai-papers.vercel.app/papers/90028</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/90028</guid>
+      <description>📝 动态风险分层与精准医学：基于细胞遗传学信息的多臂老虎机癌症治疗方法
+EN: Dynamic Risk Stratification and Precision Medicine: A Multi-Armed Bandit Approach to Cancer Treatment with Cytogenetic Information
+
+💡 针对多发性骨髓瘤患者异质性与最佳用药顺序不明的问题，将精准治疗建模为贝叶斯情境多臂老虎机，结合分层线性Thompson采样、隐马尔可夫轨迹模拟及803例临床数据，评估个体化动态选药策略；模型预测每治疗线平均无进展生存期可提高16.14%。
+
+📚 MgmtSci · 2026 · 引用 25
+👤 Yingfei Wang, Hamed Mamani, David Glen Coffey, Zhijin Zhou
+
+AI 分: 5.0 / 领域分: 3.0
+
+📄 PDF: https://doi.org/10.2139/ssrn.3405082</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <category>精准医疗</category><category>医疗决策</category><category>风险分层</category><category>机器学习</category><category>强化学习</category><category>多臂老虎机</category><category>贝叶斯决策</category>
+    </item>    <item>
+      <title>基于内容的网络搜索行为模型：电视剧搜索中的应用</title>
+      <link>https://ob-ai-papers.vercel.app/papers/90024</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/90024</guid>
+      <description>📝 基于内容的网络搜索行为模型：电视剧搜索中的应用
+EN: Content-Based Model of Web Search Behavior: An Application to TV Show Search
+
+💡 为解释搜索内容偏好如何随情境变化并支持搜索排序，构建基于潜主题的内容搜索模型，采用完整贝叶斯变分推断和Bing电视剧真实数据估计查询偏好。模型可识别节目前、播出中及播出后的偏好差异，并改善结果排序与新页面冷启动，且结果具有可解释性。
+
+📚 MgmtSci · 2021 · 引用 32
+👤 Jia Liu, Olivier Toubia, Shawndra Hill
+
+AI 分: 4.0 / 领域分: 5.0</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <category>搜索行为</category><category>推荐系统</category><category>消费者行为</category><category>内容推荐</category><category>机器学习</category><category>主题模型</category><category>贝叶斯模型</category><category>可解释AI</category>
+    </item>    <item>
       <title>AI在工作中的渗透范围：美国大规模员工访谈证据</title>
       <link>https://ob-ai-papers.vercel.app/papers/89979</link>
       <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89979</guid>
@@ -459,55 +508,6 @@ AI 分: 5.0 / 领域分: 3.0
 📄 PDF: https://arxiv.org/pdf/2612.37735v1</description>
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
       <category>公平性</category><category>偏见</category><category>职业刻板印象</category><category>图像生成</category><category>生成式AI</category><category>算法偏见</category>
-    </item>    <item>
-      <title>概率多智能体系统中偏差推理的量化策略逻辑</title>
-      <link>https://ob-ai-papers.vercel.app/papers/89693</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89693</guid>
-      <description>📝 概率多智能体系统中偏差推理的量化策略逻辑
-EN: A Quantitative Strategic Logic for Reasoning about Bias in Probabilistic Multiagent Systems
-
-💡 将并发随机博弈扩展为偏差感知多智能体系统，定义固定策略、联盟可保证最大偏差及对手下的最小最坏偏差，并提出带策略概率与偏差度量的qBATL。模型检查可判定，复杂度为ExpTime；联盟策略有限时相关算子降至PTime、NP或coNP，而概率算子至少与简单随机博弈同难。
-
-📚 arXiv:cs.AI · 2026 · 引用 0
-👤 Chunyan Mu
-
-AI 分: 5.0 / 领域分: 3.0
-
-📄 PDF: https://arxiv.org/pdf/2612.36864v1</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <category>公平性</category><category>偏见</category><category>多智能体系统</category><category>多智能体系统</category><category>概率逻辑</category><category>模型检查</category>
-    </item>    <item>
-      <title>KokoroChat-M$^3$：含时刻级反馈的多模态多会话日语角色扮演咨询数据集</title>
-      <link>https://ob-ai-papers.vercel.app/papers/89691</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89691</guid>
-      <description>📝 KokoroChat-M$^3$：含时刻级反馈的多模态多会话日语角色扮演咨询数据集
-EN: KokoroChat-M$^3$: A Multimodal, Multi-Session Japanese Role-Playing Counseling Dataset with Moment-Level Client Feedback
-
-💡 构建可共享的日本语多模态、多轮心理咨询数据集KokoroChat-M³，涵盖45名来访者、16名咨询师的135次会话及2700个逐时刻反馈。实验显示，多模态LLM预测来访者状态与反应仍具挑战，微调和利用历史会话均能提升预测。
-
-📚 arXiv:cs.CL · 2026 · 引用 0
-👤 Zhiyang Qi, Fujio Toriumi, Michimasa Inaba
-
-AI 分: 3.0 / 领域分: 3.0
-
-📄 PDF: https://arxiv.org/pdf/2612.37320v1</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <category>心理健康</category><category>心理咨询</category><category>人机交互</category><category>情感识别</category><category>多模态</category><category>LLM</category><category>微调</category>
-    </item>    <item>
-      <title>EXPRESS：多样性的胜利：情感多样性对在线评论的益处</title>
-      <link>https://ob-ai-papers.vercel.app/papers/89679</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89679</guid>
-      <description>📝 EXPRESS：多样性的胜利：情感多样性对在线评论的益处
-EN: EXPRESS: The Triumph of Diversity: The Benefits of Emotional Diversity in Online Reviews
-
-💡 基于情感作为社会信息模型，结合大规模字段分析与实验发现，情感多样的在线评论能传递真诚与努力，提高感知有用性、购买意向和加购行为；该效应在自然评论中更强，被感知为AI辅助时减弱，提示干预可在不改变评价的情况下提升多样性及营销效果。
-
-📚 JMR · 2026 · 引用 0
-👤 Zengxiang Chen, Fengyan Cai, Haipeng Allan Chen, Lin Wang, Tong Wu
-
-AI 分: 3.0 / 领域分: 5.0</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <category>消费者行为</category><category>营销</category><category>在线评论</category><category>生成式AI</category><category>GenAI</category><category>提示工程</category>
     </item>
   </channel>
 </rss>
