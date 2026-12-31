@@ -6,9 +6,77 @@
     <atom:link href="https://ob-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>组织行为学 / 营销学 / 管理学领域 AI 论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 +0000</lastBuildDate>
     <generator>ob-ai-papers export pipeline</generator>
     <item>
+      <title>谁有权决定：生成式 AI 与 UX 实践中的职业管辖权</title>
+      <link>https://ob-ai-papers.vercel.app/papers/90116</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/90116</guid>
+      <description>📝 谁有权决定：生成式 AI 与 UX 实践中的职业管辖权
+EN: Who Gets to Decide? Generative AI and Occupational Jurisdiction in UX Practice
+
+💡 基于职业管辖权视角，对138个Reddit UX设计帖子及评论进行混合主题分析，考察生成式AI模糊产品团队角色边界后的决策权。结果显示，参与界面产出不等于拥有审批权；能否重定方案前提、促成实质修改并承担结果责任，决定其影响力、认可与组织支持。
+
+📚 arXiv:cs.HC · 2026 · 引用 0
+👤 Prakash Chandra Shukla, Diva Smriti, Srishti Shekhar Agrawal, Ali Baigelenov, Phuong Bui
+
+AI 分: 5.0 / 领域分: 4.0
+
+📄 PDF: https://arxiv.org/pdf/2612.48682v1</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <category>工作设计</category><category>决策</category><category>团队</category><category>GenAI</category><category>人机协作</category>
+    </item>    <item>
+      <title>AoR：从日常职业工作流到持续在线的现实环境</title>
+      <link>https://ob-ai-papers.vercel.app/papers/90113</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/90113</guid>
+      <description>📝 AoR：从日常职业工作流到持续在线的现实环境
+EN: AoR: Always-on Real-world Environments from Everyday Occupational Workflows
+
+💡 AoR将真实工作转化为可执行智能体环境：在从业者控制下，以可穿戴徽章和桌面探针采集口头协作与软件操作，构建去标识化工作流；再通过工作环境图连接跨角色交接，重建可复位共享状态仿真环境，并依据系统约束、专业标准和交付物生成可复用评价准则。
+
+📚 arXiv:cs.AI · 2026 · 引用 0
+👤 Xukai Wang, Xueyi Li, Changtao Miao, Zitian Zhang, Ke Chen
+
+AI 分: 5.0 / 领域分: 4.0
+
+📄 PDF: https://arxiv.org/pdf/2612.47814v1</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <category>工作设计</category><category>组织学习</category><category>知识管理</category><category>流程建模</category><category>AI智能体</category><category>人机协作</category>
+    </item>    <item>
+      <title>当感知同理心促成销售：TikTok 网红的多模态证据</title>
+      <link>https://ob-ai-papers.vercel.app/papers/90089</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/90089</guid>
+      <description>📝 当感知同理心促成销售：TikTok 网红的多模态证据
+EN: When Perceived Empathy Sells: Multimodal Evidence from TikTok Influencers
+
+💡 考察短视频网红的感知同理心能否促进销售：对近4000条TikTok直播视频训练可解释多模态图深度学习模型，并开展预注册实验及6000名顾客随机现场实验。结果呈倒U形；适度同理心提升销售，过度同理心因显得虚假、像为推销刻意表演而适得其反。
+
+📚 MgmtSci · 2026 · 引用 0
+👤 Xueming Luo, Jonah A. Berger, Zheng Fang, Ziyao Huang
+
+AI 分: 3.0 / 领域分: 5.0
+
+📄 PDF: https://doi.org/10.2139/ssrn.7530660</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <category>营销</category><category>消费者行为</category><category>广告</category><category> influencer营销</category><category>多模态</category><category>深度学习</category><category>机器学习</category>
+    </item>    <item>
+      <title>求解高维随机联合补货问题的计算方法</title>
+      <link>https://ob-ai-papers.vercel.app/papers/90084</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/90084</guid>
+      <description>📝 求解高维随机联合补货问题的计算方法
+EN: A Computational Method for Solving the Stochastic Joint Replenishment Problem in High Dimensions
+
+💡 针对高维随机联合补货问题，将离散模型近似为连续时间脉冲控制，并结合带跳倒向随机微分方程、随机目标与深度神经网络构建仿真求解方法，由此生成可实施的库存策略；该方法最高可处理50个库存单元，且在高维、中高需求波动场景下优于现有基准。
+
+📚 MgmtSci · 2026 · 引用 6
+👤 Barış Ata, Wouter van Eekelen, Yuan Zhong
+
+AI 分: 3.0 / 领域分: 5.0
+
+📄 PDF: https://arxiv.org/pdf/2511.11830</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <category>运营管理</category><category>库存控制</category><category>随机优化</category><category>深度神经网络</category><category>机器学习</category>
+    </item>    <item>
       <title>生成式AI与客户服务绩效：规模化自动化与增强的实地证据</title>
       <link>https://ob-ai-papers.vercel.app/papers/90046</link>
       <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/90046</guid>
@@ -440,74 +508,6 @@ AI 分: 5.0 / 领域分: 5.0
 📄 PDF: https://arxiv.org/pdf/2612.38607v1</description>
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
       <category>招聘</category><category>HR</category><category>劳动力市场</category><category>公平性</category><category>GenAI</category><category>AI 招聘</category><category>算法决策</category>
-    </item>    <item>
-      <title>自主产品的昵称命名策略</title>
-      <link>https://ob-ai-papers.vercel.app/papers/89737</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89737</guid>
-      <description>📝 自主产品的昵称命名策略
-EN: Nicknaming Strategies for Autonomous Products
-
-💡 考察消费者为自主产品取昵称能否增强感知控制并改善产品态度。结合实地调查、评论分析与7项预注册实验，发现消费者自拟或选择昵称均有效，公司指定昵称效果较弱；作用在传统产品及高权力暗示昵称中减弱。
-
-📚 JCR · 2026 · 引用 2
-👤 Jenny Lena Zimmermann, Emanuel de Bellis, Reto Hofstetter, Stefano Puntoni
-
-AI 分: 4.0 / 领域分: 5.0
-
-📄 PDF: https://doi.org/10.1093/jcr/ucag045</description>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <category>消费者行为</category><category>营销</category><category>人机交互</category><category>机器人</category><category>人机交互</category>
-    </item>    <item>
-      <title>理解LLM使用中的相互依存隐私</title>
-      <link>https://ob-ai-papers.vercel.app/papers/89696</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89696</guid>
-      <description>📝 理解LLM使用中的相互依存隐私
-EN: Understanding Interdependent Privacy in LLM Use
-
-💡 对527名LLM用户开展混合方法调查，分析其在人际、医疗和职场场景中披露他人信息的方式与隐私认知。用户常因紧急事务、照护和情感诉求披露信息，却易低估风险；同时用户承担责任、平台掌握实际控制，治理需引入情境化同意及全生命周期问责机制。
-
-📚 arXiv:cs.HC · 2026 · 引用 0
-👤 Xiao Zhan, Hana Kopecka, Guangzhi Sun, Jose Such
-
-AI 分: 5.0 / 领域分: 4.0
-
-📄 PDF: https://arxiv.org/pdf/2612.35786v1</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <category>隐私</category><category>伦理</category><category>AI治理</category><category>人机交互</category><category>LLM</category><category>AI治理</category>
-    </item>    <item>
-      <title>情境而非技巧：情境背景对LLM决策支持的影响大于提示技术</title>
-      <link>https://ob-ai-papers.vercel.app/papers/89695</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89695</guid>
-      <description>📝 情境而非技巧：情境背景对LLM决策支持的影响大于提示技术
-EN: Context, Not Craft: Situational Context Outweighs Prompting Techniques in LLM Decision Support
-
-💡 通过3款前沿LLM、20个专家验证的管理场景及1,080条建议的全因子实验，比较情境信息、提示技术与模型选择。场景差异解释28%的方差，超过提示与模型合计的17%；补充约95词情境信息对决策质量的提升高于思维链提示，富情境配普通指令也胜过简情境配逐步推理，角色设定与单次自我优化无平均增益。
-
-📚 arXiv:cs.CY · 2026 · 引用 0
-👤 Jonathan Kuzmanko
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2612.36623v1</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <category>决策</category><category>人机协作</category><category>LLM</category><category>GenAI</category><category>算法决策</category>
-    </item>    <item>
-      <title>文本到图像生成中的人口统计偏差：职业刻板印象的跨模型评估与缓解策略</title>
-      <link>https://ob-ai-papers.vercel.app/papers/89694</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89694</guid>
-      <description>📝 文本到图像生成中的人口统计偏差：职业刻板印象的跨模型评估与缓解策略
-EN: Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies
-
-💡 用4个文生图模型、420条职业提示生成84,000张图，并结合三类分类器与人工验证，评估性别、年龄和种族偏差及缓解策略。基线明显偏男性，女性占比仅6.9%—15.7%；提示去偏可将其提高至41.5%—50.8%，使性别均衡偏差降低81%—98%，但宗教情境会进一步降低女性代表性，总体改善也不必然消除职业特定偏差。
-
-📚 arXiv:cs.CV · 2026 · 引用 0
-👤 Adnan Faisal, Shiti Chowdhury, Ajwad Abrar
-
-AI 分: 5.0 / 领域分: 3.0
-
-📄 PDF: https://arxiv.org/pdf/2612.37735v1</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <category>公平性</category><category>偏见</category><category>职业刻板印象</category><category>图像生成</category><category>生成式AI</category><category>算法偏见</category>
     </item>
   </channel>
 </rss>
