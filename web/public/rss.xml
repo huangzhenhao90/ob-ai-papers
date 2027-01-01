@@ -6,9 +6,60 @@
     <atom:link href="https://ob-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>组织行为学 / 营销学 / 管理学领域 AI 论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 00:00:00 +0000</lastBuildDate>
     <generator>ob-ai-papers export pipeline</generator>
     <item>
+      <title>误差XAI：基于残差的解释，实现分布偏移下可靠的人机决策</title>
+      <link>https://ob-ai-papers.vercel.app/papers/90220</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/90220</guid>
+      <description>📝 误差XAI：基于残差的解释，实现分布偏移下可靠的人机决策
+EN: Error XAI: Residual-Based Explanations for Reliable Human-AI Decision Making under Distribution Shifts
+
+💡 针对分布偏移下可解释AI易导致错误依赖的问题，引入基于残差的“错误XAI”，揭示模型系统性失误及纠正线索。158人组间实验显示，该方法提升人机团队绩效并减少过度依赖；结合预测解释还可缓解依赖不足。
+
+📚 arXiv:cs.HC · 2026 · 引用 0
+👤 Gaole He, Brian Y. Lim
+
+AI 分: 5.0 / 领域分: 3.0
+
+📄 PDF: https://arxiv.org/pdf/2612.50889v1</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <category>人机协作</category><category>决策</category><category>信任</category><category>风险管理</category><category>可解释AI</category><category>算法决策</category><category>人机协作</category>
+    </item>    <item>
+      <title>专家任务教会Inkling什么：面向专业工作的强化学习</title>
+      <link>https://ob-ai-papers.vercel.app/papers/90217</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/90217</guid>
+      <description>📝 专家任务教会Inkling什么：面向专业工作的强化学习
+EN: What Expert Tasks Teach Inkling: Reinforcement Learning for Professional Work
+
+💡 以专家编写的3,874个医疗、金融、法律、税务与会计任务及评分标准，对Inkling 2 Small进行强化学习后训练。长周期职场任务在多数领域通过率明显提高，模型也更常处理决定案件成败的隐含细节；会计领域增益较小且不确定。
+
+📚 arXiv:cs.AI · 2026 · 引用 0
+👤 Sushant Mehta, Edwin Chen
+
+AI 分: 5.0 / 领域分: 3.0
+
+📄 PDF: https://arxiv.org/pdf/2612.49801v1</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <category>专业工作</category><category>知识管理</category><category>决策</category><category>工作未来</category><category>LLM</category><category>强化学习</category><category>GenAI</category>
+    </item>    <item>
+      <title>聊天机器人采用与初创企业就业：高技术企业的证据</title>
+      <link>https://ob-ai-papers.vercel.app/papers/90195</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/90195</guid>
+      <description>📝 聊天机器人采用与初创企业就业：高技术企业的证据
+EN: Chatbot Adoption and Startup Employment: Evidence from High-Tech Firms
+
+💡 基于高科技软件初创企业数据，发现采用AI聊天机器人与就业增加相关，覆盖客服、销售等职能，销售关联最大；关系在产品上市后、技术互补性强、资金较少及服务企业客户的初创企业中更强。证据更像增长导向的组织重构，而非岗位替代。
+
+📚 MgmtSci · 2026 · 引用 4
+👤 Stephen Michael Impink, Manav Raj
+
+AI 分: 5.0 / 领域分: 5.0
+
+📄 PDF: https://doi.org/10.2139/ssrn.4973431</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <category>创业</category><category>组织变革</category><category>HR</category><category>工作未来</category><category>AI聊天机器人</category><category>AI客服</category><category>任务自动化</category>
+    </item>    <item>
       <title>谁有权决定：生成式 AI 与 UX 实践中的职业管辖权</title>
       <link>https://ob-ai-papers.vercel.app/papers/90116</link>
       <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/90116</guid>
@@ -457,57 +508,6 @@ AI 分: 4.0 / 领域分: 3.0
 📄 PDF: https://arxiv.org/pdf/2612.39375v1</description>
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
       <category>劳动力市场</category><category>青年就业</category><category>职业结构</category><category>年龄差异</category><category>ChatGPT</category><category>生成式 AI</category><category>AI暴露</category>
-    </item>    <item>
-      <title>探究求职者对算法招聘公平性的感知</title>
-      <link>https://ob-ai-papers.vercel.app/papers/89763</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89763</guid>
-      <description>📝 探究求职者对算法招聘公平性的感知
-EN: Eliciting Applicants' Perceptions of Fairness in Algorithmic Hiring
-
-💡 考察求职者如何评价算法招聘结果是否公平。基于社会比较与公平理论，开发结合简历筛选模拟、逐轮披露他人结果和问卷的感知公平测量工具，并以试点验证其可行性，为求职者视角的算法公平评估提供方法。
-
-📚 arXiv:cs.HC · 2026 · 引用 0
-👤 Jieyi Zhang, Ye Duan, Liyang Zhang, Chiu Hung Ng, Kaihang Zhang
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2612.38399v1</description>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <category>招聘</category><category>公平性</category><category>HR</category><category>信任</category><category>AI 招聘</category><category>算法决策</category>
-    </item>    <item>
-      <title>See2Work：现实视觉工作空间中的工作智能体基准评测</title>
-      <link>https://ob-ai-papers.vercel.app/papers/89758</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89758</guid>
-      <description>📝 See2Work：现实视觉工作空间中的工作智能体基准评测
-EN: See2Work: Benchmarking Working Agents in Realistic Visual Workspaces
-
-💡 面向智能体能否完成真实职业工作，构建覆盖9个职业领域、24种情境和120项任务的See2Work基准，以图像、视频证据及结构化交付物评分。9种配置的通过率为46.3%—68.9%，但全标准达标仅2.5%—11.7%，显示专业工作仍存在显著交付缺口。
-
-📚 arXiv:cs.CV · 2026 · 引用 0
-👤 Zhen Fang, Xinyu Liu, Zhiming Zhang, Yiran Zhu, Qisheng Su
-
-AI 分: 5.0 / 领域分: 3.0
-
-📄 PDF: https://arxiv.org/pdf/2612.39200v1</description>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <category>工作未来</category><category>工作设计</category><category>人机协作</category><category>多模态</category><category>智能体</category>
-    </item>    <item>
-      <title>对抗性招聘</title>
-      <link>https://ob-ai-papers.vercel.app/papers/89756</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89756</guid>
-      <description>📝 对抗性招聘
-EN: Adversarial Hiring
-
-💡 研究招聘技术改变劳动力信号后的市场后果。以信号增强或削弱为区分建立筛选博弈模型，并追踪近万家美国企业发现：生成式AI削弱简历文本信号，企业转向推荐、经验、资历和加强面试并减少初级招聘；采用增强型自动测评的企业则扩大招聘并改善部分多样性，可解释2023年以来初级招聘相对放缓的五分之一。
-
-📚 arXiv:econ.GN · 2026 · 引用 0
-👤 Arjun Ramani, Whitney Zhang
-
-AI 分: 5.0 / 领域分: 5.0
-
-📄 PDF: https://arxiv.org/pdf/2612.38607v1</description>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <category>招聘</category><category>HR</category><category>劳动力市场</category><category>公平性</category><category>GenAI</category><category>AI 招聘</category><category>算法决策</category>
     </item>
   </channel>
 </rss>
