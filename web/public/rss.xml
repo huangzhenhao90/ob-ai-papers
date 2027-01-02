@@ -6,9 +6,23 @@
     <atom:link href="https://ob-ai-papers.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>组织行为学 / 营销学 / 管理学领域 AI 论文索引 — 双 LLM 打分 + 中文标题 + TL;DR</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 00:00:00 +0000</lastBuildDate>
     <generator>ob-ai-papers export pipeline</generator>
     <item>
+      <title>Conversational AI for University Student Mental Health: Relational Processes, Psychosocial Moderators, and Comparison with Face-to-Face Psychotherapy</title>
+      <link>https://ob-ai-papers.vercel.app/papers/90224</link>
+      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/90224</guid>
+      <description>📝 Conversational AI for University Student Mental Health: Relational Processes, Psychosocial Moderators, and Comparison with Face-to-Face Psychotherapy
+
+💡 据标题推断，研究以面对面心理治疗为对照，考察会话式AI用于大学生心理健康支持时的关系过程及心理社会调节因素；其效果可能取决于关系质量、个体情境与心理治疗经验。
+
+📚 CHB · 2027 · 引用 0
+👤 Anat Shoshani, Ariel Kor
+
+AI 分: 5.0 / 领域分: 3.0</description>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>心理健康</category><category>教育</category><category>心理治疗</category><category>人机交互</category><category>对话式AI</category><category>人机交互</category><category>AI心理健康</category>
+    </item>    <item>
       <title>误差XAI：基于残差的解释，实现分布偏移下可靠的人机决策</title>
       <link>https://ob-ai-papers.vercel.app/papers/90220</link>
       <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/90220</guid>
@@ -491,23 +505,6 @@ AI 分: 5.0 / 领域分: 5.0
 📄 PDF: https://arxiv.org/pdf/2612.39877v1</description>
       <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
       <category>工作设计</category><category>知识工作</category><category>创意</category><category>员工投入</category><category>生成式 AI</category><category>人机协作</category>
-    </item>    <item>
-      <title>缺失的第一级职业阶梯：ChatGPT前后AI暴露岗位中的青年劳动者</title>
-      <link>https://ob-ai-papers.vercel.app/papers/89765</link>
-      <guid isPermaLink="true">https://ob-ai-papers.vercel.app/papers/89765</guid>
-      <description>📝 缺失的第一级职业阶梯：ChatGPT前后AI暴露岗位中的青年劳动者
-EN: The Missing First Rung: Young Workers in AI-Exposed Occupations Before and After ChatGPT
-
-💡 整合2014—2025年294个职业的公开数据，比较不同AI使用强度职业的年龄就业结构。AI高暴露职业中20—24岁相对于35—44岁的就业人数比下降，且多数变化在2022年、即ChatGPT发布前后已发生；此后差距扩大尚不显著，也无法识别因果。
-
-📚 arXiv:econ.GN · 2026 · 引用 0
-👤 Leonardo Camacho Peláez
-
-AI 分: 4.0 / 领域分: 3.0
-
-📄 PDF: https://arxiv.org/pdf/2612.39375v1</description>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <category>劳动力市场</category><category>青年就业</category><category>职业结构</category><category>年龄差异</category><category>ChatGPT</category><category>生成式 AI</category><category>AI暴露</category>
     </item>
   </channel>
 </rss>

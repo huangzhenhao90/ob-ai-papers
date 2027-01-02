@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-01T09:18:57.928816Z",
+  "generated_at": "2027-01-02T08:52:54.610108Z",
   "totals": {
-    "papers_indexed": 70776,
-    "papers_scored": 39566,
-    "papers_ai_relevant": 3230
+    "papers_indexed": 70788,
+    "papers_scored": 39766,
+    "papers_ai_relevant": 3233
   },
   "journals": [
     {
@@ -19,8 +19,8 @@
       ],
       "lang": "en",
       "publisher_toc": "https://www.sciencedirect.com/journal/computers-in-human-behavior",
-      "papers_indexed": 6949,
-      "papers_ai_relevant": 580
+      "papers_indexed": 6951,
+      "papers_ai_relevant": 583
     },
     {
       "abbr": "AMJ",
@@ -49,7 +49,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://journals.aom.org/loi/amr",
-      "papers_indexed": 2213,
+      "papers_indexed": 2214,
       "papers_ai_relevant": 35
     },
     {
@@ -79,7 +79,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://psycnet.apa.org/PsycARTICLES/journal/apl",
-      "papers_indexed": 4673,
+      "papers_indexed": 4674,
       "papers_ai_relevant": 35
     },
     {
@@ -152,7 +152,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://journals.sagepub.com/loi/jom",
-      "papers_indexed": 2322,
+      "papers_indexed": 2323,
       "papers_ai_relevant": 9
     },
     {
@@ -180,7 +180,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://pubsonline.informs.org/loi/mnsc",
-      "papers_indexed": 8294,
+      "papers_indexed": 8296,
       "papers_ai_relevant": 273
     },
     {
@@ -195,7 +195,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://misq.umn.edu/",
-      "papers_indexed": 1661,
+      "papers_indexed": 1662,
       "papers_ai_relevant": 105
     },
     {
@@ -269,7 +269,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://journals.sagepub.com/loi/jmx",
-      "papers_indexed": 2395,
+      "papers_indexed": 2396,
       "papers_ai_relevant": 38
     },
     {
@@ -313,7 +313,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://onlinelibrary.wiley.com/journal/15327663",
-      "papers_indexed": 1242,
+      "papers_indexed": 1243,
       "papers_ai_relevant": 26
     },
     {
@@ -327,7 +327,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://link.springer.com/journal/11747",
-      "papers_indexed": 1685,
+      "papers_indexed": 1686,
       "papers_ai_relevant": 51
     },
     {
@@ -356,7 +356,7 @@
       ],
       "lang": "en",
       "publisher_toc": "https://journals.sagepub.com/loi/hum",
-      "papers_indexed": 2555,
+      "papers_indexed": 2556,
       "papers_ai_relevant": 14
     },
     {
@@ -523,7 +523,7 @@
       "2013": 2,
       "2014": 8,
       "2015": 4,
-      "2016": 35,
+      "2016": 37,
       "2017": 30,
       "2018": 49,
       "2019": 85,
@@ -534,10 +534,10 @@
       "2024": 411,
       "2025": 685,
       "2026": 1167,
-      "2027": 5
+      "2027": 6
     },
     "journals": {
-      "CHB": 580,
+      "CHB": 583,
       "arXiv:cs.HC": 314,
       "arXiv:cs.AI": 308,
       "arXiv:cs.CY": 289,
@@ -601,18 +601,18 @@
     },
     "topic_tags": {
       "人机协作": 971,
-      "消费者行为": 645,
+      "消费者行为": 646,
       "决策": 596,
       "信任": 498,
       "伦理": 448,
       "算法管理": 415,
-      "营销": 384,
+      "营销": 385,
       "公平性": 340,
-      "人机交互": 319,
+      "人机交互": 320,
       "组织变革": 311,
       "推荐系统": 298,
       "创新": 276,
-      "教育": 256,
+      "教育": 257,
       "偏见": 234,
       "AI治理": 229,
       "招聘": 228,
@@ -625,7 +625,7 @@
       "战略": 131,
       "绩效评估": 128,
       "培训": 124,
-      "隐私": 114,
+      "隐私": 115,
       "团队": 92,
       "创意": 91,
       "广告": 91,
@@ -643,23 +643,23 @@
       "AI招聘": 23,
       "机器人": 23,
       "平台经济": 22,
-      "个性化": 20,
+      "个性化": 21,
       "金融": 20,
       "文本分析": 20,
       "风险管理": 19,
-      "心理健康": 17,
+      "心理健康": 18,
       "因果推断": 17,
       "算法治理": 17
     },
     "ai_type_tags": {
       "机器学习": 1064,
       "LLM": 928,
-      "算法决策": 746,
-      "人机交互": 684,
+      "算法决策": 747,
+      "人机交互": 685,
       "GenAI": 624,
       "人机协作": 483,
       "AI治理": 434,
-      "推荐算法": 315,
+      "推荐算法": 316,
       "算法管理": 262,
       "多模态": 169,
       "机器人": 161,
